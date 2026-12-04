@@ -4,37 +4,53 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ELEKYS, s.r.o. | Elektroinštalácie, rozvádzače, bleskozvody | Trenčianska Turná</title>
-<meta name="description" content="Elektroinštalácie v domoch, bytoch a firmách, rozvádzače, bleskozvody, zabezpečovacie a inteligentné systémy. ELEKYS, s.r.o., Trenčianska Turná pri Trenčíne. Pracujeme po celom Slovensku.">
-<meta name="theme-color" content="#f4f3f1">
+<title>Elektrikár Trenčín | Elektroinštalácie, rozvádzače | ELEKYS</title>
+<meta name="description" content="Elektroinštalácie pre domy, byty a firmy, rozvádzače, bleskozvody a inteligentná domácnosť. ELEKYS, s.r.o. pri Trenčíne, celé Slovensko. Tel. 0918 744 838">
+<meta name="theme-color" content="#0C0D0F">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="sk_SK">
-<meta property="og:title" content="ELEKYS, s.r.o. | Elektroinštalácie od rozvádzača po vypínač">
-<meta property="og:description" content="Elektroinštalácie, rozvádzače, bleskozvody, zabezpečovacie a inteligentné systémy. Trenčianska Turná, celé Slovensko. Tel. 0918 744 838.">
+<meta property="og:title" content="ELEKYS, s.r.o. | Poriadna elektroinštalácia od rozvádzača po vypínač">
+<meta property="og:description" content="Elektroinštalácie pre domy, byty a firmy, rozvádzače, bleskozvody a inteligentná domácnosť. Trenčianska Turná, celé Slovensko. Tel. 0918 744 838">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/elekys-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/hero-tall-800.webp" media="(max-width: 959px)" imagesrcset="img/hero-tall-800.webp 800w, img/hero-tall-1200.webp 1200w, img/hero-tall-1600.webp 1600w" imagesizes="100vw">
-<link rel="preload" as="image" href="img/hero-wide-1000.webp" media="(min-width: 960px)" imagesrcset="img/hero-wide-1000.webp 1000w, img/hero-wide-1700.webp 1700w" imagesizes="(min-height: 980px) 760px, 78vh">
-<link rel="stylesheet" href="styles.css?v=1">
-<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" as="image" href="img/hero-800.webp" imagesrcset="img/hero-800.webp 800w, img/hero-1200.webp 1200w, img/hero-1800.webp 1800w, img/hero-2400.webp 2400w" imagesizes="100vw" fetchpriority="high">
+<link rel="stylesheet" href="styles.css?v=2">
+<script>
+/* svetlo „vypnuté“ len pri prvom príchode na vrch stránky; ak by animácia nezbehla, po 3 s sa zapne samo */
+(function (d) {
+  var h = d.documentElement, on = false;
+  h.classList.add('js');
+  try { on = sessionStorage.getItem('elekys-on') === '1'; } catch (e) {}
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!on && !still && !location.hash) {
+    h.classList.add('is-off');
+    setTimeout(function () { h.classList.remove('is-off'); }, 3000);
+  }
+})(document);
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Electrician",
   "name": "ELEKYS, s.r.o.",
+  "legalName": "ELEKYS, s.r.o.",
+  "identifier": {"@type": "PropertyValue", "propertyID": "IČO", "value": "51171503"},
   "telephone": "+421918744838",
   "email": "martin.kyselica123@gmail.com",
   "foundingDate": "2017-11-15",
-  "taxID": "51171503",
+  "founder": {"@type": "Person", "name": "Martin Kyselica"},
+  "employee": {"@type": "Person", "name": "Martin Kyselica", "jobTitle": "konateľ"},
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Trenčianska Turná 535",
     "postalCode": "913 21",
     "addressLocality": "Trenčianska Turná",
+    "addressRegion": "Trenčiansky kraj",
     "addressCountry": "SK"
   },
   "areaServed": {"@type": "Country", "name": "Slovensko"},
-  "founder": {"@type": "Person", "name": "Martin Kyselica"}
+  "knowsAbout": "elektroinštalácie, rozvádzače, bleskozvody, zabezpečovacie systémy, inteligentná domácnosť",
+  "sameAs": "https://www.orsr.sk/vypis.asp?ID=404780&SID=6&P=0"
 }
 </script>
 </head>
@@ -46,16 +62,17 @@
     <a class="brand" href="#uvod" aria-label="ELEKYS, s.r.o., na začiatok stránky">ELEKYS</a>
     <nav class="nav" aria-label="Hlavné menu">
       <a href="#sluzby">Služby</a>
+      <a href="#kto">Kto sme</a>
       <a href="#postup">Ako to prebieha</a>
-      <a href="#oblast">Kde pracujeme</a>
+      <a href="#otazky">Otázky</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
-    <a class="top-call" href="tel:+421918744838" aria-label="Zavolajte 0918 744 838">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+    <a class="top-call" href="tel:+421918744838" aria-label="Zavolať 0918 744 838">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5h3.2l1.6 4.3-2.1 1.4a11.5 11.5 0 0 0 6.9 6.9l1.4-2.1 4.3 1.6v3.2a1.7 1.7 0 0 1-1.8 1.7A16.6 16.6 0 0 1 3.5 5.3a1.7 1.7 0 0 1 1.7-1.8z"/></svg>
       <span>0918 744 838</span>
     </a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
-      <span class="menu-lines" aria-hidden="true"></span><span class="menu-label">Menu</span>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+      <span class="menu-lines" aria-hidden="true"></span>
     </button>
   </div>
 </header>
@@ -63,123 +80,185 @@
 <div class="menu" id="menu" hidden>
   <nav class="menu-nav" aria-label="Menu">
     <a href="#sluzby">Služby</a>
+    <a href="#kto">Kto sme</a>
     <a href="#postup">Ako to prebieha</a>
-    <a href="#oblast">Kde pracujeme</a>
+    <a href="#otazky">Otázky</a>
     <a href="#kontakt">Kontakt</a>
   </nav>
   <div class="menu-contact">
-    <a class="btn btn-red" href="tel:+421918744838">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
-      0918 744 838
+    <a class="btn btn-main" href="tel:+421918744838">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5h3.2l1.6 4.3-2.1 1.4a11.5 11.5 0 0 0 6.9 6.9l1.4-2.1 4.3 1.6v3.2a1.7 1.7 0 0 1-1.8 1.7A16.6 16.6 0 0 1 3.5 5.3a1.7 1.7 0 0 1 1.7-1.8z"/></svg>
+      Zavolať 0918 744 838
     </a>
     <a class="menu-mail" href="mailto:martin.kyselica123@gmail.com">martin.kyselica123@gmail.com</a>
   </div>
 </div>
 
-<main>
-  <section class="hero" id="uvod">
-    <picture class="hero-photo">
-      <source media="(min-width: 960px)" srcset="img/hero-wide-1000.webp 1000w, img/hero-wide-1700.webp 1700w" sizes="(min-height: 980px) 760px, 78vh">
-      <img src="img/hero-tall-800.webp" srcset="img/hero-tall-800.webp 800w, img/hero-tall-1200.webp 1200w, img/hero-tall-1600.webp 1600w" sizes="100vw" width="800" height="816" alt="Červené krabice pod omietku vo vysekanej stene, z ktorých trčia vodiče pred osadením zásuviek" fetchpriority="high">
-    </picture>
-    <div class="hero-text">
-      <h1><span class="l">Elektroinštalácie</span> <span class="l">od rozvádzača</span> <span class="l">po vypínač.</span></h1>
-      <p class="lead">Pre rodinné domy, byty aj firmy: nové rozvody, rozvádzače, bleskozvody, zabezpečovacie a&nbsp;inteligentné systémy.</p>
-      <p class="place">Trenčianska Turná pri Trenčíne. Pracujeme po celom Slovensku.</p>
-      <div class="cta">
-        <a class="btn btn-red" href="tel:+421918744838">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
-          <span class="btn-pre">Zavolajte</span> 0918&nbsp;744&nbsp;838
-        </a>
-        <a class="btn btn-line" href="#kontakt"><span class="btn-long">Napíšte nám</span><span class="btn-short">Napíšte</span></a>
+<main id="main">
+  <div class="circuit" aria-hidden="true"><svg class="circuit-svg" xmlns="http://www.w3.org/2000/svg" focusable="false"></svg></div>
+
+  <section class="hero" id="uvod" aria-labelledby="hero-h">
+    <div class="hero-first">
+      <div class="hero-photo">
+        <img src="img/hero-800.webp" srcset="img/hero-800.webp 800w, img/hero-1200.webp 1200w, img/hero-1800.webp 1800w, img/hero-2400.webp 2400w" sizes="100vw" width="800" height="533" alt="Dvojitý vypínač na omietnutej stene, na ktorú dopadá šikmé svetlo" fetchpriority="high">
+        <span class="hero-scrim" aria-hidden="true"></span>
+        <span class="hero-dark" aria-hidden="true"></span>
       </div>
+      <div class="wrap hero-text">
+        <h1 id="hero-h"><span class="l">Poriadna</span> <span class="l">elektroinštalácia</span> <span class="l">od rozvádzača</span> <span class="l">po vypínač.</span></h1>
+        <p class="lead">Rodinné domy, byty aj firmy. <span class="lead-more">Nové rozvody, rozvádzače, bleskozvody, zabezpečovacie systémy a&nbsp;inteligentná domácnosť.</span></p>
+        <p class="place">ELEKYS, s.r.o. z&nbsp;Trenčianskej Turnej pri Trenčíne. Pracujeme po celom Slovensku.</p>
+        <div class="cta" id="hero-cta">
+          <a class="btn btn-main" href="tel:+421918744838">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5h3.2l1.6 4.3-2.1 1.4a11.5 11.5 0 0 0 6.9 6.9l1.4-2.1 4.3 1.6v3.2a1.7 1.7 0 0 1-1.8 1.7A16.6 16.6 0 0 1 3.5 5.3a1.7 1.7 0 0 1 1.7-1.8z"/></svg>
+            <span><span class="btn-pre">Zavolať </span>0918&nbsp;744&nbsp;838</span>
+          </a>
+          <a class="btn btn-line" href="#kontakt"><span class="btn-long">Napísať správu</span><span class="btn-short">Napísať</span></a>
+        </div>
+        <p class="owner">Volajte priamo majiteľovi, Martinovi Kyselicovi.</p>
+      </div>
+    </div>
+    <div class="wrap hero-after">
+      <p class="trust">Firma od roku 2017 · IČO 51171503</p>
     </div>
   </section>
 
   <section class="svc" id="sluzby" aria-labelledby="svc-h">
     <div class="wrap">
-      <div class="svc-head">
-        <h2 id="svc-h">Čo robíme</h2>
-        <p>Novostavba, rekonštrukcia bytu alebo istič, ktorý stále vyhadzuje. Ozvite sa, pozrieme sa na to.</p>
+      <div class="sec-head svc-head">
+        <h2 id="svc-h">Čo pre vás urobíme</h2>
+        <p>Celú elektrinu v dome z jednej ruky, od prívodu a rozvádzača po poslednú zásuvku.</p>
       </div>
       <ol class="svc-list">
-        <li class="svc-item" style="--c:#7a4a2b">
-          <span class="wire" aria-hidden="true"></span>
-          <h3>Elektroinštalácie</h3>
-          <p>Nové rozvody v novostavbe aj pri rekonštrukcii domu, bytu či prevádzky: zásuvky, vypínače, svetlá a prívody pre spotrebiče. Postaráme sa aj o drážky, krabice a zapravenie stien po montáži.</p>
-          <figure class="svc-photo svc-photo--tall">
-            <img src="img/instalacia-700.webp" srcset="img/instalacia-700.webp 700w, img/instalacia-1200.webp 1200w" sizes="(min-width: 900px) 34vw, 92vw" width="700" height="786" loading="lazy" decoding="async" alt="Ruky elektrikára zapájajú zásuvku na sivej stene">
-          </figure>
+        <li class="svc-item" data-wire="l1">
+          <span class="term" aria-hidden="true"></span><span class="tag" aria-hidden="true">L1</span>
+          <h3>Elektroinštalácie v&nbsp;domoch a&nbsp;bytoch</h3>
+          <p>Nové rozvody v novostavbe aj pri rekonštrukcii: zásuvky, vypínače, svetlá a&nbsp;prívody pre spotrebiče. Pri novostavbe sa ozvite ešte pred omietkami.</p>
         </li>
-        <li class="svc-item" style="--c:#1b1b1b">
-          <span class="wire" aria-hidden="true"></span>
+        <li class="svc-item" data-wire="l2">
+          <span class="term" aria-hidden="true"></span><span class="tag" aria-hidden="true">L2</span>
           <h3>Rozvádzače</h3>
-          <p>Nový domový alebo bytový rozvádzač aj výmena starého. Ističe, prúdové chrániče a&nbsp;prehľadne popísané okruhy.</p>
+          <p>Nový domový alebo bytový rozvádzač aj výmena starého, napríklad poistiek za ističe a&nbsp;prúdové chrániče. Okruhy prehľadne popísané.</p>
         </li>
-        <li class="svc-item" style="--c:#8d8d8a">
-          <span class="wire" aria-hidden="true"></span>
+        <li class="svc-item" data-wire="pe">
+          <span class="term" aria-hidden="true"></span><span class="tag" aria-hidden="true">PE</span>
           <h3>Bleskozvody</h3>
-          <p>Montáž bleskozvodu na rodinný dom, chatu aj firemnú budovu.</p>
+          <p>Bleskozvod na rodinný dom aj firemnú budovu.</p>
         </li>
-        <li class="svc-item" style="--c:#2c66ad">
-          <span class="wire" aria-hidden="true"></span>
-          <h3>Zabezpečovacie a&nbsp;inteligentné systémy</h3>
-          <p>Alarm, ktorý stráži dom, keď nie ste doma. Svetlá, kúrenie či žalúzie, ktoré ovládate z&nbsp;mobilu alebo jedným tlačidlom.</p>
-          <figure class="svc-photo svc-photo--wide">
-            <img src="img/smart-800.webp" srcset="img/smart-800.webp 800w, img/smart-1400.webp 1400w" sizes="(min-width: 900px) 40vw, 92vw" width="800" height="762" loading="lazy" decoding="async" alt="Ovládač inteligentnej domácnosti na stene pri spálni">
-          </figure>
+        <li class="svc-item" data-wire="n">
+          <span class="term" aria-hidden="true"></span><span class="tag" aria-hidden="true">N</span>
+          <h3>Zabezpečovacie systémy a&nbsp;inteligentná domácnosť</h3>
+          <p>Alarm pre dom, byt aj prevádzku. Svetlá, kúrenie či žalúzie ovládané z&nbsp;mobilu alebo jedným tlačidlom. Kabeláž je najlepšie pripraviť už pri stavbe.</p>
         </li>
-        <li class="svc-item svc-item--pe">
-          <span class="wire" aria-hidden="true"></span>
+        <li class="svc-item" data-wire="l3">
+          <span class="term" aria-hidden="true"></span><span class="tag" aria-hidden="true">L3</span>
           <h3>Opravy a&nbsp;údržba</h3>
-          <p>Vyhadzuje istič, nejde zásuvka, bliká svetlo? Nájdeme príčinu a opravíme ju. Staráme sa aj o údržbu elektrických zariadení vo firmách.</p>
+          <p>Vyhadzuje istič, nejde zásuvka, bliká svetlo? Nájdeme príčinu a&nbsp;opravíme ju. Firmám robíme aj údržbu elektrických zariadení.</p>
         </li>
       </ol>
+      <p class="quiet-call">Neviete, čo z&nbsp;toho potrebujete? <a href="tel:+421918744838">Zavolajte 0918&nbsp;744&nbsp;838</a> a&nbsp;poradíme.</p>
     </div>
   </section>
 
   <figure class="band">
-    <img src="img/rozvadzac-900.webp" srcset="img/rozvadzac-900.webp 900w, img/rozvadzac-1600.webp 1600w" sizes="100vw" width="900" height="599" loading="lazy" decoding="async" alt="Ruka so skrutkovačom pri ističoch v otvorenom rozvádzači s modrými, čiernymi a zelenožltými vodičmi">
+    <img src="img/rozvadzac-pas-1200.webp" srcset="img/rozvadzac-pas-1200.webp 1200w, img/rozvadzac-pas-2400.webp 2400w" sizes="(min-width: 1024px) 2400px, 1200px" width="1200" height="133" loading="lazy" decoding="async" alt="Rad ističov v rozvádzači zblízka">
   </figure>
 
-  <section class="steps" id="postup" aria-labelledby="steps-h">
+  <section class="kto" id="kto" aria-labelledby="kto-h">
     <div class="wrap">
-      <h2 id="steps-h">Ako to prebieha</h2>
-      <ol class="steps-list">
-        <li class="step">
-          <span class="step-n" aria-hidden="true">1</span>
-          <h3>Napíšete alebo zavoláte</h3>
-          <p>Stačí pár viet: čo treba urobiť a kde. Fotka rozvádzača či miestnosti pomôže.</p>
-        </li>
-        <li class="step">
-          <span class="step-n" aria-hidden="true">2</span>
-          <h3>Prídeme sa pozrieť a dáme cenu</h3>
-          <p>Pozrieme sa na miesto a povieme vám cenu skôr, ako začneme.</p>
-        </li>
-        <li class="step">
-          <span class="step-n" aria-hidden="true">3</span>
-          <h3>Urobíme to</h3>
-          <p>V dohodnutom termíne prácu urobíme a odovzdáme.</p>
-        </li>
-      </ol>
+      <div class="sec-head">
+        <h2 id="kto-h">Kto za prácou stojí</h2>
+        <p>Konkrétna firma a&nbsp;konkrétny človek. Všetko si overíte v&nbsp;registri.</p>
+      </div>
+      <div class="vypis">
+        <div class="vypis-row">
+          <h3>Martin Kyselica, majiteľ a&nbsp;konateľ</h3>
+          <p>Firmu vedie od jej založenia v&nbsp;roku 2017.</p>
+        </div>
+        <div class="vypis-row">
+          <h3>Oprávnenie na vyhradené elektrické zariadenia</h3>
+          <p>Živnosť na montáž, rekonštrukciu, údržbu a&nbsp;opravy vyhradených technických zariadení elektrických, od 15.&nbsp;11.&nbsp;2017.</p>
+        </div>
+        <div class="vypis-row">
+          <h3>Celá elektrina z&nbsp;jednej ruky</h3>
+          <p>Rozvody, rozvádzač, bleskozvod, alarm aj inteligentná domácnosť. Nemusíte zháňať a&nbsp;zlaďovať troch rôznych majstrov.</p>
+        </div>
+        <div class="vypis-row">
+          <h3>Elektrikár z&nbsp;Trenčianskej Turnej pre celé Slovensko</h3>
+          <p>Sídlo máme pri Trenčíne. Pracujeme po celom Slovensku, najčastejšie na západnom a&nbsp;strednom.</p>
+        </div>
+        <div class="vypis-row">
+          <h3>Overiteľná firma</h3>
+          <p>ELEKYS, s.r.o., IČO 51171503, Obchodný register Okresného súdu Trenčín, oddiel Sro, vložka č.&nbsp;35589/R.</p>
+          <p class="vypis-link"><a href="https://www.orsr.sk/vypis.asp?ID=404780&amp;SID=6&amp;P=0" target="_blank" rel="noopener">Výpis z&nbsp;obchodného registra<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9.5 8H16v6.5"/></svg></a></p>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="area" id="oblast" aria-labelledby="area-h">
-    <div class="wrap area-grid">
-      <div class="area-text">
-        <h2 id="area-h">Z Trenčianskej Turnej po celom Slovensku.</h2>
-        <p>Sídlo máme v Trenčianskej Turnej pri Trenčíne. Pracujeme po celom Slovensku, najčastejšie na západnom a strednom.</p>
+  <section class="steps" id="postup" aria-labelledby="steps-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="steps-h">Čo sa stane, keď zavoláte</h2>
       </div>
-      <div class="firm" id="firma">
-        <h3>Údaje o firme</h3>
-        <dl>
-          <div><dt>Obchodné meno</dt><dd>ELEKYS, s.r.o.</dd></div>
-          <div><dt>Sídlo</dt><dd>Trenčianska Turná 535, 913&nbsp;21 Trenčianska Turná</dd></div>
-          <div><dt>IČO</dt><dd>51171503</dd></div>
-          <div><dt>Na trhu od</dt><dd>2017</dd></div>
-          <div><dt>Konateľ</dt><dd>Martin Kyselica</dd></div>
-        </dl>
+      <ol class="steps-list">
+        <li class="step">
+          <span class="tag" aria-hidden="true">01</span>
+          <h3>Hovoríte priamo s&nbsp;majiteľom</h3>
+          <p>Poviete, čo treba urobiť, kde a&nbsp;dokedy. Stačí pár viet.</p>
+        </li>
+        <li class="step">
+          <span class="tag" aria-hidden="true">02</span>
+          <h3>Pošlete podklady</h3>
+          <p>Projekt, pôdorys alebo fotku rozvádzača či miestnosti. Pomôžu nám odhadnúť rozsah práce.</p>
+        </li>
+        <li class="step">
+          <span class="tag" aria-hidden="true">03</span>
+          <h3>Cena a&nbsp;termín vopred</h3>
+          <p>Ak treba, prídeme sa pozrieť na miesto. Cenu a&nbsp;termín poznáte skôr, ako začneme.</p>
+        </li>
+        <li class="step">
+          <span class="tag" aria-hidden="true">04</span>
+          <h3>Práca a&nbsp;odovzdanie</h3>
+          <p>V&nbsp;dohodnutom termíne prácu urobíme a&nbsp;odovzdáme.</p>
+        </li>
+      </ol>
+      <div class="steps-call">
+        <a class="btn btn-main" href="tel:+421918744838">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5h3.2l1.6 4.3-2.1 1.4a11.5 11.5 0 0 0 6.9 6.9l1.4-2.1 4.3 1.6v3.2a1.7 1.7 0 0 1-1.8 1.7A16.6 16.6 0 0 1 3.5 5.3a1.7 1.7 0 0 1 1.7-1.8z"/></svg>
+          Zavolať 0918&nbsp;744&nbsp;838
+        </a>
+        <p>Nehodí sa vám volať? Pošlite <a href="sms:+421918744838">SMS</a> alebo <a href="mailto:martin.kyselica123@gmail.com">e-mail</a> a&nbsp;ozveme sa.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="otazky" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-h">Časté otázky</h2>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>Koľko stojí elektroinštalácia v&nbsp;rodinnom dome?</summary>
+          <p>Záleží od veľkosti domu, počtu okruhov a&nbsp;od toho, čo v&nbsp;dome chcete mať. Presnú cenu vám povieme vopred, z&nbsp;projektu alebo po obhliadke. Bez dohodnutej ceny nezačíname.</p>
+        </details>
+        <details>
+          <summary>Ako rýchlo viete prísť a&nbsp;začať?</summary>
+          <p>Termín dohodneme pri prvom telefonáte podľa toho, kde ste a&nbsp;koľko je práce. Pri novostavbe sa ozvite čo najskôr, ideálne ešte pred omietkami.</p>
+        </details>
+        <details>
+          <summary>Bude po vás v&nbsp;byte neporiadok? Treba sekať drážky?</summary>
+          <p>Pri nových rozvodoch v&nbsp;hotovom byte sa drážkam väčšinou nevyhneme. Kade povedú, čo zakryjeme a&nbsp;kto steny zapraví, dohodneme vopred.</p>
+        </details>
+        <details>
+          <summary>Vybavíte aj revíziu elektroinštalácie?</summary>
+          <p>Revízna správa je potrebná pri kolaudácii aj pri pripojení novej stavby k&nbsp;sieti. Ako ju pri vašej zákazke vybaviť, vám povieme pri obhliadke.</p>
+        </details>
+        <details>
+          <summary>Dá sa inteligentná domácnosť urobiť aj v&nbsp;hotovom dome?</summary>
+          <p>Najjednoduchšie je pripraviť kabeláž pri stavbe alebo rekonštrukcii. Do hotového domu sa dá doplniť časť funkcií. Čo sa dá u&nbsp;vás, povieme po obhliadke.</p>
+        </details>
       </div>
     </div>
   </section>
@@ -187,25 +266,31 @@
   <section class="contact" id="kontakt" aria-labelledby="contact-h">
     <div class="wrap contact-grid">
       <div class="contact-main">
-        <h2 id="contact-h">Zavolajte alebo napíšte</h2>
-        <a class="big-tel" href="tel:+421918744838">0918&nbsp;744&nbsp;838</a>
-        <a class="big-mail" href="mailto:martin.kyselica123@gmail.com">martin.kyselica123@gmail.com</a>
-        <p class="who">Martin Kyselica, konateľ</p>
-        <figure class="contact-photo">
-          <img src="img/vypinac-700.webp" srcset="img/vypinac-700.webp 700w, img/vypinac-1200.webp 1200w" sizes="(min-width: 1024px) 36vw, 92vw" width="700" height="667" loading="lazy" decoding="async" alt="Dvojitý vypínač na omietnutej stene v šikmom svetle">
-        </figure>
+        <button class="switch" id="vypinac" type="button" role="switch" aria-checked="false">
+          <span class="switch-lever" aria-hidden="true"><span class="switch-arm"></span></span>
+          <span class="switch-text">Zapnite svetlo</span>
+        </button>
+        <h2 id="contact-h">Zavolajte alebo napíšte pár viet</h2>
+        <a class="big-tel" href="tel:+421918744838"><span class="term term--call" aria-hidden="true"></span><span class="big-tel-n">0918&nbsp;744&nbsp;838</span></a>
+        <p class="who">Martin Kyselica, majiteľ a&nbsp;konateľ</p>
+        <p class="hint">Stačí povedať, čo a&nbsp;kde. Cenu povieme vopred.</p>
+        <a class="btn btn-main contact-call" href="tel:+421918744838">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5h3.2l1.6 4.3-2.1 1.4a11.5 11.5 0 0 0 6.9 6.9l1.4-2.1 4.3 1.6v3.2a1.7 1.7 0 0 1-1.8 1.7A16.6 16.6 0 0 1 3.5 5.3a1.7 1.7 0 0 1 1.7-1.8z"/></svg>
+          Zavolať 0918&nbsp;744&nbsp;838
+        </a>
+        <p class="alt"><a class="big-mail" href="mailto:martin.kyselica123@gmail.com">martin.kyselica123@gmail.com</a><a class="sms" href="sms:+421918744838">Poslať SMS</a></p>
       </div>
       <form class="form" id="form" novalidate>
-        <h3>Pošlite nám pár viet</h3>
+        <h3>Napíšte, čo treba urobiť</h3>
         <div class="field">
           <label for="f-name">Meno</label>
           <input id="f-name" name="meno" type="text" autocomplete="name" required aria-describedby="e-name">
           <p class="err" id="e-name" hidden>Napíšte, prosím, svoje meno.</p>
         </div>
         <div class="field">
-          <label for="f-contact">Telefón alebo e-mail</label>
-          <input id="f-contact" name="kontakt" type="text" autocomplete="tel" inputmode="text" required aria-describedby="e-contact">
-          <p class="err" id="e-contact" hidden>Napíšte telefón alebo e-mail, aby sme sa vám vedeli ozvať.</p>
+          <label for="f-tel">Telefón</label>
+          <input id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="e-tel">
+          <p class="err" id="e-tel" hidden>Napíšte telefón, aby sme vám vedeli zavolať.</p>
         </div>
         <div class="field">
           <label for="f-place">Obec <span class="opt">(nepovinné)</span></label>
@@ -213,25 +298,32 @@
         </div>
         <div class="field">
           <label for="f-msg">Čo treba urobiť</label>
-          <textarea id="f-msg" name="sprava" rows="4" required aria-describedby="e-msg"></textarea>
+          <textarea id="f-msg" name="sprava" rows="4" required aria-describedby="e-msg" placeholder="Napríklad: novostavba, celé rozvody a rozvádzač"></textarea>
           <p class="err" id="e-msg" hidden>Napíšte, prosím, čo treba urobiť.</p>
         </div>
-        <button class="btn btn-red btn-full" type="submit">Napísať e-mail</button>
-        <p class="form-note">Otvorí sa váš e-mail s pripravenou správou, stačí ju odoslať.</p>
+        <button class="btn btn-form btn-full" type="submit">Pripraviť e-mail</button>
+        <p class="form-note">Otvorí sa váš e-mail s&nbsp;pripravenou správou, stačí ju odoslať.</p>
       </form>
     </div>
   </section>
 </main>
 
 <footer class="foot">
-  <div class="wrap foot-grid">
+  <div class="wrap">
     <a class="brand brand--foot" href="#uvod">ELEKYS</a>
-    <p class="foot-firm">ELEKYS, s.r.o. · Trenčianska Turná 535, 913&nbsp;21 · IČO 51171503</p>
-    <p class="foot-links"><a href="tel:+421918744838">0918 744 838</a> <a href="mailto:martin.kyselica123@gmail.com">martin.kyselica123@gmail.com</a></p>
+    <p class="foot-firm">ELEKYS, s.r.o., Trenčianska Turná 535, 913&nbsp;21 Trenčianska Turná · IČO 51171503 · zapísaná v&nbsp;Obchodnom registri Okresného súdu Trenčín, oddiel Sro, vložka č.&nbsp;35589/R</p>
+    <p class="foot-links"><a href="tel:+421918744838">0918 744 838</a><a href="mailto:martin.kyselica123@gmail.com">martin.kyselica123@gmail.com</a></p>
     <p class="foot-copy">© 2026 ELEKYS, s.r.o.</p>
   </div>
 </footer>
 
-<script src="script.js?v=1" defer></script>
+<div class="callbar" id="callbar" aria-hidden="true">
+  <a class="btn btn-main" href="tel:+421918744838" tabindex="-1">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.5h3.2l1.6 4.3-2.1 1.4a11.5 11.5 0 0 0 6.9 6.9l1.4-2.1 4.3 1.6v3.2a1.7 1.7 0 0 1-1.8 1.7A16.6 16.6 0 0 1 3.5 5.3a1.7 1.7 0 0 1 1.7-1.8z"/></svg>
+    Zavolať 0918&nbsp;744&nbsp;838
+  </a>
+</div>
+
+<script src="script.js?v=2" defer></script>
 </body>
 </html>

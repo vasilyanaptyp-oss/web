@@ -1,0 +1,11 @@
+GSAP 3.15.0 (gsap.min.js)
+Copyright 2026, GreenSock. All rights reserved.
+https://gsap.com
+
+GSAP is distributed under the GreenSock "Standard No Charge" License
+(free for commercial and non-commercial use, since GSAP 3.13 all plugins included).
+Full terms: https://gsap.com/standard-license
+
+The file gsap.min.js in this folder is the unmodified distribution file; its own
+header carries the copyright notice and the license link required by the terms.
+It is self-hosted here (no external CDN).
