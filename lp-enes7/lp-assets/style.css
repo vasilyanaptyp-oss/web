@@ -1,0 +1,221 @@
+/* ENES-7: papildu lapas enes7.lv. Fonti un krāsas no enes7.lv (Amatic SC, Carlito, vairoga sarkanā, meža tumšā). */
+@font-face{font-family:"Amatic SC";src:url("fonts/amatic-sc.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Carlito";src:url("fonts/carlito.woff2") format("woff2");font-weight:400;font-display:swap}
+
+:root{
+  --ink:#14150f;--ink2:#1d1f17;--moss:#2c2f23;
+  --paper:#efeae1;--paper2:#e4ddd0;
+  --text:#1b1a16;--muted:#5d594f;--muted-d:#bdbab0;
+  --red:#8a2626;--red2:#a43030;--iron:#9a9d98;
+  --line-d:rgba(255,255,255,.16);--line-p:rgba(27,26,22,.16);
+  --wrap:1240px;--pad:clamp(16px,4vw,48px);
+  --display:"Amatic SC","Carlito",sans-serif;--body:"Carlito","Calibri",Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--text);font:400 19px/1.55 var(--body);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;line-height:.95;letter-spacing:.01em}
+p{margin:0 0 1em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-9999px;top:8px;background:#fff;color:#000;padding:8px 12px;z-index:50}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid #e7c9a0;outline-offset:3px}
+
+/* header */
+.top{position:absolute;inset:0 0 auto 0;z-index:5;color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand .sh{width:40px;height:40px}
+.brand .lg{height:34px;width:auto}
+.top-tel{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:18px;color:#fff;border:1px solid rgba(255,255,255,.45);border-radius:40px;padding:8px 16px;background:rgba(10,11,8,.35)}
+.top-tel:hover{background:rgba(10,11,8,.6)}
+.top-tel .n{display:none}
+@media (min-width:760px){.top-tel .n{display:inline}.top-tel .w{display:none}}
+
+/* buttons */
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:4px;text-decoration:none;font:400 20px/1 var(--body);white-space:nowrap;transition:background .2s,border-color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red2)}
+.btn-line{border:1px solid rgba(255,255,255,.5);color:#fff}
+.btn-line:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.on-paper .btn-line{border-color:var(--line-p);color:var(--text)}
+
+/* hero A: Talsi (pilna platuma foto) */
+.heroA{position:relative;background:var(--ink);color:#fff}
+.heroA .ph{position:relative;height:36svh;min-height:210px;overflow:hidden}
+.heroA .ph img{width:100%;height:100%;object-fit:cover;object-position:56% 40%}
+.heroA .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,8,.62) 0%,rgba(10,11,8,0) 30%,rgba(10,11,8,0) 70%,var(--ink) 100%)}
+.heroA .tx{position:relative;padding:4px var(--pad) 30px}
+.heroA h1{font-size:clamp(46px,13.4vw,128px);max-width:11.5ch}
+.heroA .lead{color:var(--muted-d);font-size:18px;margin:12px 0 16px;max-width:36em}
+@media (max-width:759px){.heroA .lead .more-d{display:none}}
+.cap{font-size:14px;color:var(--muted-d);line-height:1.35}
+.heroA .cap{margin-top:16px}
+.heroA .cap a{color:#fff}
+@media (max-width:759px){.heroA .btns .btn-line{display:none}.heroA .btn-red{width:100%}}
+@media (min-width:760px){
+  .heroA{min-height:min(100svh,940px);display:flex;align-items:flex-end}
+  .heroA .ph{position:absolute;inset:0;height:auto}
+  .heroA .ph img{object-position:50% 45%}
+  .heroA .ph::after{background:linear-gradient(180deg,rgba(10,11,8,.6) 0%,rgba(10,11,8,0) 22%,rgba(10,11,8,0) 40%,rgba(10,11,8,.78) 72%,rgba(10,11,8,.94) 100%)}
+  .heroA .tx{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 var(--pad) 56px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:24px 48px}
+  .heroA h1{grid-column:1/-1;max-width:16ch}
+  .heroA .lead{margin:0;font-size:20px;max-width:30em;color:#d9d6cd}
+  .heroA .cap{grid-column:1/-1;margin-top:4px}
+}
+
+/* hero B: Tukums (teksts un foto blakus) */
+.heroB{background:var(--ink);color:#fff;position:relative}
+.heroB .tx{padding:84px var(--pad) 18px}
+.heroB h1{font-size:clamp(46px,13vw,112px);max-width:11ch}
+.heroB .ph{position:relative;margin:0 var(--pad)}
+.heroB .ph img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 40%}
+.heroB .cap{padding:10px 0 0}
+.heroB .act{padding:18px var(--pad) 30px}
+.heroB .lead{color:#d9d6cd;font-size:18px;margin:0 0 18px;max-width:34em}
+@media (max-width:759px){.heroB .btns .btn-line{display:none}.heroB .btn-red{width:100%}.heroB .act .lead{display:none}.heroB .lead-m{display:block;padding:0 var(--pad) 26px;color:#d9d6cd;font-size:18px}}
+@media (min-width:760px){.heroB .lead-m{display:none}}
+@media (min-width:900px){
+  .heroB{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:1fr auto;min-height:min(100svh,920px)}
+  .heroB .tx{grid-column:1;grid-row:1;align-self:end;padding:120px 40px 10px max(var(--pad),calc((100vw - var(--wrap))/2 + 48px))}
+  .heroB .act{grid-column:1;grid-row:2;padding:18px 40px 64px max(var(--pad),calc((100vw - var(--wrap))/2 + 48px))}
+  .heroB .lead{font-size:20px}
+  .heroB .ph{grid-column:2;grid-row:1/3;margin:0}
+  .heroB .ph img{height:100%;aspect-ratio:auto}
+  .heroB .cap{position:absolute;left:24px;right:24px;bottom:20px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+}
+
+/* sekcijas */
+.sec{padding:clamp(56px,9vw,120px) 0}
+.on-paper{background:var(--paper);color:var(--text)}
+.on-paper2{background:var(--paper2);color:var(--text)}
+.on-ink{background:var(--ink);color:#fff}
+.crumbs{font-size:15px;color:var(--muted);margin-bottom:28px}
+.crumbs a{color:var(--muted)}
+.crumbs span{margin:0 6px}
+.h2{font-size:clamp(44px,9vw,92px);margin-bottom:.35em}
+.on-paper .h2,.on-paper2 .h2{color:var(--text)}
+.kicker-line{display:block;width:56px;height:3px;background:var(--red);margin-bottom:22px}
+.big-p{font-size:clamp(21px,2.3vw,27px);line-height:1.45;max-width:34em}
+.muted{color:var(--muted)}
+.on-ink .muted{color:var(--muted-d)}
+
+/* Talsi: ievads ar sarkano logo */
+.intro{display:grid;gap:28px}
+.intro .lgr{width:180px}
+@media (min-width:900px){.intro{grid-template-columns:260px minmax(0,1fr);gap:64px;align-items:start}.intro .lgr{width:220px;margin-top:10px}}
+
+/* Talsi: saskaitām / uzbūvējam / kopjam */
+.verbs{margin-top:20px;border-top:1px solid var(--line-p)}
+.verb{display:grid;gap:8px 48px;padding:30px 0;border-bottom:1px solid var(--line-p)}
+.verb h3{font-size:clamp(54px,10vw,104px);color:var(--red)}
+.verb p{max-width:34em;margin:0}
+.verb p+p{margin-top:.7em}
+@media (min-width:900px){.verb{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:baseline;padding:40px 0}}
+.verb-photo{margin:40px 0 0}
+.verb-photo img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.verb-photo .cap{color:var(--muted);margin-top:10px}
+
+/* pilsētas bloks */
+.town{display:grid;gap:36px}
+.town-word{font-family:var(--display);font-size:clamp(96px,26vw,260px);line-height:.8;color:#fff;opacity:.95}
+.town-fact{font-size:18px;color:var(--muted-d);border-top:1px solid var(--line-d);padding-top:14px;margin-top:18px;max-width:26em}
+.town ul{list-style:none;margin:8px 0 0;padding:0}
+.town li{padding:20px 0;border-top:1px solid var(--line-d)}
+.town li:last-child{border-bottom:1px solid var(--line-d)}
+.town li b{display:block;font-family:var(--display);font-weight:400;font-size:34px;line-height:1;margin-bottom:6px;color:#fff}
+@media (min-width:900px){.town{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:start}}
+
+/* video kartītes (Talsi) */
+.vids{display:grid;gap:22px;margin-top:34px}
+.vid{text-decoration:none;color:inherit;display:block}
+.vid .th{position:relative;overflow:hidden;background:#000}
+.vid .th img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s ease,opacity .3s}
+.vid:hover .th img{transform:scale(1.03);opacity:.9}
+.play{position:absolute;left:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;background:rgba(10,11,8,.78);color:#fff;font-size:15px;padding:7px 12px 7px 10px;border-radius:3px}
+.play svg{width:16px;height:16px}
+.vid h3{font-family:var(--body);font-size:20px;line-height:1.3;margin-top:12px}
+.vid .d{font-size:15px;color:var(--muted);margin-top:4px}
+@media (min-width:760px){.vids{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Tukums: pakalpojumu bloki */
+.svc{display:grid;gap:26px;align-items:center}
+.svc+.svc{margin-top:clamp(56px,8vw,110px)}
+.svc img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.svc .cap{color:var(--muted);margin-top:10px}
+.svc h2{font-size:clamp(48px,8vw,88px);margin-bottom:.3em}
+.svc ul{margin:14px 0 0;padding:0 0 0 1.1em}
+.svc li{margin:.3em 0}
+.svc li::marker{color:var(--red)}
+@media (min-width:900px){.svc{grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:64px}.svc.rev figure{order:-1}}
+.svc figure{margin:0}
+.reg{margin-top:clamp(48px,7vw,90px);padding:28px 0 0;border-top:3px solid var(--red);max-width:46em}
+.reg h3{font-size:clamp(40px,6vw,60px);margin-bottom:.3em}
+
+/* Tukums: pilsēta */
+.townB{display:grid;gap:30px}
+.townB .facts{font-size:clamp(21px,2.3vw,26px);line-height:1.45;max-width:30em}
+.townB .need{display:grid;gap:0;border-top:1px solid var(--line-d)}
+.townB .need div{padding:22px 0;border-bottom:1px solid var(--line-d)}
+.townB .need h3{font-size:36px;margin-bottom:8px}
+@media (min-width:900px){.townB{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px}.townB .need div{padding:26px 0}}
+
+/* Tukums: video saraksts */
+.vlist{margin-top:28px;border-top:1px solid var(--line-p)}
+.vrow{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line-p);text-decoration:none;color:inherit}
+.vrow img{width:120px;aspect-ratio:16/9;object-fit:cover}
+.vrow b{font-weight:400;font-size:19px;line-height:1.3;display:block}
+.vrow span{font-size:15px;color:var(--muted)}
+.vrow:hover b{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:4px}
+@media (min-width:760px){.vrow{grid-template-columns:220px minmax(0,1fr);gap:28px}.vrow img{width:220px}.vrow b{font-size:22px}}
+
+/* kontakti: kā enes7.lv sākumlapā (mežs + vairogs) */
+.contact{position:relative;color:#fff;text-align:center;overflow:hidden;background:#1e2016}
+.contact>picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.contact::before{content:"";position:absolute;inset:0;background:rgba(8,9,6,.62);z-index:1}
+.contact .wrap{position:relative;z-index:2;padding-top:clamp(64px,9vw,120px);padding-bottom:clamp(64px,9vw,120px)}
+.contact .sh{width:clamp(150px,30vw,250px);margin:0 auto 20px;filter:drop-shadow(0 10px 30px rgba(0,0,0,.5))}
+.contact h2{font-size:clamp(50px,10vw,96px);margin-bottom:.25em}
+.contact .ask{max-width:32em;margin:0 auto 26px;color:#e6e3da}
+.contact .who{font-size:22px;margin-bottom:14px}
+.contact .btns{justify-content:center}
+.contact .soc{display:flex;justify-content:center;gap:22px;margin-top:26px}
+.contact .soc a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:17px;color:#fff;opacity:.92}
+.contact .soc a:hover{opacity:1;text-decoration:underline}
+.contact .soc img{width:30px;height:30px}
+.contact .req{margin:34px auto 0;max-width:46em;font-size:15px;color:#cfccc3;line-height:1.5}
+.contact .req span{white-space:nowrap}
+@media (max-width:759px){.contact .btn{width:100%}}
+
+/* kājene */
+.foot{background:var(--ink);color:var(--muted-d);font-size:16px;padding:40px 0 48px}
+.foot .wrap{display:grid;gap:22px}
+.foot a{color:#fff}
+.foot .more{font-family:var(--display);font-size:clamp(34px,5vw,48px);line-height:1;text-decoration:none;color:#fff;display:inline-block}
+.foot .more:hover{color:#e7c9a0}
+.foot .row{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between;border-top:1px solid var(--line-d);padding-top:20px}
+.foot .lg{height:30px;width:auto}
+
+/* mobilā zvana josla */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(20,21,15,.96);border-top:1px solid var(--line-d);transform:translateY(110%);visibility:hidden;transition:transform .25s ease,visibility 0s linear .25s}
+.mbar.on{transform:none;visibility:visible;transition:transform .25s ease}
+.mbar a{flex:1 1 0;min-width:0;min-height:50px;font-size:18px;padding:0 10px}
+@media (min-width:760px){.mbar{display:none}}
+
+/* indekss */
+.idx{min-height:100svh;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:48px var(--pad)}
+.idx .lg{height:56px;width:auto;margin-bottom:26px;align-self:flex-start}
+.idx p{font-size:22px;color:#e6e3da;max-width:30em}
+.idx ul{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:18px;max-width:980px}
+.idx li a{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;align-items:center;text-decoration:none;border:1px solid var(--line-d);padding:12px;background:rgba(10,11,8,.55)}
+.idx li a:hover{border-color:#fff}
+.idx li img{width:120px;aspect-ratio:16/10;object-fit:cover}
+.idx li b{font-family:var(--display);font-weight:400;font-size:clamp(30px,5vw,46px);line-height:1}
+.idx li span{display:block;font-size:15px;color:var(--muted-d);margin-top:6px;word-break:break-word}
+@media (min-width:760px){.idx li a{grid-template-columns:220px minmax(0,1fr);gap:28px}.idx li img{width:220px}}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

@@ -1,0 +1,167 @@
+/* Kaandar OÜ: lisalehed. Põhineb kaandar.eu kujundusel (WordPress Twenty Ten): must ribamenüü, 4 px must joon, Georgia-laadne põhitekst, Arial-laadsed pealkirjad. */
+@font-face{font-family:Arimo;src:url(fonts/arimo.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap;unicode-range:U+0020-007E,U+00A0-00FF,U+2013-2014,U+2018-201E,U+2022,U+2026,U+20AC,U+2192,U+2116}
+@font-face{font-family:Arimo;src:url(fonts/arimo-ext.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap;unicode-range:U+0160-0161,U+017D-017E}
+@font-face{font-family:Gelasio;src:url(fonts/gelasio.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap;unicode-range:U+0020-007E,U+00A0-00FF,U+2013-2014,U+2018-201E,U+2022,U+2026,U+20AC,U+2192,U+2116}
+@font-face{font-family:Gelasio;src:url(fonts/gelasio-ext.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap;unicode-range:U+0160-0161,U+017D-017E}
+@font-face{font-family:Gelasio;src:url(fonts/gelasio-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap;unicode-range:U+0020,U+0030-0039,U+0041,U+0044}
+
+:root{
+  --ink:#000;--text:#333;--muted:#666;--line:#e7e7e7;--page:#f1f1f1;--link:#0066cc;--hover:#ff4b33;
+  --sans:Arimo,"Helvetica Neue",Arial,Helvetica,"Nimbus Sans L",sans-serif;
+  --serif:Gelasio,Georgia,"Bitstream Charter",serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--text);font-family:var(--serif);font-size:18px;line-height:1.65}
+img{max-width:100%}
+a{color:var(--link)}
+a:hover,a:active{color:var(--hover)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.skip{position:absolute;left:-9999px;top:0}
+.skip:focus{left:12px;top:12px;z-index:20;background:#fff;color:#000;padding:10px 14px;font:700 14px/1 var(--sans)}
+
+/* leht nagu kaandar.eu: valge leht hallil taustal */
+.sheet{max-width:1060px;margin:20px auto;background:#fff;padding:0 30px}
+.masthead{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:30px 0 16px}
+.wordmark{font:700 30px/1.2 var(--sans);color:var(--ink);text-decoration:none}
+.wordmark:hover{color:var(--ink)}
+.since{font:italic 13px/1 var(--serif);color:var(--muted);padding-right:22%}
+.banner{border-top:4px solid #000;border-bottom:1px solid #000;margin:0}
+.banner img{display:block;width:100%;height:198px;object-fit:cover}
+.access{background:#000}
+.access ul{list-style:none;margin:0;padding:0 10px;display:flex;flex-wrap:wrap}
+.access a{display:block;padding:0 12px;font:400 13px/38px var(--sans);color:#aaa;text-decoration:none}
+.access a:hover{background:#333;color:#fff}
+.access a[aria-current="page"]{color:#fff;font-weight:700}
+.access .s{display:none}
+
+/* sisu + külgriba nagu Twenty Teni #primary */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:64px;padding:34px 20px 0}
+.crumbs{font:13px/1.4 var(--sans);color:var(--muted);margin:0 0 20px}
+.crumbs a{color:var(--muted)}
+.crumbs span[aria-hidden]{margin:0 6px}
+h1{font:700 62px/1.03 var(--sans);letter-spacing:-.022em;color:var(--ink);margin:0 0 22px}
+.lead{font-size:20px;line-height:1.6;margin:0 0 28px;max-width:34em}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:2px solid #000;font:700 16px/1 var(--sans);text-decoration:none;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-dark{background:#000;color:#fff}
+.btn-dark:hover{background:#333;border-color:#333;color:#fff}
+.btn-light{background:#fff;color:#000}
+.btn-light:hover{background:var(--page);color:#000}
+
+.block{border-top:1px solid var(--line);margin-top:44px;padding-top:34px}
+h2{font:700 27px/1.2 var(--sans);letter-spacing:-.01em;color:var(--ink);margin:0 0 16px}
+.block p{margin:0 0 16px}
+.block p:last-child{margin-bottom:0}
+
+.systems{margin:24px 0 0;border-top:4px solid #000}
+.systems div{display:grid;grid-template-columns:210px minmax(0,1fr);gap:24px;padding:18px 0;border-bottom:1px solid var(--line)}
+.systems dt{font:700 18px/1.45 var(--sans);color:var(--ink)}
+.systems dd{margin:0}
+.systems div:last-child{border-bottom:0}
+
+.dist{width:100%;border-collapse:collapse;margin:24px 0 0;font-size:17px}
+.dist caption{text-align:left;font:700 14px/1.45 var(--sans);color:var(--ink);padding:0 0 10px}
+.dist th,.dist td{padding:11px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:400;vertical-align:top}
+.dist tr:first-child th,.dist tr:first-child td{border-top:2px solid #000}
+.dist td{text-align:right;font-family:var(--sans);color:var(--ink);white-space:nowrap;padding-left:16px}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+
+.steps{list-style:none;margin:24px 0 0;padding:0;counter-reset:s;border-top:4px solid #000}
+.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
+.steps li::before{counter-increment:s;content:counter(s) ".";font:700 30px/1.1 var(--sans);color:var(--ink)}
+.steps h3{font:700 19px/1.35 var(--sans);color:var(--ink);margin:0 0 6px}
+.steps p{margin:0}
+.steps li:last-child{border-bottom:0}
+
+.facts{margin:18px 0 0;font:14px/1.6 var(--sans);color:var(--muted)}
+.related{list-style:none;margin:18px 0 0;padding:0}
+.related li{border-top:1px solid var(--line)}
+.related li:last-child{border-bottom:1px solid var(--line)}
+.related a{display:flex;justify-content:space-between;gap:16px;padding:14px 0;font:700 18px/1.35 var(--sans);text-decoration:none}
+.related a span:last-child{font-weight:400;color:var(--muted)}
+.related a:hover span:last-child{color:inherit}
+
+/* külgriba */
+.aside{font-size:15px;line-height:1.6;align-self:start;position:sticky;top:24px}
+.widget{margin:0 0 30px}
+.widget h3{font:700 14px/1.4 var(--sans);color:#222;margin:0 0 6px}
+.widget p{margin:0}
+.widget ul{list-style:none;margin:0;padding:0}
+.widget li{padding:6px 0;border-bottom:1px solid var(--line)}
+.widget li:first-child{border-top:1px solid var(--line)}
+.widget a[aria-current="page"]{color:var(--ink);font-weight:700;text-decoration:none}
+.widget .tel{font:700 20px/1.3 var(--sans);color:var(--ink);text-decoration:none}
+
+/* kontakt: must nagu menüüriba */
+.contact{background:#000;color:#bbb;margin:52px 0 0;padding:40px 30px 44px}
+.contact h2{color:#fff;margin-bottom:22px}
+.contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.contact h3{font:700 14px/1.4 var(--sans);color:#fff;margin:0 0 8px;text-transform:uppercase;letter-spacing:.06em}
+.contact p{margin:0 0 6px;font-size:16px;line-height:1.55}
+.contact .tel{display:inline-block;margin:6px 0 4px;font:700 30px/1.15 var(--sans);color:#fff;text-decoration:none;letter-spacing:-.01em}
+.contact .tel:hover{color:var(--hover)}
+.contact .mail{color:#fff}
+.contact .mail:hover{color:var(--hover)}
+
+/* jalus nagu kaandar.eu */
+.colophon{border-top:4px solid #000;margin-top:0;padding:22px 0 14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;font-size:13px;line-height:1.55;color:var(--muted)}
+.colophon h3{font:700 14px/1.4 var(--sans);color:#222;margin:0 0 2px}
+.colophon p{margin:0}
+.site-info{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:8px 0 22px;font:13px/1.5 var(--sans);color:var(--muted)}
+.site-info a{font-weight:700;color:#000;text-decoration:none}
+
+/* index */
+.pages{list-style:none;margin:28px 0 0;padding:0;border-top:4px solid #000}
+.pages li{border-bottom:1px solid var(--line);padding:22px 0}
+.pages a.t{font:700 28px/1.15 var(--sans);letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+.pages a.t:hover{color:var(--hover)}
+.pages .u{display:block;font:13px/1.5 var(--sans);color:var(--muted);margin:6px 0 8px;overflow-wrap:anywhere}
+.pages p{margin:0}
+
+@media (max-width:1000px){
+  h1{font-size:52px}
+}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr;padding:28px 0 0}
+  .aside{display:none}
+}
+@media (max-width:640px){
+  body{font-size:17px;line-height:1.6}
+  .sheet{margin:0;padding:0 16px}
+  .masthead{padding:16px 0 12px}
+  .wordmark{font-size:24px}
+  .since{font-size:12px;padding-right:0}
+  .banner img{height:92px}
+  .access ul{padding:0 4px}
+  .access a{padding:0 9px;font-size:14px;line-height:44px}
+  .access .l{display:none}
+  .access .s{display:inline}
+  .layout{padding-top:20px}
+  .crumbs{margin-bottom:12px;font-size:12px}
+  h1{font-size:38px;line-height:1.05;margin-bottom:14px}
+  .lead{font-size:17px;line-height:1.55;margin-bottom:20px}
+  .actions{gap:10px}
+  .btn{width:100%;min-height:50px}
+  .block{margin-top:36px;padding-top:28px}
+  h2{font-size:23px}
+  .systems div{grid-template-columns:1fr;gap:4px;padding:16px 0}
+  .dist{font-size:16px}
+  .steps li{grid-template-columns:40px minmax(0,1fr);gap:12px}
+  .steps li::before{font-size:24px}
+  .related a{font-size:17px;flex-direction:column;gap:2px}
+  .contact{margin-top:40px;padding:30px 18px 34px}
+  .contact-grid{grid-template-columns:1fr;gap:26px}
+  .contact .tel{font-size:28px}
+  .colophon{grid-template-columns:1fr;gap:16px}
+  .pages a.t{font-size:23px}
+}
+@media (max-width:359px){
+  h1{font-size:33px}
+  .access a{padding:0 7px;font-size:13px}
+  .btn{padding:0 14px;font-size:15px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .btn,.access a,.related a{transition:background-color .15s ease,color .15s ease}
+}

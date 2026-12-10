@@ -1,0 +1,175 @@
+/* Bestvent OÜ: lisalehed (torutööd / ventilatsioon). Bränd bestvent.ee järgi: Raleway, must-valge, #3085a3 toon. */
+@font-face{font-family:"Raleway";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/raleway-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Raleway";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/raleway-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+:root{
+  --ink:#1c1c1c;      /* hero, kontakt */
+  --ink2:#222;        /* pealkirjad (bestvent.ee #222) */
+  --txt:#4a4a4a;      /* tekst (bestvent.ee #666, siin kontrastsem) */
+  --mute:#777677;     /* logo hall */
+  --bg2:#f5f5f5;      /* bestvent.ee .pfblock-gray */
+  --line:#dedede;
+  --acc:#3085a3;      /* bestvent.ee "Tehtud tööd" toon */
+  --acc-d:#236b85;
+  --pad:16px;
+  --wrap:1160px;
+  --h1fit:8;          /* pikim sõna em-ides, vt lehe <body style> */
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--txt);font:500 17px/1.65 Raleway,"Segoe UI",Arial,sans-serif;font-variant-numeric:lining-nums}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Raleway,Arial,sans-serif;color:var(--ink2);margin:0;font-weight:800;text-transform:uppercase}
+p{margin:0 0 1em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-9999px;top:8px;background:#fff;color:#000;padding:8px 14px;z-index:50}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+
+/* ---------- päis ---------- */
+.top{background:var(--ink);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:none;padding:0 var(--pad)}
+.logo{display:block;width:104px;flex:none}
+.logo img{width:104px;height:36px}
+.nav{display:none}
+.top-tel{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border:1px solid rgba(255,255,255,.35);color:#fff;text-decoration:none;font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+.top-tel svg{width:15px;height:15px}
+.top-tel .num{display:none}
+
+/* ---------- hero ---------- */
+.hero{display:grid;grid-template-columns:minmax(0,1fr);background:var(--ink);color:#d9d9d9}
+.hero-media{grid-area:1/1;position:relative;margin:0;aspect-ratio:390/318;overflow:hidden;background:#2a2a2a}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%)}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(28,28,28,.96) 0%,rgba(28,28,28,.72) 30%,rgba(28,28,28,0) 64%)}
+.hero h1{grid-area:1/1;align-self:end;position:relative;z-index:1;color:#fff;padding:0 var(--pad) 14px;font-size:min(calc((100vw - 2*var(--pad)) / var(--h1fit)),46px);line-height:1.02;letter-spacing:.04em}
+.hero h1 span{display:block}
+.hero-lead{padding:6px var(--pad) 0;margin:0 0 18px;font-size:17px;line-height:1.55;color:#cfcfcf}
+.cta{display:grid;gap:10px;padding:0 var(--pad)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 16px;text-decoration:none;font-weight:800;font-size:14px;letter-spacing:1.2px;text-transform:uppercase;white-space:nowrap;transition:background-color .2s,color .2s,border-color .2s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-w{background:#fff;color:var(--ink2)}
+.btn-w:hover{background:#e9e9e9}
+.btn-o{border:1px solid rgba(255,255,255,.45);color:#fff}
+.btn-o:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn-d{background:var(--ink2);color:#fff}
+.btn-d:hover{background:#000}
+.hero-meta{margin:22px var(--pad) 26px;padding-top:14px;border-top:1px solid rgba(255,255,255,.14);font-size:13px;line-height:1.5;color:#a9a9a9}
+
+/* ---------- sektsioonid ---------- */
+.sec{padding:64px 0}
+.sec-gray{background:var(--bg2)}
+.h2{font-size:clamp(22px,5.6vw,34px);letter-spacing:.12em;line-height:1.15;margin-bottom:22px}
+.h2::after{content:"";display:block;width:64px;height:1px;background:rgba(135,135,135,.5);margin-top:20px}
+.intro{font-size:18px;max-width:46em}
+
+/* torutööd: teenuste tabel */
+.rows{margin:34px 0 0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 40px;padding:22px 0;border-bottom:1px solid var(--line)}
+.row dt{font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:15px;color:var(--ink2)}
+.row dd{margin:0}
+
+/* foto + tekst */
+.split{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:center}
+.split figure{margin:0 calc(-1 * var(--pad))}
+.split figcaption,.cap{font-size:13px;color:#777;margin-top:10px;padding:0 var(--pad)}
+
+/* linn */
+.local{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.stat{border-left:2px solid var(--acc);padding:4px 0 4px 18px;align-self:start}
+.stat b{display:block;font-weight:800;font-size:56px;line-height:1;color:var(--ink2);letter-spacing:.02em}
+.stat span{display:block;margin-top:8px;font-size:15px;line-height:1.45;color:#666}
+
+/* ventilatsioon: 6 tööd */
+.steps{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:0 40px;counter-reset:s}
+.steps li{counter-increment:s;padding:20px 0 18px;border-top:1px solid var(--line);display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 12px}
+.steps li::before{content:counter(s,decimal-leading-zero);font-weight:300;font-size:26px;line-height:1.05;color:var(--acc)}
+.steps h3{font-size:15px;letter-spacing:.14em;margin:2px 0 6px}
+.steps p{margin:0}
+
+/* tehtud tööd */
+.works{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:30px}
+.works figure{margin:0}
+.works .big{margin:0 calc(-1 * var(--pad))}
+.works .big figcaption{padding:0 var(--pad)}
+.works figcaption{margin-top:10px;font-size:15px;line-height:1.5;color:#666}
+.works figcaption b{display:block;font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:13px;color:var(--ink2);margin-bottom:2px}
+.works figcaption a{color:var(--acc-d);font-weight:700}
+
+/* hinnapäring */
+.quote{background:var(--ink);color:#cfcfcf}
+.quote .h2{color:#fff}
+.quote .h2::after{background:rgba(255,255,255,.25)}
+.quote .intro{color:#d6d6d6}
+.quote .cta{padding:0;margin:28px 0 36px;max-width:620px}
+.quote .btn{text-transform:none;letter-spacing:.02em;font-size:17px;font-weight:700}
+.facts{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;font-size:15px;line-height:1.75;color:#aaa;border-top:1px solid rgba(255,255,255,.14);padding-top:24px}
+.facts p{margin:0}
+.facts a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+.facts strong{color:#fff;font-weight:700}
+
+/* vaata ka */
+.more{display:grid;grid-template-columns:minmax(0,1fr);border-top:1px solid var(--line)}
+.more a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 16px;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.more b{font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:clamp(16px,4.4vw,22px);color:var(--ink2)}
+.more small{grid-column:1;font-size:15px;color:#777}
+.more i{grid-column:2;grid-row:1/span 2;font-style:normal;font-size:26px;color:var(--acc);transition:transform .2s}
+.more a:hover i{transform:translateX(6px)}
+.more a:hover b{color:#000}
+
+/* jalus */
+.foot{background:#111;color:#8d8d8d;font-size:14px;padding:34px 0 96px}
+.foot .wrap{display:grid;gap:14px}
+.foot img{width:92px;height:32px;opacity:.85}
+.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.crumbs li+li::before{content:"›";margin-right:6px}
+.crumbs a{color:#cfcfcf}
+
+/* kleepuv riba (mobiil) */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px var(--pad) calc(8px + env(safe-area-inset-bottom));background:rgba(28,28,28,.97);transform:translateY(110%);visibility:hidden;transition:transform .25s ease,visibility 0s linear .25s}
+.bar.on{transform:none;visibility:visible;transition:transform .25s ease}
+.bar .btn{min-height:48px;font-size:13px;padding:0 10px}
+
+@media (min-width:600px){
+  :root{--pad:32px}
+  .cta{display:flex;flex-wrap:wrap;justify-content:flex-start}
+  .btn{padding:0 24px;letter-spacing:2px}
+  .top-tel .num{display:inline}
+  .top-tel .lbl{display:none}
+  .row{grid-template-columns:220px minmax(0,1fr)}
+  .facts{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .works{grid-template-columns:1fr 1fr}
+  .works .big{grid-column:1/-1;margin:0}
+  .works .big figcaption{padding:0}
+}
+@media (min-width:900px){
+  :root{--pad:48px}
+  .top .wrap{height:76px}
+  .logo,.logo img{width:115px;height:40px}
+  .nav{display:flex;gap:30px;margin-left:auto;margin-right:34px}
+  .nav a{color:#bdbdbd;text-decoration:none;font-size:12px;font-weight:600;letter-spacing:3px;text-transform:uppercase;padding:6px 0;border-bottom:1px solid transparent}
+  .nav a:hover{color:#fff}
+  .nav a[aria-current]{color:#fff;border-bottom-color:var(--acc)}
+  .top .wrap{max-width:var(--wrap)}
+  .hero{--edge:max(var(--pad),calc((100vw - var(--wrap)) / 2 + var(--pad)));padding-left:max(var(--pad),calc((100% - var(--wrap)) / 2 + var(--pad)));grid-template-columns:minmax(0,1fr) minmax(0,48%);grid-template-rows:1fr auto auto auto 1fr auto;min-height:clamp(560px,calc(100vh - 76px),640px)}
+  .hero-media{grid-column:2;grid-row:1/-1;aspect-ratio:auto}
+  .hero-media::after{background:linear-gradient(to right,rgba(28,28,28,.35),rgba(28,28,28,0) 22%)}
+  .hero h1{grid-column:1;grid-row:2;align-self:auto;padding:0 56px 0 0;font-size:min(calc(((100vw - var(--edge)) * .52 - 64px) / var(--h1fit)),92px);line-height:1}
+  .hero-lead{grid-column:1;grid-row:3;padding:26px 56px 0 0;margin:0 0 30px;font-size:19px;max-width:620px}
+  .hero .cta{grid-column:1;grid-row:4;padding:0 56px 0 0}
+  .hero-meta{grid-column:1;grid-row:6;margin:0 56px 34px 0}
+  .sec{padding:104px 0}
+  .split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px}
+  .split figure{margin:0}
+  .split figcaption{padding:0}
+  .local{grid-template-columns:300px minmax(0,1fr);gap:64px}
+  .stat b{font-size:84px}
+  .steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .works{gap:32px}
+  .more{grid-template-columns:1fr 1fr;gap:0 48px}
+  .foot{padding:40px 0}
+  .foot .wrap{grid-template-columns:auto 1fr auto;align-items:center;gap:28px}
+  .bar{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

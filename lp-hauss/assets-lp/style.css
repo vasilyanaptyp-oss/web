@@ -1,0 +1,222 @@
+/* Hauss Ehitus: lisalehed (teenus x koht). Värvid ja kiri hauss.ee järgi. */
+:root{
+  --dark:#212529;          /* hauss.ee päis ja jalus (Bootstrap bg-dark) */
+  --dark-2:#2c3136;
+  --red:#db241b;           /* logo punane */
+  --red-d:#b81d15;
+  --grey:#686868;          /* logo hall */
+  --pill-border:#6c757d;   /* logo raam hauss.ee-l (border-secondary) */
+  --paper:#f5f4f0;
+  --ink:#1c1f22;
+  --muted:#5b6066;
+  --line:#dedcd6;
+  --wrap:1200px;
+  --head:64px;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue","Noto Sans","Liberation Sans",Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#fff;color:var(--ink);font-family:var(--font);font-size:18px;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.015em}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:8px;background:#fff;color:var(--ink);padding:8px 14px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid #ffbf47;outline-offset:3px}
+section[id]{scroll-margin-top:calc(var(--head) + 8px)}
+
+/* ---------- päis ---------- */
+.top{position:sticky;top:0;z-index:50;background:var(--dark);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:var(--head);gap:12px}
+.logo-pill{display:inline-flex;align-items:center;background:#fff;border:3px solid var(--pill-border);border-radius:999px;padding:6px 16px;text-decoration:none;flex:none}
+.logo-pill img{height:24px;width:auto}
+.top__tel{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-weight:600;font-size:16px;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:9px 16px;white-space:nowrap}
+.top__tel:hover{border-color:#fff}
+.top__tel svg{width:18px;height:18px;flex:none}
+
+/* ---------- nupud ---------- */
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font-weight:700;font-size:17px;text-decoration:none;white-space:nowrap;transition:background-color .15s,border-color .15s,color .15s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn--red{background:var(--red);color:#fff}
+.btn--red:hover{background:var(--red-d)}
+.btn--ghost{border:2px solid rgba(255,255,255,.55);color:#fff}
+.btn--ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn--line{border:2px solid var(--ink);color:var(--ink)}
+.btn--line:hover{background:var(--ink);color:#fff}
+
+/* ---------- pealkiri: õhuke + paks, nagu hauss.ee "Telli meistri / eesti maakodu" ---------- */
+.h1-l,.h1-b{display:block}
+.h1-l{font-weight:300}
+.h1-b{font-weight:700}
+.hero h1{font-size:clamp(46px,7.4vw,104px);line-height:.98;letter-spacing:-.025em;color:#fff}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.55;color:rgba(255,255,255,.9);margin:22px 0 0;max-width:34em}
+.hero__note{margin:22px 0 0;font-size:15px;color:rgba(255,255,255,.66)}
+
+/* ---------- Tallinn: järve foto (hauss.ee taust) + ovaalne projektipilt ---------- */
+.hero--lake{position:relative;color:#fff;background:var(--dark) url(img/lake-733.webp) center bottom/cover no-repeat;overflow:hidden}
+.hero--lake::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(25,28,31,.86) 0%,rgba(25,28,31,.62) 48%,rgba(25,28,31,.30) 100%)}
+.hero--lake .hero__grid{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:34px;padding:38px 20px 44px}
+.oval{margin:0}
+.oval__img{display:block;width:100%;border-radius:999px;overflow:hidden;aspect-ratio:4/3;background:#cfd8e2;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.oval__img img{width:100%;height:100%;object-fit:cover}
+.oval figcaption{margin-top:14px;text-align:center;font-size:14px;color:rgba(255,255,255,.75)}
+@media (min-width:960px){
+  .hero--lake .hero__grid{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;min-height:calc(100vh - var(--head));min-height:calc(100svh - var(--head));max-height:900px;padding:56px 20px 64px;gap:56px}
+}
+
+/* ---------- Rae: tume pool + pilt paremal ---------- */
+.hero--split{background:var(--dark);color:#fff}
+.hero--split .split{display:grid;grid-template-columns:minmax(0,1fr)}
+.hero--split .split__text{padding:38px 20px 40px}
+.split__img{margin:0;position:relative}
+.split__img img{width:100%;height:100%;object-fit:cover;object-position:50% 70%;aspect-ratio:16/11}
+.split__img figcaption{position:absolute;left:16px;bottom:14px;font-size:13px;color:#fff;background:rgba(20,22,25,.62);padding:5px 12px;border-radius:999px}
+@media (min-width:960px){
+  .hero--split .split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:calc(100vh - var(--head));min-height:calc(100svh - var(--head));max-height:900px}
+  .hero--split .split__text{display:flex;flex-direction:column;justify-content:center;padding:64px 56px 64px max(20px,calc((100vw - var(--wrap))/2 + 20px))}
+  .split__img img{aspect-ratio:auto;position:absolute;inset:0;object-position:50% 80%}
+  .split__img figcaption{left:24px;bottom:22px}
+}
+
+/* ---------- sektsioonid ---------- */
+.sec{padding:60px 0}
+.sec--paper{background:var(--paper)}
+.sec h2{font-size:clamp(32px,4.4vw,56px);font-weight:300;letter-spacing:-.02em}
+.sec h2 b{font-weight:700}
+.sec__intro{max-width:40em;margin:20px 0 1em;color:var(--muted)}
+@media (min-width:960px){.sec{padding:110px 0}}
+
+/* projektid (Tallinn): vahelduvad read */
+.proj{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:56px;padding-top:40px;border-top:1px solid var(--line)}
+.proj:first-of-type{margin-top:44px}
+.proj h3{font-size:clamp(26px,3vw,38px);font-weight:700}
+.proj__desc{margin:12px 0 0;color:var(--muted)}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:22px;overflow:hidden;position:relative}
+.zoom img{width:100%;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.zoom:hover img{transform:scale(1.025)}
+.zoom__hint{position:absolute;right:12px;bottom:12px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center}
+.zoom__hint svg{width:18px;height:18px}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;margin:20px 0 0}
+.specs div{padding:10px 0;border-bottom:1px solid var(--line)}
+.specs dt{font-size:14px;color:var(--muted);line-height:1.3}
+.specs dd{margin:2px 0 0;font-weight:700;font-size:18px;font-variant-numeric:tabular-nums}
+@media (min-width:860px){
+  .specs{grid-template-columns:minmax(0,1fr);font-size:17px}
+  .specs div{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+  .specs dt{font-size:17px}
+  .specs dd{margin:0;font-size:17px}
+}
+.proj__more{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:22px}
+.link3d{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--red);text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px}
+.link3d:hover{color:var(--red-d)}
+.link3d svg{width:18px;height:18px}
+.variant{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;margin-top:24px;padding:14px;background:#fff;border-radius:18px;border:1px solid var(--line)}
+.variant .zoom{border-radius:12px}
+.variant p{margin:0;font-size:15.5px;line-height:1.5;color:var(--muted)}
+.variant b{color:var(--ink)}
+@media (min-width:860px){
+  .proj{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:start}
+  .proj--flip{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+  .proj--flip .proj__media{order:2}
+}
+
+/* koha tekst + vahemaad */
+.place{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.place p{max-width:36em}
+.dist{padding:22px 24px;background:var(--paper);border-radius:22px}
+.dist ul{margin:0;padding:0;list-style:none}
+.dist__t{font-size:14px;color:var(--muted);margin:0 0 6px}
+.dist li{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px dashed #c9c6be}
+.dist li:last-child{border-bottom:0}
+.dist li span:first-child{flex:none}
+.dist li i{flex:1;border-bottom:1px dotted transparent}
+.dist li b{flex:none;font-variant-numeric:tabular-nums}
+.dist__src{font-size:13px;color:var(--muted);margin:10px 0 0}
+@media (min-width:960px){.place{grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:72px;align-items:start}.place .dist-wrap{position:sticky;top:calc(var(--head) + 24px)}}
+
+/* projektide tabel (Rae) */
+.cmp{margin-top:44px;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:#fff}
+.cmp table{width:100%;border-collapse:collapse;table-layout:fixed}
+.cmp th,.cmp td{padding:12px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);font-size:15px}
+.cmp thead th{padding:12px 10px 14px;font-weight:700;font-size:15px;line-height:1.25;border-bottom:1px solid var(--line)}
+.cmp thead th:first-child{width:28%}
+.cmp tbody th{font-weight:400;color:var(--muted)}
+.cmp td{font-weight:600;font-variant-numeric:tabular-nums}
+.cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:0}
+.cmp .zoom{border-radius:12px;margin-bottom:10px}
+.cmp .zoom__hint{display:none}
+.cmp td a{font-weight:700;color:var(--red);text-decoration:none;border-bottom:2px solid currentColor}
+.cmp td .none{font-weight:400;color:var(--muted)}
+@media (min-width:700px){
+  .cmp th,.cmp td{padding:16px 22px;font-size:17px}
+  .cmp thead th{font-size:20px;padding:22px 22px 18px}
+  .cmp .zoom__hint{display:grid}
+  .cmp thead th:first-child{width:24%}
+}
+.cmp-note{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:center;margin-top:22px}
+.cmp-note .zoom{max-width:220px;border-radius:14px}
+.cmp-note p{margin:0;color:var(--muted)}
+@media (min-width:700px){.cmp-note{grid-template-columns:220px minmax(0,1fr);gap:26px}}
+
+/* ---------- kontakt (tume, nagu hauss.ee jalus) ---------- */
+.contact{background:var(--dark);color:#fff;padding:60px 0}
+.contact h2{font-size:clamp(34px,5vw,64px);font-weight:300;letter-spacing:-.02em}
+.contact h2 b{font-weight:700}
+.contact__grid{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.contact__lead{color:rgba(255,255,255,.82);margin:20px 0 0;max-width:32em}
+.contact dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.contact dt{font-size:14px;color:rgba(255,255,255,.6);padding-top:16px}
+.contact dd{margin:0;padding:2px 0 16px;border-bottom:1px solid rgba(255,255,255,.14);font-size:19px}
+.contact dd a{text-decoration:none;font-weight:600}
+.contact dd a:hover{text-decoration:underline}
+.contact dd small{display:block;font-size:15px;color:rgba(255,255,255,.7);margin-top:4px}
+@media (min-width:960px){.contact{padding:110px 0}.contact__grid{grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:72px;align-items:start}}
+
+/* ---------- jalus ---------- */
+.foot{background:#181b1e;color:rgba(255,255,255,.66);font-size:15px;padding:34px 0 40px}
+.foot .wrap{display:grid;gap:18px}
+.foot nav{display:flex;flex-wrap:wrap;gap:10px 22px}
+.foot a{color:#fff;text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.crumbs{font-size:14px}
+.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.crumbs li+li::before{content:"›";margin-right:6px;color:rgba(255,255,255,.45)}
+.foot__reg{margin:0}
+
+/* ---------- pildivaade ---------- */
+.lb{border:0;padding:0;background:transparent;max-width:min(1200px,94vw);max-height:92vh;overflow:visible}
+.lb::backdrop{background:rgba(12,14,16,.88)}
+.lb img{max-width:min(1200px,94vw);max-height:82vh;width:auto;height:auto;border-radius:14px}
+.lb p{color:#fff;text-align:center;margin:12px 0 0;font-size:15px}
+.lb__x{position:absolute;top:-14px;right:-6px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
+
+/* ---------- näidise loend (index) ---------- */
+.ix{padding:56px 0 80px}
+.ix h1{font-size:clamp(30px,4vw,48px);font-weight:300}
+.ix h1 b{font-weight:700}
+.ix__list{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:34px}
+.ix__item{display:block;text-decoration:none;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#fff}
+.ix__item img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.ix__item span{display:block;padding:18px 22px;font-size:22px;font-weight:700}
+.ix__item small{display:block;font-size:15px;font-weight:400;color:var(--muted)}
+.ix__item:hover span{color:var(--red)}
+@media (min-width:760px){.ix__list{grid-template-columns:1fr 1fr}}
+
+/* ---------- telefon: kompaktne esimene ekraan ---------- */
+@media (max-width:599px){
+  .hero__note{display:none}
+  .lead{font-size:17.5px;margin-top:16px}
+  .cta--hero{margin-top:22px}
+  .hero--lake .hero__grid{padding:28px 20px 36px;gap:26px}
+  .hero--split .split__text{padding:28px 20px 28px}
+  .contact .dup{display:none}
+}
+@media (max-width:439px){
+  .cta--hero{flex-wrap:nowrap}
+  .cta--hero .btn--mail{width:54px;flex:none;padding:0}
+  .cta--hero .btn--mail span{display:none}
+}

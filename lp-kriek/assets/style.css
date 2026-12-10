@@ -1,0 +1,194 @@
+/* SIA KRIEK: lapas pa pakalpojumiem. Krāsas no kriek.lv/stils.css (#686957, melns, balts 70 % / 85 %) */
+@font-face{font-family:"Archivo";src:url(fonts/archivo-lv.woff2) format("woff2");font-weight:500 900;font-style:normal;font-display:swap}
+:root{
+  --olive:#686957;          /* kriek.lv body background */
+  --ink:#111;
+  --card:#d2d2cd;           /* rgba(255,255,255,.7) virs #686957 (kriek.lv .vizitkarte) */
+  --paper:#e8e8e5;          /* rgba(255,255,255,.85) virs #686957 (kriek.lv .vizitkarte:hover) */
+  --line:rgba(0,0,0,.2);    /* kriek.lv .vizitkarte border */
+  --w70:rgba(255,255,255,.7);
+  --max:1240px;
+  --g:clamp(16px,4.4vw,48px);
+  --head:72px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--head) + 12px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Arial,Helvetica,sans-serif;overflow-wrap:break-word}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+p{margin:0 0 1em}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--g);padding-right:var(--g)}
+.skip{position:absolute;left:-9999px;top:8px}
+.skip:focus{left:16px;z-index:60;background:#fff;padding:8px 12px;border-radius:8px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.sec-ink :focus-visible{outline-color:#fff}
+.disp,h1,h2,h3{font-family:"Archivo",Arial,Helvetica,sans-serif}
+h1,h2,.types li,.tel-big,.cross .big{overflow-wrap:normal}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:var(--olive);border-bottom:1px solid rgba(0,0,0,.14)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:var(--head)}
+.brand{display:block;flex:none}
+.brand img{height:54px;width:auto}
+.top-tel{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--w70);font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
+.top-tel svg{width:16px;height:16px;flex:none}
+.top-tel:hover{background:rgba(255,255,255,.85)}
+
+/* hero */
+.hero{background:var(--olive);overflow:hidden}
+.hero-in{display:grid;grid-template-columns:minmax(0,1fr)}
+.hero-text{padding:14px var(--g) 28px}
+.crumb{margin:0;font-size:13px;line-height:1.4}
+.crumb a{text-decoration:none;border-bottom:1px solid var(--line)}
+.crumb span{opacity:.75}
+h1{font-weight:850;text-transform:uppercase;font-size:clamp(36px,11.4vw,112px);line-height:.95;letter-spacing:-.018em;margin:18px 0 18px}
+h1 .soft{display:block}
+.lead{font-size:18px;line-height:1.5;max-width:31em;margin:0 0 22px}
+.btns{display:grid;grid-template-columns:minmax(0,1fr) 56px;gap:10px;max-width:520px}
+.btn-alt .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.btn-alt{padding:0}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 20px;border-radius:12px;font-weight:700;font-size:17px;text-decoration:none;text-align:center;white-space:nowrap;transition:transform .25s ease,background-color .25s ease}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-main{background:var(--ink);color:#fff}
+.btn-main:hover{transform:translateY(-2px);background:#000}
+.btn-alt{background:var(--w70);border:1px solid var(--line)}
+.btn-alt:hover{transform:translateY(-2px);background:rgba(255,255,255,.85)}
+.note{display:none;font-size:14px;line-height:1.45;margin:14px 0 0;max-width:34em}
+
+/* K zīme: kāts + piecstūris ar foto (no KRIEK logo) */
+.kmark{position:relative;display:grid;grid-template-columns:9% 1fr;align-items:center;padding:0 0 0 var(--g)}
+.kmark .stem{height:56%;background:var(--ink);align-self:center}
+.kmark .shape{clip-path:polygon(34% 0,100% 0,100% 100%,34% 100%,0 50%);aspect-ratio:16/10;overflow:hidden;background:#3d3e33}
+.kmark .shape img{width:100%;height:100%;object-fit:cover}
+
+/* sections */
+.sec{padding:clamp(56px,9vw,124px) 0}
+.sec-paper{background:var(--paper)}
+.sec-card{background:var(--card)}
+.sec-olive{background:var(--olive)}
+.sec-ink{background:var(--ink);color:#fff}
+h2{font-weight:820;text-transform:uppercase;font-size:clamp(30px,6.6vw,66px);line-height:.98;letter-spacing:-.012em;margin:0 0 22px}
+h3{font-weight:750;font-size:21px;line-height:1.25;margin:0}
+.intro{font-size:19px;line-height:1.55;max-width:34em}
+.cols{display:grid;gap:18px}
+
+/* rows (pakalpojumi) */
+.rows{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.rows li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:4px 14px;padding:22px 0;border-top:1px solid var(--line)}
+.rows .n{font-family:"Archivo",Arial,sans-serif;font-weight:800;font-size:17px;color:var(--olive);line-height:1.5}
+.rows p{grid-column:2;margin:4px 0 0}
+.rows .more{grid-column:2;margin-top:8px;font-weight:700}
+.more{display:inline-flex;align-items:center;gap:6px;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:2px}
+
+/* places (pilsētas daļa) */
+.places{display:grid;gap:0;margin-top:8px}
+.place{padding:22px 0;border-top:1px solid var(--line)}
+.place h3{font-size:19px;text-transform:uppercase;letter-spacing:.01em;margin-bottom:6px}
+.place p{margin:0}
+
+/* steps */
+.steps{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:0}
+.steps li{border-top:2px solid var(--ink);padding:16px 0 26px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:2px 12px}
+.steps .num{font-family:"Archivo",Arial,sans-serif;font-weight:900;font-size:46px;line-height:.9;color:var(--olive);grid-row:span 2}
+.steps p{margin:6px 0 0}
+
+/* grīdas segumu saraksts */
+.types{list-style:none;margin:6px 0 26px;padding:0;border-top:1px solid var(--line)}
+.types li{font-family:"Archivo",Arial,sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(28px,7.4vw,58px);line-height:1.05;letter-spacing:-.01em;padding:12px 0 10px;border-bottom:1px solid var(--line)}
+.checks{display:grid;gap:0;margin:24px 0 0;border-bottom:1px solid var(--line)}
+.checks div{padding:18px 0;border-top:1px solid var(--line)}
+.checks dt{font-family:"Archivo",Arial,sans-serif;font-weight:800;text-transform:uppercase;font-size:18px;margin:0 0 4px}
+.checks dd{margin:0}
+
+/* cross link */
+.cross{display:grid;gap:18px;align-items:end}
+.cross .big{font-family:"Archivo",Arial,sans-serif;font-weight:820;text-transform:uppercase;font-size:clamp(26px,5.6vw,52px);line-height:1;text-decoration:none;display:inline-flex;align-items:center;gap:.3em;border-bottom:3px solid var(--ink);padding-bottom:6px}
+.cross .big:hover{color:#000;border-color:var(--olive)}
+
+/* contact */
+.contact h2{color:#fff}
+.contact .lead2{font-size:19px;line-height:1.55;max-width:30em;color:#e8e8e5}
+.tel-big{display:inline-block;font-family:"Archivo",Arial,sans-serif;font-weight:820;font-size:clamp(34px,9vw,84px);line-height:1;letter-spacing:-.015em;color:#fff;text-decoration:none;margin:10px 0 14px;white-space:nowrap}
+.tel-big:hover{color:var(--card)}
+.mail-big{display:inline-block;font-size:clamp(20px,3.4vw,28px);color:#fff;text-decoration:none;border-bottom:2px solid rgba(255,255,255,.45);padding-bottom:2px}
+.mail-big:hover{border-color:#fff}
+.social{list-style:none;padding:0;margin:30px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.social a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid rgba(255,255,255,.3);border-radius:12px;color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+.social a:hover{background:rgba(255,255,255,.08)}
+.legal-note{font-size:14px;line-height:1.5;color:#b9b9b2;margin:30px 0 0;max-width:40em}
+
+/* footer */
+.foot{background:var(--olive);padding:36px 0 40px;font-size:14px;line-height:1.5}
+.foot .wrap{display:grid;gap:22px}
+.foot img{height:64px;width:auto}
+.foot nav ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.foot nav a{font-weight:700;text-decoration:none;border-bottom:1px solid var(--line)}
+.foot nav a[aria-current]{border-bottom-color:var(--ink)}
+.foot .legal{margin:0}
+
+/* index (paraugs) */
+.idx{min-height:100vh;min-height:100svh;background:var(--olive);display:grid;align-content:center;padding:48px 0}
+.idx .wrap{display:grid;gap:26px;max-width:880px}
+.idx img{height:96px;width:auto}
+.idx .say{font-family:"Archivo",Arial,sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(26px,6vw,46px);line-height:1.02;margin:0}
+.idx ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.idx a.card{display:grid;gap:4px;padding:20px 22px;border:1px solid var(--line);border-radius:12px;background:var(--w70);text-decoration:none;transition:transform .25s ease,background-color .25s ease}
+.idx a.card:hover{transform:translateY(-3px);background:rgba(255,255,255,.85)}
+.idx a.card b{font-family:"Archivo",Arial,sans-serif;font-weight:800;font-size:22px;line-height:1.2}
+.idx a.card span{font-size:15px;opacity:.8}
+
+/* kontrasts uz #686957: melns teksts tikai lielam virsrakstam (3,4:1), parastais teksts balts (5,6:1) */
+.hero .crumb,.hero .lead,.hero .note,.sec-olive .intro,.sec-olive p{color:#fff}
+.hero .crumb a{border-bottom-color:rgba(255,255,255,.55)}
+.hero .crumb span{opacity:.9}
+.hero h1,.sec-olive h2,.types li{color:#000}
+.sec-olive .types{border-color:rgba(0,0,0,.28)}
+.sec-olive .types li{border-color:rgba(0,0,0,.28)}
+.foot{background:var(--ink);color:#e8e8e5;border-top:1px solid rgba(255,255,255,.12)}
+.foot a{color:#fff}
+.foot nav a{border-bottom-color:rgba(255,255,255,.35)}
+.foot nav a[aria-current]{border-bottom-color:#fff}
+
+@media (min-width:600px){
+  .btns{grid-template-columns:auto auto;justify-content:start}
+  .btn-alt{padding:0 20px}
+  .btn-alt .t{position:static;width:auto;height:auto;overflow:visible;clip:auto}
+  .kmark{grid-template-columns:7% 1fr}
+  .note{display:block}
+}
+@media (min-width:900px){
+  :root{--head:84px}
+  .brand img{height:64px}
+  .top-tel{font-size:16px;padding:0 18px}
+  .hero-in{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);min-height:calc(100vh - var(--head));min-height:calc(100svh - var(--head));max-height:980px}
+  .hero-text{align-self:center;padding:40px 24px 64px max(var(--g),calc((100vw - var(--max))/2 + var(--g)))}
+  h1{margin:26px 0 24px;font-size:clamp(64px,6.6vw,100px)}
+  .lead{font-size:20px}
+  .kmark{padding:0;grid-template-columns:11% 1fr;height:100%}
+  .kmark .stem{height:54%}
+  .kmark .shape{aspect-ratio:auto;height:100%;clip-path:polygon(40% 0,100% 0,100% 100%,40% 100%,0 50%)}
+  .cols{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px;align-items:start}
+  .cols .stick{position:sticky;top:calc(var(--head) + 32px)}
+  .rows li{grid-template-columns:56px minmax(0,1fr) minmax(0,1.25fr);gap:24px;align-items:baseline;padding:28px 0}
+  .rows p{grid-column:auto;margin:0}
+  .rows .more{grid-column:3;margin-top:-10px}
+  .places{grid-template-columns:1fr 1fr;column-gap:40px}
+  .steps{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+  .steps.s3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .steps li{grid-template-columns:minmax(0,1fr);padding-top:20px}
+  .steps .num{font-size:72px;grid-row:auto;margin-bottom:14px}
+  .types li{font-size:clamp(40px,4.4vw,60px);padding:14px 0 12px}
+  .checks{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px;border-bottom:0}
+  .cross{grid-template-columns:minmax(0,1fr) auto}
+  .foot .wrap{grid-template-columns:auto 1fr auto;align-items:center;gap:40px}
+  .tel-big{font-size:clamp(44px,5vw,76px)}
+  .foot nav ul{display:flex;gap:22px;flex-wrap:wrap}
+}
+@media (max-width:359px){
+  .brand img{height:46px}
+  .top-tel{padding:0 10px;font-size:14px}
+  .top-tel svg{display:none}
+  .btn-main{font-size:15px;padding:0 10px;gap:6px}
+  .btn-main svg{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

@@ -1,0 +1,232 @@
+/* HepfTech: papildu lapas. Zīmols no hepftech.lv: #17202a, Roboto, 3px stūri, tērauda karkasa zīmējums. */
+@font-face{font-family:"Roboto";src:url("roboto-var-lv.woff2") format("woff2");font-weight:100 900;font-stretch:75% 100%;font-style:normal;font-display:swap}
+:root{--ink:#17202a;--ink2:#243241;--muted:#56616c;--line:#dde1e5;--warm:#f9f7f6;--wrap:1240px;--pad:32px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:88px}
+body{font-family:"Roboto",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.62;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:16px;top:8px;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{width:auto;height:auto;clip-path:none;z-index:100;background:#fff;padding:8px 14px;border:2px solid var(--ink)}
+
+/* galvene */
+.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.logo{display:block;flex:0 0 auto}
+.logo img{height:32px;width:auto}
+.top-actions{display:flex;align-items:center;gap:26px}
+.top-phone{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:16px;text-decoration:none;letter-spacing:.01em;white-space:nowrap}
+.top-phone:hover{text-decoration:underline}
+.top-tel-m{display:none}
+.ico{width:18px;height:18px;flex:0 0 auto;fill:currentColor}
+
+/* pogas: kā hepftech.lv .btn */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:3px;border:2px solid var(--ink);background:var(--ink);color:#fff;font:600 16px/1.2 "Roboto",sans-serif;text-decoration:none;white-space:nowrap;transition:background-color .3s,color .3s,border-color .3s}
+.btn:hover{background:#fff;color:var(--ink)}
+.btn--ghost{background:transparent;color:var(--ink)}
+.btn--ghost:hover{background:var(--ink);color:#fff}
+.btn--sm{min-height:44px;padding:0 20px;font-size:15px}
+.btn--light{background:#fff;color:var(--ink);border-color:#fff}
+.btn--light:hover{background:transparent;color:#fff;border-color:#fff}
+.btn--line{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn--line:hover{background:#fff;color:var(--ink);border-color:#fff}
+
+/* virsraksti */
+.h1{font-size:clamp(40px,7.1vw,104px);line-height:.95;font-weight:800;font-stretch:80%;letter-spacing:-.012em}
+.h2{font-size:clamp(32px,4.1vw,58px);line-height:1;font-weight:800;font-stretch:82%;letter-spacing:-.01em}
+.lead{font-size:20px;line-height:1.55}
+.meta{font-size:14px;color:var(--muted);margin-top:22px}
+
+/* pirmais ekrāns: tērauda karkasa zīmējums kā hepftech.lv fonā */
+.hero{position:relative;padding:64px 0 88px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:url("drawing-1820.webp") right top/auto 100% no-repeat;opacity:.5;-webkit-mask-image:linear-gradient(90deg,transparent 8%,#000 62%);mask-image:linear-gradient(90deg,transparent 8%,#000 62%);pointer-events:none}
+.hero>.wrap{position:relative}
+.hero-grid{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:end;margin-top:48px}
+.hero-copy .lead{max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-photo img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:3px;box-shadow:3px 3px 10px rgba(23,32,42,.18)}
+.hero .h1,.hero-photo{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.hero-photo{animation-delay:.12s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.hero .h1,.hero-photo{animation:none}}
+
+/* otrais pirmā ekrāna variants: foto pa kreisi */
+.hero--b{padding:56px 0 88px}
+.hero--b .hero-grid{grid-template-columns:7fr 5fr;align-items:center;margin-top:0;gap:64px}
+.hero--b .hero-photo{grid-column:1;grid-row:1}
+.hero--b .hero-copy{grid-column:2;grid-row:1}
+.hero--b .h1{font-size:clamp(40px,5.5vw,82px);margin-bottom:28px}
+.hero--b .hero-photo img{aspect-ratio:4/3}
+.hero--b::before{background-position:left top;-webkit-mask-image:linear-gradient(270deg,transparent 10%,#000 70%);mask-image:linear-gradient(270deg,transparent 10%,#000 70%)}
+
+/* sadaļas */
+.sec{padding:112px 0}
+.warm{background:var(--warm)}
+.split{display:grid;grid-template-columns:4fr 8fr;gap:64px}
+.split-head{position:sticky;top:120px;align-self:start}
+.intro{margin-top:20px;color:var(--muted);max-width:30em}
+
+/* darbu saraksts */
+.rows{list-style:none;border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:1fr 232px;grid-template-areas:"head img" "text img";column-gap:36px;padding:30px 0;border-bottom:1px solid var(--line)}
+.row-head{grid-area:head;display:flex;align-items:baseline;gap:18px}
+.row-n{flex:0 0 34px;font-size:15px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+.row h3{font-size:25px;line-height:1.2;font-weight:700;font-stretch:88%}
+.row p{grid-area:text;margin:10px 0 0 52px;color:var(--muted);font-size:16.5px;max-width:34em}
+.row img{grid-area:img;width:232px;aspect-ratio:3/2;object-fit:cover;border-radius:3px}
+
+/* pilsēta */
+.town-grid{display:grid;grid-template-columns:7fr 5fr;gap:80px;align-items:start}
+.town-text p{margin-top:18px;max-width:36em}
+.town-text .h2+p{margin-top:28px}
+.dist{border-top:2px solid var(--ink);margin-top:8px}
+.dist>div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.dist dt{font-weight:500}
+.dist dd{font-size:30px;line-height:1;font-weight:800;font-stretch:78%;white-space:nowrap}
+.dist-note{font-size:13px;color:var(--muted);margin-top:12px}
+
+/* 44 km */
+.km-grid{display:grid;grid-template-columns:6fr 6fr;gap:72px;align-items:start}
+.km-num{font-size:clamp(104px,15vw,216px);line-height:.82;font-weight:800;font-stretch:75%;letter-spacing:-.02em}
+.km-num span{font-size:.3em;font-weight:700;letter-spacing:0;margin-left:.1em}
+.dim{display:flex;align-items:center;gap:14px;margin-top:34px;font-size:14px;color:var(--muted);max-width:560px}
+.dim-line{flex:1;height:1px;background:var(--ink);position:relative;min-width:40px}
+.dim-line::before,.dim-line::after{content:"";position:absolute;top:-6px;width:1px;height:13px;background:var(--ink)}
+.dim-line::before{left:0}
+.dim-line::after{right:0}
+.km-text p{margin-top:18px;max-width:36em}
+.km-text .h2+p{margin-top:26px}
+
+/* karkass un apšuvums */
+.env-head{max-width:46em}
+.env-head p{margin-top:22px;color:var(--muted)}
+.env-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:52px}
+.env-photos figure{margin:0}
+.env-photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
+.env-photos figcaption{font-size:14px;font-weight:600;margin-top:10px}
+.spec{display:grid;grid-template-columns:1fr 1fr;column-gap:56px;margin-top:48px;border-top:2px solid var(--ink)}
+.spec>div{padding:20px 0;border-bottom:1px solid var(--line)}
+.spec dt{font-size:20px;font-weight:700;font-stretch:90%}
+.spec dd{color:var(--muted);margin-top:4px}
+
+/* rasējumi: tumšā josla */
+.band{position:relative;background:var(--ink);color:#fff;overflow:hidden}
+.band::before{content:"";position:absolute;inset:0;background:url("drawing-1820.webp") center/cover no-repeat;filter:invert(1);opacity:.08;pointer-events:none}
+.band>.wrap{position:relative}
+.band-grid{display:grid;grid-template-columns:7fr 5fr;gap:72px;align-items:end}
+.band .h2{color:#fff}
+.band p{margin-top:24px;max-width:34em;color:rgba(255,255,255,.86)}
+.band ul{list-style:none;margin-top:22px;border-top:1px solid rgba(255,255,255,.35);max-width:34em}
+.band li{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.band-actions{display:flex;flex-direction:column;gap:12px}
+.band-actions .btn{width:100%}
+.band-form{margin-top:6px;font-size:15px;color:rgba(255,255,255,.8)}
+.band-form a{color:#fff}
+
+/* citas lapas */
+.next{padding:88px 0 24px}
+.next-label{font-size:15px;color:var(--muted);margin-bottom:8px}
+.next-list{border-top:2px solid var(--ink)}
+.next-list a{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;border-bottom:1px solid var(--line);font-size:clamp(22px,2.9vw,36px);line-height:1.15;font-weight:700;font-stretch:85%;text-decoration:none}
+.next-list a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.arr{flex:0 0 auto;width:28px;height:28px;transition:transform .3s}
+.next-list a:hover .arr{transform:translateX(6px)}
+.next-list a.small{font-size:18px;font-weight:500;font-stretch:100%}
+.next-list a.small .arr{width:20px;height:20px}
+
+/* kājene */
+.foot{padding:64px 0 36px;font-size:15px}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:48px;padding-top:40px;border-top:1px solid var(--line)}
+.foot-logo img{height:28px;width:auto}
+.foot-tag{margin-top:14px;font-weight:600}
+.foot h2{font-size:16px;font-weight:700;margin-bottom:10px}
+.foot ul{list-style:none}
+.foot li{padding:3px 0}
+.foot a{text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:44px;font-size:13px;color:var(--muted)}
+.crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.crumbs li+li::before{content:"/";margin-right:6px;color:var(--line)}
+
+/* parauga saraksts */
+.ix{min-height:100vh;display:flex;flex-direction:column}
+.ix main{flex:1;padding:72px 0}
+.ix-list{list-style:none;margin-top:40px;border-top:2px solid var(--ink)}
+.ix-list a{display:grid;grid-template-columns:120px 1fr auto;gap:28px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.ix-list img{width:120px;aspect-ratio:3/2;object-fit:cover;border-radius:3px}
+.ix-list strong{display:block;font-size:clamp(20px,2.4vw,30px);line-height:1.15;font-weight:700;font-stretch:85%}
+.ix-list span{display:block;margin-top:6px;font-size:14px;color:var(--muted);overflow-wrap:anywhere}
+.ix-list a:hover strong{text-decoration:underline}
+
+/* planšete */
+@media (max-width:1080px){
+  .hero-grid,.hero--b .hero-grid{gap:40px}
+  .split,.town-grid,.km-grid,.band-grid{gap:48px}
+  .row{grid-template-columns:1fr 180px}
+  .row img{width:180px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .foot-grid>div:first-child{grid-column:1/-1}
+}
+@media (max-width:860px){
+  :root{--pad:24px}
+  .sec{padding:80px 0}
+  .split,.town-grid,.km-grid,.band-grid{grid-template-columns:1fr}
+  .split-head{position:static}
+  .band-actions{max-width:420px}
+}
+/* telefons */
+@media (max-width:760px){
+  :root{--pad:16px}
+  html{scroll-padding-top:72px}
+  body{font-size:16.5px}
+  .top .wrap{height:60px}
+  .logo img{height:25px}
+  .top-phone,.top-call{display:none}
+  .top-tel-m{display:inline-flex}
+  .top .btn--sm{min-height:40px;padding:0 14px}
+  .hero,.hero--b{padding:22px 0 48px}
+  .hero::before{background-size:auto 46%;opacity:.4;-webkit-mask-image:none;mask-image:none}
+  .h1,.hero--b .h1{font-size:clamp(34px,10.4vw,46px);line-height:.98;margin-bottom:0}
+  .hero-grid,.hero--b .hero-grid{display:flex;flex-direction:column;align-items:stretch;gap:0;margin-top:16px}
+  .hero-copy{display:contents}
+  .hero--b .hero-copy .h1{order:0}
+  .hero-photo{order:1;margin-top:18px}
+  .hero--b .hero-photo{margin-top:18px}
+  .hero-photo{margin-left:calc(-1 * var(--pad));margin-right:calc(-1 * var(--pad))}
+  .hero-photo img,.hero--b .hero-photo img{aspect-ratio:4/3;border-radius:0;box-shadow:none}
+  .cta{order:2;margin-top:14px;flex-wrap:nowrap;gap:10px}
+  .cta .btn{flex:1 1 0;min-width:0;padding:0 10px;font-size:15.5px}
+  .hero-copy .lead{order:3;margin-top:20px;font-size:17px}
+  .meta{order:4;margin-top:14px;font-size:13.5px}
+  .sec{padding:64px 0}
+  .rows{margin-top:0}
+  .row{grid-template-columns:1fr 92px;grid-template-areas:"head img" "text text";column-gap:16px;padding:22px 0}
+  .row-head{flex-direction:column;gap:4px}
+  .row-n{flex:none}
+  .row h3{font-size:21px}
+  .row p{margin:10px 0 0;font-size:16px}
+  .row img{width:92px;align-self:start}
+  .dist dd{font-size:26px}
+  .km-num{font-size:clamp(96px,33vw,150px)}
+  .env-photos{grid-template-columns:1fr 1fr;gap:10px;margin-top:32px}
+  .env-photos img{aspect-ratio:1/1}
+  .env-photos figcaption{font-size:13px}
+  .spec{grid-template-columns:1fr;margin-top:32px}
+  .spec dt{font-size:18px}
+  .band-actions{max-width:none}
+  .next{padding:56px 0 8px}
+  .next-list a{padding:20px 0}
+  .foot{padding:40px 0 28px}
+  .foot-grid{grid-template-columns:1fr;gap:28px;padding-top:32px}
+  .foot-grid>div:first-child{grid-column:auto}
+  .ix main{padding:40px 0}
+  .ix-list a{grid-template-columns:84px 1fr;gap:16px}
+  .ix-list img{width:84px}
+  .ix-list .arr{display:none}
+}
+@media (max-width:350px){
+  .cta .btn{font-size:14.5px;padding:0 6px;gap:6px}
+  .cta .btn .ico{display:none}
+}
