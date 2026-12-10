@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>PX Argentica · logo variandid</title>
+<style>
+  :root{--ink:#0e1419;--paper:#eef0ee;--line:rgba(14,20,25,.14)}
+  *{box-sizing:border-box}
+  body{margin:0;background:#f6f7f6;color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+  header{padding:32px clamp(16px,4vw,48px) 8px}
+  h1{font-size:22px;margin:0 0 4px}
+  header p{margin:0;color:#53606b;max-width:70ch}
+  .v{margin:24px clamp(16px,4vw,48px);border:1px solid var(--line);background:#fff}
+  .v h2{font-size:18px;margin:0;padding:16px 20px;border-bottom:1px solid var(--line)}
+  .v h2 span{font-weight:400;color:#53606b}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+  .cell{padding:28px 24px;display:flex;flex-direction:column;gap:14px;border-bottom:1px solid var(--line)}
+  .cell small{color:#53606b;font-size:13px}
+  .light{background:#fff}
+  .dark{background:var(--ink);color:#cfd5d8}
+  .dark small{color:#9aa6ad}
+  .photo{background:#56697a url("taust-tallinn.webp") center 30%/cover}
+  .photo small{color:#fff}
+  .cell>img{align-self:flex-start}
+  .big img{height:clamp(64px,10vw,120px);width:auto;max-width:100%}
+  .small img{height:32px;width:auto;max-width:100%}
+  .row{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .ico img{height:32px;width:32px}
+  .ico .b{height:64px;width:64px}
+</style>
+</head>
+<body>
+<header>
+  <h1>PX Argentica OÜ: kolm logo varianti</h1>
+  <p>Iga variant on kahes värvis (tume heledale taustale, hele tumedale taustale), suur ja väike (32 px kõrge). Kõik failid on SVG-kontuurid, fondi pole vaja.</p>
+</header>
+
+<section class="v">
+  <h2>1. Käekiri <span>(Viner Hand ITC vaimus)</span></h2>
+  <div class="grid">
+    <div class="cell light big"><small>Valgel</small><img src="v1-kasikiri-tume.svg" alt="Variant 1 tume"></div>
+    <div class="cell dark big"><small>Tumedal</small><img src="v1-kasikiri-hele.svg" alt="Variant 1 hele"></div>
+    <div class="cell light small"><small>32 px</small><div class="row"><img src="v1-kasikiri-tume.svg" alt=""></div></div>
+    <div class="cell photo small"><small>Lehe päises, foto peal</small><div class="row"><img src="v1-kasikiri-hele.svg" alt=""></div></div>
+  </div>
+</section>
+
+<section class="v">
+  <h2>2. Joonis <span>(AIK-Projekti logo vaimus: peenike joon + laiad suurtähed)</span></h2>
+  <div class="grid">
+    <div class="cell light big"><small>Valgel</small><img src="v2-joonis-tume.svg" alt="Variant 2 tume"></div>
+    <div class="cell dark big"><small>Tumedal</small><img src="v2-joonis-hele.svg" alt="Variant 2 hele"></div>
+    <div class="cell light small"><small>32 px, ühe rea versioon (päise jaoks)</small><div class="row"><img src="v2-joonis-rida-tume.svg" alt=""></div></div>
+    <div class="cell photo small"><small>Lehe päises, foto peal (ühe rea versioon)</small><div class="row"><img src="v2-joonis-rida-hele.svg" alt=""></div></div>
+    <div class="cell light big"><small>Ühe rea versioon, suur</small><img src="v2-joonis-rida-tume.svg" alt="Variant 2 ühe reaga"></div>
+    <div class="cell light small"><small>Viide: AIK-Projekti logo (sama sinine joon, avatud A-täht, laiad suurtähed)</small><img src="viide-aik-projekt.png" alt="AIK-Projekti logo" style="height:64px"></div>
+  </div>
+</section>
+
+<section class="v">
+  <h2>3. Lihtne <span>(uuem ja lihtsam, sobib lehe kirjaga)</span></h2>
+  <div class="grid">
+    <div class="cell light big"><small>Valgel</small><img src="v3-lihtne-tume.svg" alt="Variant 3 tume"></div>
+    <div class="cell dark big"><small>Tumedal</small><img src="v3-lihtne-hele.svg" alt="Variant 3 hele"></div>
+    <div class="cell light small"><small>32 px ja ikoon</small><div class="row"><img src="v3-lihtne-tume.svg" alt=""><span class="ico"><img src="v3-ikoon.svg" alt=""> <img class="b" src="v3-ikoon.svg" alt=""></span></div></div>
+    <div class="cell photo small"><small>Lehe päises, foto peal</small><div class="row"><img src="v3-lihtne-hele.svg" alt=""></div></div>
+  </div>
+</section>
+</body>
+</html>
