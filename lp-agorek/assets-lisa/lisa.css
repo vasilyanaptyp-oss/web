@@ -71,9 +71,9 @@ ul{padding:0;list-style:none}
 @media(min-width:960px){.svc{grid-template-columns:5fr 6fr;gap:80px}}
 .svc__say{font-size:clamp(24px,2.5vw,32px);line-height:1.35;color:var(--ink)}
 .svc__say em{font-style:normal;color:var(--cyan-t)}
-.svc__num{margin-top:36px;display:flex;gap:40px;flex-wrap:wrap;align-items:flex-end}
+.svc__num{margin-top:36px;display:flex;gap:40px;flex-wrap:wrap;align-items:flex-start}
 .svc__num div{font-size:15px;color:var(--muted);line-height:1.35}
-.svc__pre{display:block;font-size:15px;color:var(--muted);margin-bottom:2px}
+.svc__pre{display:block;font-size:15px;color:var(--muted);margin-bottom:2px;white-space:nowrap}
 .svc__num strong{display:block;font-weight:400;font-size:clamp(56px,6vw,84px);line-height:1;color:var(--teal);letter-spacing:-.02em;margin-bottom:6px}
 .svc__list{border-top:1px solid var(--line)}
 .svc__list li{display:grid;grid-template-columns:1fr;gap:6px;padding:22px 0;border-bottom:1px solid var(--line)}
@@ -260,7 +260,7 @@ ul{padding:0;list-style:none}
 
 /* näidise loend (index) */
 .demo{min-height:100vh;background:var(--page)}
-.demo__head{padding:clamp(40px,6vw,72px) 0 0}
+.demo__head{padding-top:clamp(40px,6vw,72px)}
 .demo__note{font-size:clamp(26px,3.2vw,40px);line-height:1.25;color:var(--ink);max-width:820px;margin-top:28px}
 .demo__note span{color:var(--cyan-t)}
 .demo__list{display:grid;gap:24px;margin:44px 0 64px}

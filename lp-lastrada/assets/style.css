@@ -181,6 +181,20 @@ h3{font-size:19px;line-height:1.15}
 .callbar.on{transform:none}
 .callbar .btn{width:100%;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 
+/* phone: headline over the dark trees at the top, the road stays visible in the middle, buttons at the bottom */
+@media (max-width:599px){
+  .hero{align-items:stretch}
+  .hero-in{display:flex;padding:26px 0 22px}
+  .hbox{display:flex;flex-direction:column;flex:1}
+  .hero .cta{margin-top:auto;grid-template-columns:1fr 54px}
+  .hero .btn-ghost{padding:0}
+  .hero .btn-ghost span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .hero::after{background:linear-gradient(180deg,rgba(10,10,11,.88) 0,rgba(10,10,11,.74) 250px,rgba(10,10,11,.06) 330px,rgba(10,10,11,.06) calc(100% - 220px),rgba(10,10,11,.86) calc(100% - 120px),rgba(10,10,11,.94) 100%)}
+}
+@media (max-width:359px){
+  .hero .cta{grid-template-columns:1fr 50px;gap:8px}
+  .hero .btn-red{padding:0 10px;gap:7px;font-size:15px}
+}
 @media (min-width:600px){
   .cta{display:flex;flex-wrap:wrap}
   .c-btns{display:flex;flex-wrap:wrap}

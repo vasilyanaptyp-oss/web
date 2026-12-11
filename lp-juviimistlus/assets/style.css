@@ -101,7 +101,7 @@ h1,h2,h3{font-weight:700;line-height:1.08;letter-spacing:-.02em;margin:0;color:v
 
 /* Siseviimistlus: neli tööd */
 .works{list-style:none;padding:0;margin:0;border-top:2px solid var(--ink)}
-.works li{display:grid;grid-template-columns:4.2em minmax(0,1fr) minmax(0,1.25fr);gap:clamp(12px,3vw,48px);align-items:baseline;padding:clamp(18px,2.4vw,30px) 0;border-bottom:1px solid var(--line)}
+.works li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(12px,3vw,48px);align-items:baseline;padding:clamp(18px,2.4vw,30px) 0;border-bottom:1px solid var(--line)}
 .works .n{font-size:15px;font-weight:700;color:#a35600}
 .works h3{font-size:clamp(22px,2.6vw,36px)}
 .works p{margin:0;color:var(--muted)}
@@ -160,8 +160,8 @@ h1,h2,h3{font-weight:700;line-height:1.08;letter-spacing:-.02em;margin:0;color:v
   .kinds{grid-template-columns:1fr}
   .kind{padding:22px 0}
   .kind+.kind{border-left:0;border-top:1px solid var(--line);padding-left:0}
-  .works li{grid-template-columns:2.6em 1fr;row-gap:6px}
-  .works li p{grid-column:2}
+  .works li{grid-template-columns:1fr;row-gap:6px}
+  .works li p{grid-column:auto}
   .band.duo{grid-template-columns:1fr;padding:0}
   .band.duo .side{display:none}
   .shots{gap:6px}

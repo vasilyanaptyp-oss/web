@@ -25,3 +25,14 @@
   });
   dlg.addEventListener('close', function () { if (img) { img.remove(); img = null; } if (links[cur]) links[cur].focus(); });
 })();
+/* Galerii riba telefonis: kui riba jõuab ekraani lähedale, laadime kõik selle pildid, et libistades ei oleks tühje kaarte. */
+(function () {
+  var g = document.querySelector('.gal');
+  if (!g || !('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (es) {
+    if (!es[0].isIntersecting) return;
+    Array.prototype.forEach.call(g.querySelectorAll('img[loading="lazy"]'), function (im) { im.loading = 'eager'; });
+    io.disconnect();
+  }, { rootMargin: '600px 0px' });
+  io.observe(g);
+})();

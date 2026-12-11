@@ -164,6 +164,7 @@ h3{font-size:1.15rem;font-weight:800;color:var(--nv);margin-bottom:.5rem}
 .sh-k span:first-child{text-align:left}
 .sh-r{display:grid;grid-template-columns:minmax(0,1fr) repeat(3,4.6rem);gap:.5rem;align-items:center;padding:.7rem 0;border-top:1px solid var(--b);font-size:.95rem;font-weight:600;color:var(--t)}
 .sh-r i{justify-self:center;width:18px;height:18px;border:1.5px solid #94a3b8;border-radius:3px}
+.sh-r i.na{width:12px;height:0;border:0;border-top:1.5px solid #cbd5e1;border-radius:0}
 .sh-l{padding:.85rem 0;border-top:1px solid var(--b);font-size:.92rem;color:var(--m)}
 .sh-l b{color:var(--t);font-size:.95rem}
 .sh-a{margin-top:.6rem;padding-top:.9rem;border-top:2px solid var(--nv);font-size:.84rem;color:var(--m)}

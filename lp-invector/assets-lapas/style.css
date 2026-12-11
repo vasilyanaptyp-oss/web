@@ -71,7 +71,8 @@ h1,h2{font-weight:800;letter-spacing:-.02em;line-height:1.02}
 .town h2{font-size:clamp(2rem,3.2vw + 1rem,3.6rem);max-width:18ch}
 .town__intro{margin-top:14px;font-size:18px;color:#dcdcdc;max-width:58ch}
 .town__grid{display:grid;gap:28px;margin-top:32px}
-.stat strong{display:block;font-size:clamp(4rem,9vw + 1rem,8.5rem);font-weight:800;line-height:.9;letter-spacing:-.04em;color:var(--mint)}
+.stat{container-type:inline-size}
+.stat strong{display:block;white-space:nowrap;font-size:min(clamp(4rem,9vw + 1rem,8.5rem),33cqi);font-weight:800;line-height:.9;letter-spacing:-.04em;color:var(--mint)}
 .stat span{display:block;margin-top:12px;color:var(--soft);max-width:24ch}
 .rows .row{padding:16px 0;border-top:1px solid var(--line-d)}
 .rows .row:last-child{border-bottom:1px solid var(--line-d)}

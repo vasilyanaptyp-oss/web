@@ -56,7 +56,7 @@ p{margin:0 0 1em}
 .hero-meta{margin:16px 0 0;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.66)}
 
 /* ---------- main ---------- */
-.crumbs{font-size:14px;color:var(--muted);padding:18px 0 0}
+.crumbs{font-size:14px;color:var(--muted);padding-top:18px}
 .crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .crumbs li+li::before{content:"/";margin-right:6px;color:#b8bec5}
 .crumbs a{color:var(--muted)}
@@ -147,7 +147,7 @@ p{margin:0 0 1em}
 .c-row a{color:#fff}
 .c-row a:hover{color:var(--green)}
 .c-k{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.6)}
-.c-btns{display:flex;flex-wrap:wrap;gap:10px}
+.c-btns{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 32px}
 .c-btns .btn-line{padding:0 20px}
 .c-btns .btn-line .lbl{display:inline}
 .reg{font-size:14px;color:rgba(255,255,255,.66);margin:26px 0 0;max-width:none}
@@ -200,6 +200,7 @@ p{margin:0 0 1em}
   .contact::before{top:52px}
   .c-wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:60px;align-items:end}
   .c-rows{margin:0}
+  .c-btns{margin:0}
   .foot{padding:44px 0}
   .foot .wrap{grid-template-columns:auto 1fr auto;align-items:center;gap:40px}
   .foot ul{justify-content:center}

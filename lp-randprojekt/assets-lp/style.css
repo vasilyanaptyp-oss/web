@@ -187,3 +187,10 @@ figcaption{font-size:13px;color:var(--mute);line-height:1.4;padding:8px var(--pa
 @media (prefers-reduced-motion:no-preference){
   .btn,.top-tel .ic{transition:background-color .15s ease}
 }
+
+/* Kaks sama taustaga sektsiooni järjest: eraldusjoon, mitte tühi auk */
+.nw{white-space:nowrap}
+.band+.band,.sec:not(.band)+.sec:not(.band){padding-top:0}
+.band+.band>.wrap,.sec:not(.band)+.sec:not(.band)>.wrap{position:relative;padding-top:48px}
+.band+.band>.wrap::before,.sec:not(.band)+.sec:not(.band)>.wrap::before{content:"";position:absolute;top:0;left:var(--pad);right:var(--pad);border-top:1px solid var(--line)}
+@media (min-width:768px){.band+.band>.wrap,.sec:not(.band)+.sec:not(.band)>.wrap{padding-top:64px}}

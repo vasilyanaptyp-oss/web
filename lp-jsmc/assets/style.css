@@ -91,7 +91,7 @@ h3{font-size:19px;line-height:1.35}
 .route{font-weight:600;color:var(--ink)}
 
 /* register block */
-.reg{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+.reg{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
 .reg-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .reg-list li{display:flex;gap:22px;align-items:flex-start;padding:24px 0;border-bottom:1px solid var(--line);font-size:19px;line-height:1.5;color:var(--ink);font-weight:600}
 .reg-list .dot{width:52px;height:52px}
