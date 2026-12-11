@@ -71,7 +71,7 @@ h2{font-family:"Bitter",Georgia,serif;font-weight:700;color:var(--ink);font-size
 .note{background:var(--light);border-left:4px solid var(--gold);border-radius:0 14px 14px 0;padding:1.1rem 1.4rem;max-width:44em;margin-top:1.4rem}
 
 .kinds{display:grid;gap:0;margin-top:.4rem;max-width:56em}
-.kinds div{display:grid;grid-template-columns:13rem 1fr;gap:2rem;padding:1.15rem 0;border-bottom:1px solid var(--line)}
+.kinds div{display:grid;grid-template-columns:17rem 1fr;gap:2rem;padding:1.15rem 0;border-bottom:1px solid var(--line)}
 .kinds div:last-child{border-bottom:0}
 .kinds dt{font-family:"Bitter",Georgia,serif;font-weight:700;color:var(--ink);font-size:1.15rem;line-height:1.4}
 

@@ -87,8 +87,8 @@ h2{font-size:clamp(32px,4.2vw,56px);line-height:1.05;letter-spacing:-.015em}
 .dim-val{font-size:16px;color:var(--grey);white-space:nowrap}
 .dim-val b{color:var(--ink);font-size:19px}
 .dim-line{position:relative;height:12px;width:var(--w,50%);min-width:24px}
-.dim-line::before{content:"";position:absolute;left:0;right:0;top:50%;height:1.5px;background:var(--blue);transform:translateY(-50%)}
-.dim-line::after{content:"";position:absolute;inset:0;border-left:1.5px solid var(--ink);border-right:1.5px solid var(--ink)}
+.dim-line::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:var(--blue);transform:translateY(-50%)}
+.dim-line::after{content:"";position:absolute;inset:0;border-left:2px solid var(--ink);border-right:2px solid var(--ink)}
 .dims-src{font-size:14px;color:var(--grey);margin:14px 0 0}
 .town-grid{display:grid;gap:clamp(36px,5vw,80px)}
 .town-grid .txt p{color:var(--ink2)}
@@ -106,7 +106,7 @@ h2{font-size:clamp(32px,4.2vw,56px);line-height:1.05;letter-spacing:-.015em}
 .band .eyebrow{color:var(--blue-l)}
 .band a{color:#fff}
 @media (max-width:759px){
-  .band::before{background:linear-gradient(180deg,rgba(6,22,38,.15) 0%,rgba(6,22,38,.6) 40%,rgba(6,22,38,.92) 70%)}
+  .band::before{background:linear-gradient(180deg,rgba(6,22,38,.15) 0%,rgba(6,22,38,.72) 34%,rgba(6,22,38,.92) 62%)}
   .band .wrap{align-items:stretch;justify-content:flex-end;min-height:500px}
   .band .inner{padding:200px 0 56px}
 }
