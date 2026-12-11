@@ -1,0 +1,188 @@
+/* J&U Viimistlus: lisalehed (fassaaditööd / siseviimistlus Haapsalus). Bränd: Montserrat, #FF8A00, #1a3446 nagu juviimistlus.ee */
+@font-face{font-family:"Montserrat";src:url(montserrat-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Montserrat";src:url(montserrat-600.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Montserrat";src:url(montserrat-700.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+:root{--or:#FF8A00;--or-h:#ff9d2b;--navy:#1a3446;--navy-2:#14293a;--ink:#192730;--muted:#55626b;--line:#e3e6e8;--soft:#f3f4f5;--wrap:1312px;--pad:clamp(20px,4.4vw,64px)}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:88px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;font-family:"Montserrat",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-weight:400;color:var(--ink);background:#fff;font-size:17px;line-height:1.62;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+p{margin:0 0 1em}
+h1,h2,h3{font-weight:700;line-height:1.08;letter-spacing:-.02em;margin:0;color:var(--ink)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--navy);color:#fff;padding:10px 16px;z-index:100;border-radius:4px}
+.skip:focus{left:12px}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+
+/* Päis: nagu juviimistlus.ee (valge, logo vasakul, «Küsi nõu või pakkumist!» paremal) */
+.top{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:88px}
+.logo img{width:180px;height:auto}
+.nav{display:flex;align-items:center;gap:30px;font-size:14px;font-weight:600}
+.nav a{text-decoration:none;color:var(--ink);padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-bottom-color:var(--or)}
+.nav a[aria-current="page"]{border-bottom-color:var(--or)}
+.top-call{display:flex;flex-direction:column;align-items:flex-end;line-height:1.3;text-decoration:none}
+.top-call small{font-size:13px;color:var(--muted)}
+.top-call b{font-size:17px;font-weight:700;white-space:nowrap}
+.top-call:hover b{color:#c96d00}
+.top-ico{display:none;width:46px;height:46px;border-radius:50%;background:var(--or);color:var(--ink);align-items:center;justify-content:center}
+.top-ico svg{width:20px;height:20px}
+
+/* Esimene ekraan */
+.hero{padding:clamp(28px,5.2vw,72px) 0 clamp(24px,3.4vw,48px)}
+.crumbs{font-size:13px;color:var(--muted);margin:0 0 clamp(14px,2vw,26px)}
+.crumbs a{text-decoration:none;border-bottom:1px solid var(--line)}
+.crumbs a:hover{border-bottom-color:var(--or)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:end}
+.hero h1{font-size:clamp(34px,6.2vw,100px);line-height:.98;letter-spacing:-.035em}
+.hero h1 .town{display:inline-block;position:relative;z-index:0}
+.hero h1 .town::after{content:"";position:absolute;left:-.03em;right:-.04em;bottom:.08em;height:.2em;background:var(--or);z-index:-1;border-radius:2px}
+.lead{font-size:clamp(17px,1.35vw,19px);line-height:1.6;color:var(--ink);margin:0 0 22px;max-width:34em}
+.ask{font-size:14px;font-weight:600;color:var(--muted);margin:0 0 10px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:4px;font-weight:700;font-size:17px;text-decoration:none;white-space:nowrap;transition:background-color .18s ease,color .18s ease,border-color .18s ease}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-or{background:var(--or);color:var(--ink)}
+.btn-or:hover{background:var(--or-h)}
+.btn-line{border:2px solid var(--ink);color:var(--ink);background:transparent}
+.btn-line:hover{border-color:var(--or)}
+.btn-round{display:none}
+
+/* Fotoriba esimese ekraani all */
+.band{margin:0;position:relative}
+.band img{width:100%;height:clamp(300px,44vw,640px);object-fit:cover}
+.band.duo{display:grid;grid-template-columns:2fr 1fr;gap:8px;padding:0 8px}
+.band.duo img{height:clamp(300px,40vw,600px)}
+.band .credit{position:absolute;right:12px;bottom:10px}
+
+/* Sisu */
+.sec{padding:clamp(56px,8vw,120px) 0}
+.sec.soft{background:var(--soft)}
+.h2{font-size:clamp(28px,3.6vw,50px);margin:0 0 .55em;max-width:18em}
+.kicker{font-size:15px;font-weight:600;color:#a35600;margin:0 0 10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,88px)}
+.prose{max-width:38em}
+.prose p{color:var(--ink)}
+.muted{color:var(--muted)}
+
+/* Fassaad: kaks fassaaditüüpi */
+.kinds{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--ink)}
+.kind{padding:clamp(22px,3vw,40px) clamp(0px,3vw,40px) clamp(22px,3vw,40px) 0}
+.kind+.kind{border-left:1px solid var(--line);padding-left:clamp(20px,3vw,40px)}
+.kind h3{font-size:clamp(22px,2.2vw,30px);margin:0 0 .5em}
+.kind p{margin:0}
+.paint{grid-column:1/-1;border-top:1px solid var(--line);padding:clamp(20px,2.6vw,32px) 0 0;display:flex;gap:clamp(16px,3vw,48px);align-items:baseline;flex-wrap:wrap}
+.paint h3{font-size:clamp(20px,1.8vw,24px);flex:none}
+.paint p{margin:0;max-width:44em}
+
+/* Linn (Commons foto + tekst) */
+.town-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.town-grid.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.town-grid.flip .fig{order:2}
+.fig{margin:0}
+.fig img{width:100%;border-radius:3px}
+.credit{font-size:12px;line-height:1.4;color:var(--muted);margin-top:8px}
+.credit a{color:inherit}
+.band .credit{background:rgba(255,255,255,.88);color:var(--ink);padding:3px 8px;border-radius:3px;margin:0}
+.facts{list-style:none;padding:0;margin:22px 0 0;border-top:1px solid var(--line)}
+.facts li{display:grid;grid-template-columns:9.5em 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
+.facts b{font-weight:700}
+
+/* Nummerdatud loend */
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:3.2em 1fr;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s,decimal-leading-zero);font-weight:700;font-size:15px;color:#a35600;padding-top:3px}
+.steps li:first-child{border-top:1px solid var(--line)}
+.say{font-size:clamp(21px,2.1vw,28px);font-weight:600;line-height:1.35;letter-spacing:-.01em;margin:0 0 .9em;max-width:22em}
+.say::before{content:"";display:block;width:56px;height:6px;background:var(--or);margin:0 0 20px;border-radius:2px}
+
+/* Siseviimistlus: neli tööd */
+.works{list-style:none;padding:0;margin:0;border-top:2px solid var(--ink)}
+.works li{display:grid;grid-template-columns:4.2em minmax(0,1fr) minmax(0,1.25fr);gap:clamp(12px,3vw,48px);align-items:baseline;padding:clamp(18px,2.4vw,30px) 0;border-bottom:1px solid var(--line)}
+.works .n{font-size:15px;font-weight:700;color:#a35600}
+.works h3{font-size:clamp(22px,2.6vw,36px)}
+.works p{margin:0;color:var(--muted)}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:clamp(32px,4vw,56px) 0 0}
+.shots img{width:100%;aspect-ratio:774/903;object-fit:cover;border-radius:3px}
+.where{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,80px);align-items:start}
+.where .h2{margin-bottom:0}
+.where-big{font-size:clamp(19px,1.6vw,22px);line-height:1.6}
+.principles{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,80px)}
+.pl{list-style:none;padding:0;margin:0}
+.pl li{padding:14px 0;border-bottom:1px solid var(--line);font-size:clamp(20px,1.9vw,26px);font-weight:700;letter-spacing:-.01em}
+.pl li:first-child{border-top:2px solid var(--ink)}
+.pl li span{display:block;font-size:15px;font-weight:400;color:var(--muted);letter-spacing:0;margin-top:4px}
+
+/* Vihje teisele lehele */
+.next{display:grid;grid-template-columns:auto 1fr auto;gap:clamp(16px,3vw,40px);align-items:center;text-decoration:none;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:clamp(18px,2.4vw,28px) 0}
+.next img{width:clamp(84px,10vw,140px);aspect-ratio:1/1;object-fit:cover;border-radius:3px}
+.next small{display:block;font-size:14px;color:var(--muted);font-weight:600;margin-bottom:4px}
+.next b{font-size:clamp(22px,3vw,40px);letter-spacing:-.02em;line-height:1.1}
+.next .arr{width:clamp(44px,5vw,64px);height:clamp(44px,5vw,64px);border-radius:50%;background:var(--or);display:flex;align-items:center;justify-content:center;transition:transform .2s ease}
+.next .arr svg{width:42%;height:42%}
+.next:hover .arr{transform:translateX(6px)}
+
+/* Kontakt: tumesinine nagu nende jalus */
+.contact{background:var(--navy);color:#fff;padding:clamp(64px,8vw,120px) 0 clamp(40px,5vw,64px)}
+.contact .tag{font-size:clamp(32px,5.4vw,78px);font-weight:700;letter-spacing:-.03em;line-height:1.02;margin:0 0 clamp(28px,4vw,56px);color:#fff;max-width:12em}
+.contact .tag em{font-style:normal;color:var(--or)}
+.c-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end}
+.c-ask{font-size:15px;font-weight:600;color:#c7d2da;margin:0 0 6px}
+.c-phone{display:inline-block;font-size:clamp(34px,5vw,64px);font-weight:700;letter-spacing:-.02em;color:var(--or);text-decoration:none;line-height:1.1;white-space:nowrap}
+.c-phone:hover{color:var(--or-h)}
+.c-mail{display:inline-block;margin-top:10px;font-size:clamp(18px,1.6vw,22px);font-weight:600;color:#fff;text-decoration:none;border-bottom:2px solid var(--or)}
+.c-info{font-size:15px;line-height:1.7;color:#d5dde3}
+.c-info p{margin:0 0 14px}
+.c-info a{color:#fff}
+.c-links{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:6px}
+.c-foot{margin-top:clamp(40px,5vw,72px);padding-top:20px;border-top:1px solid rgba(255,255,255,.16);font-size:13px;color:#9fb0bc;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* Kleepuv riba telefonis */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 18px rgba(25,39,48,.08);transform:translateY(110%);transition:transform .25s ease}
+.bar.on{transform:none}
+.bar a{flex:1;min-height:50px;font-size:16px;padding:0 12px}
+
+@media (max-width:1080px){
+  .nav{display:none}
+}
+@media (max-width:860px){
+  html{scroll-padding-top:72px}
+  .top .wrap{height:72px}
+  .logo img{width:150px}
+  .top-call{display:none}
+  .top-ico{display:inline-flex}
+  .hero-grid,.two,.town-grid,.town-grid.flip,.where,.principles,.c-grid{grid-template-columns:1fr}
+  .town-grid.flip .fig{order:0}
+  .lead{margin-bottom:18px}
+  .kinds{grid-template-columns:1fr}
+  .kind{padding:22px 0}
+  .kind+.kind{border-left:0;border-top:1px solid var(--line);padding-left:0}
+  .works li{grid-template-columns:2.6em 1fr;row-gap:6px}
+  .works li p{grid-column:2}
+  .band.duo{grid-template-columns:1fr;padding:0}
+  .band.duo .side{display:none}
+  .shots{gap:6px}
+  .hero h1{font-size:clamp(34px,10.4vw,64px)}
+  .bar{display:flex}
+  .contact{padding-bottom:96px}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .hero{padding-top:22px}
+  .crumbs{display:none}
+  .ask{display:none}
+  .hero-grid{gap:16px}
+  .band img,.band.duo img{height:auto;aspect-ratio:5/4}
+  .cta .btn-or{flex:1 1 100%}
+  .facts li{grid-template-columns:1fr;gap:2px}
+  .next{grid-template-columns:auto 1fr}
+  .next .arr{display:none}
+  .cta .btn-line{min-height:44px;border:0;padding:0;justify-content:flex-start;font-weight:600;font-size:16px}
+  .cta .btn-line span{border-bottom:2px solid var(--or)}
+}
+@media (max-width:360px){
+  .btn{font-size:16px;padding:0 16px}
+}

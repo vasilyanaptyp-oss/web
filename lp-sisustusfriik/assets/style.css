@@ -1,0 +1,189 @@
+/* Sisustusfriik lisalehed: bränd sisustusfriik.eu järgi (Montserrat, must #080808, punane #FC0405, hall #EEF0F2, tume #1B181A) */
+@font-face{font-family:"Montserrat";src:url(montserrat-var.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{--ink:#080808;--text:#1b181a;--muted:#5d585b;--red:#fc0405;--grey:#eef0f2;--dark:#1b181a;--line:#e3e3e3;--pad:20px;--hdr:72px}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;font-family:"Montserrat",Arial,sans-serif;font-size:17px;line-height:1.62;color:var(--text);background:#fff;font-weight:400;overflow-wrap:break-word}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2{font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:0;color:var(--ink)}
+h2{font-size:clamp(1.9rem,7.4vw,3.4rem)}
+p{margin:0 0 1em}
+.wrap{max-width:1320px;margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:10;text-decoration:none;font-weight:700}
+.skip:focus{left:10px;top:10px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+/* päis: logo keskel nagu kodulehel */
+.top{position:relative;height:var(--hdr);display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line);background:#fff}
+.top .logo img{height:50px;width:auto}
+.home-link,.top-tel{display:none}
+
+/* hero */
+.hero{display:flex;flex-direction:column;min-height:calc(100vh - var(--hdr));min-height:calc(100svh - var(--hdr))}
+.hero-text{padding:26px var(--pad) 22px}
+.hero h1{font-size:clamp(2.25rem,12vw,5.2rem);line-height:.98;letter-spacing:-.04em}
+.hero h1.long{font-size:clamp(2rem,10.3vw,4.75rem)}
+.hero h1 .h1-town{display:block;color:var(--red)}
+.lead{margin:16px 0 0;font-size:1rem;line-height:1.55;max-width:34ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 18px;border:2px solid var(--ink);font-weight:700;font-size:15px;line-height:1.1;text-decoration:none;white-space:nowrap;transition:background-color .2s,color .2s,border-color .2s}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:#fff;color:var(--ink)}
+.btn-line{background:#fff;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn-red{background:var(--red);border-color:var(--red);color:#fff;font-size:19px}
+.btn-red:hover{background:#c80304;border-color:#c80304}
+.hero .cta .btn{flex:1 1 0;min-width:0}
+.hero-photo{flex:1 1 auto;min-height:230px;position:relative;background:#e9e9e9}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* suur lause */
+.statement{padding:64px 0 56px}
+.statement .big{font-size:clamp(2rem,8.6vw,4.6rem);font-weight:800;letter-spacing:-.04em;line-height:1.02;color:var(--ink);max-width:13ch;margin:0 0 28px}
+.statement .big b{color:var(--red);font-weight:800}
+.statement .cols p{max-width:60ch}
+.statement-alt{background:var(--grey)}
+
+/* galerii */
+.gal-wrap{padding:8px 0 64px}
+.statement-alt + .gal-wrap{padding-top:56px}
+.gal-head{display:flex;flex-direction:column;gap:6px;margin-bottom:22px}
+.gal-head .note{margin:0;color:var(--muted);font-size:14px}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad) 6px;scroll-padding:0 var(--pad);scrollbar-width:thin}
+.g{flex:0 0 84%;margin:0;scroll-snap-align:start}
+.g img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#e9e9e9}
+.g figcaption{margin-top:10px;font-size:14px;line-height:1.45;color:var(--muted);max-width:40ch}
+
+/* klassikaline või sile */
+.kinds{padding:16px 0 64px}
+.kinds-grid h2{margin-bottom:22px}
+.list-h{margin:28px 0 6px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.lines{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.lines li{border-top:1px solid var(--line);padding:13px 0;font-weight:600;font-size:17px;line-height:1.4}
+.lines li::first-letter{text-transform:uppercase}
+
+/* linn ja kaugus */
+.town{padding:64px 0;border-top:1px solid var(--line)}
+.statement-alt + .town,.town + .statement-alt{border-top:0}
+.km{display:flex;flex-direction:column;margin-bottom:26px}
+.km .num{font-size:clamp(4.5rem,24vw,10rem);font-weight:800;letter-spacing:-.06em;line-height:.9;color:var(--red)}
+.km .cap{margin-top:10px;font-size:15px;color:var(--muted);max-width:26ch;line-height:1.45}
+.town-text h2{margin-bottom:20px}
+.town-text p{max-width:62ch}
+
+/* kontakt: hall plokk nagu kodulehel */
+.contact{background:var(--grey);padding:64px 0}
+.contact h2{margin-bottom:18px}
+.contact-grid>div:first-child p{max-width:46ch}
+.card{background:#fff;padding:26px 22px;margin-top:22px}
+.who{display:flex;flex-direction:column;margin:0 0 14px}
+.who strong{font-size:22px;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+.who span{color:var(--muted);font-size:15px}
+.card dl{margin:0}
+.card dl div{border-top:1px solid var(--line);padding:12px 0}
+.card dt{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.card dd{margin:2px 0 0;font-size:19px;font-weight:700}
+.card dd a{text-decoration:none;border-bottom:2px solid var(--red)}
+.card dd a:hover{color:var(--red)}
+.card .cta .btn{flex:1 1 0;min-width:0}
+.legal{margin:18px 0 0;font-size:13px;color:var(--muted);line-height:1.5}
+
+/* küsimused */
+.qa{padding:8px 0 64px}
+.qa h2{margin-bottom:18px}
+.qa dl{margin:0;border-bottom:1px solid var(--line)}
+.qa-row{border-top:1px solid var(--line);padding:18px 0}
+.qa dt{font-weight:700;font-size:18px;line-height:1.35;color:var(--ink);margin-bottom:6px}
+.qa dd{margin:0;max-width:62ch}
+.qa dd a{color:var(--ink);text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:3px}
+.qa dd a:hover{color:var(--red)}
+
+/* vaata ka */
+.more{display:grid;gap:0;padding-top:28px;padding-bottom:8px}
+.more-link{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:12px;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:700;font-size:20px;letter-spacing:-.02em;color:var(--ink)}
+.more-link span{grid-column:1/-1;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.more-link i{font-style:normal;color:var(--red);font-size:24px;transition:transform .2s}
+.more-link:hover i{transform:translateX(4px)}
+.crumbs{padding-top:14px;padding-bottom:36px;font-size:13px;color:var(--muted)}
+.crumbs a{color:var(--muted)}
+
+/* jalus: tume nagu kodulehel */
+.foot{background:var(--dark);color:#d9d6d8;padding:44px 0 20px;font-size:15px}
+.foot a{color:#fff;text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.foot-grid{display:grid;gap:24px}
+.foot img{height:46px;width:auto;margin-bottom:14px}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.foot p{margin:0}
+.copy{margin-top:30px!important;padding-top:16px!important;border-top:1px solid rgba(255,255,255,.14);font-size:13px;color:#a9a4a7}
+
+/* näidise index */
+.ix-main{padding-top:40px;padding-bottom:64px}
+.ix h1{font-size:clamp(1.8rem,6.5vw,3rem);max-width:20ch;margin-bottom:28px}
+.ix-grid{display:grid;gap:22px}
+.ix-card{display:block;text-decoration:none;color:var(--ink)}
+.ix-card img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.ix-t{display:block;margin-top:12px;font-weight:800;font-size:24px;letter-spacing:-.03em}
+.ix-u{display:block;color:var(--muted);font-size:14px}
+.ix-card:hover .ix-t{color:var(--red)}
+
+@media (max-width:359px){
+  :root{--pad:16px}
+  .btn{padding:0 12px;font-size:14px}
+  .btn-red{font-size:17px}
+}
+@media (min-width:600px){
+  .ix-grid{grid-template-columns:1fr 1fr}
+  .g{flex-basis:62%}
+}
+@media (min-width:960px){
+  :root{--pad:40px;--hdr:88px}
+  body{font-size:18px}
+  .top .logo img{height:62px}
+  .home-link,.top-tel{display:block;position:absolute;top:50%;transform:translateY(-50%);font-size:15px;font-weight:600;text-decoration:none}
+  .home-link{left:max(var(--pad),calc((100vw - 1320px)/2 + var(--pad)));color:var(--muted)}
+  .top-tel{right:max(var(--pad),calc((100vw - 1320px)/2 + var(--pad)));color:var(--ink);font-weight:700}
+  .home-link:hover,.top-tel:hover{color:var(--red)}
+  .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:calc(100vh - var(--hdr));max-height:900px}
+  .hero-text{display:flex;flex-direction:column;justify-content:center;padding:48px 48px 56px max(var(--pad),calc((100vw - 1320px)/2 + var(--pad)))}
+  .hero h1{font-size:min(5.6vw,5.25rem)}
+  .hero h1.long{font-size:min(4.85vw,4.6rem)}
+  .lead{font-size:19px;margin-top:22px;max-width:32ch}
+  .cta{margin-top:30px;gap:12px}
+  .btn{min-height:56px;padding:0 26px;font-size:16px}
+  .btn-red{font-size:19px}
+  .hero .cta .btn{flex:0 0 auto}
+  .hero-photo{min-height:560px}
+  .statement{padding:110px 0 96px}
+  .statement .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:64px;align-items:end}
+  .statement .big{margin:0}
+  .statement .cols p:last-child{margin-bottom:0}
+  .gal-wrap{padding:0 0 110px}
+  .statement-alt + .gal-wrap{padding-top:100px}
+  .gal-head{flex-direction:row;justify-content:space-between;align-items:flex-end;margin-bottom:28px}
+  .gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:36px 18px;overflow:visible;max-width:1320px;margin:0 auto;padding:0 var(--pad)}
+  .g img{width:100%;height:clamp(320px,29vw,420px);aspect-ratio:auto}
+  .g figcaption{margin-top:12px}
+  .g1{grid-column:1/8}.g2{grid-column:8/13}.g3{grid-column:1/6}.g4{grid-column:6/13}
+  .kinds{padding:0 0 110px}
+  .kinds-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:64px}
+  .kinds-grid p:first-child{font-size:20px;line-height:1.55}
+  .lines{columns:1}
+  .lines li{font-size:19px;padding:15px 0}
+  .town{padding:110px 0}
+  .town-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:64px;align-items:start}
+  .km{margin:0;position:sticky;top:40px}
+  .qa{padding:0 0 110px}
+  .qa-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:64px;align-items:start}
+  .qa dt{font-size:20px}
+  .contact{padding:110px 0}
+  .contact-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);column-gap:64px;align-items:start}
+  .card{margin-top:0;padding:34px 34px 30px}
+  .card .cta .btn{flex:1 1 0}
+  .more{grid-template-columns:1fr 1fr;column-gap:48px;padding-top:44px}
+  .more-link{font-size:24px}
+  .foot-grid{grid-template-columns:2fr 1.3fr 1.3fr}
+  .ix-main{padding-top:64px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

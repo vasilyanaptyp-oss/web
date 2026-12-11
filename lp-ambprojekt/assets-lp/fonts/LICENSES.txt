@@ -1,0 +1,3 @@
+Arimo: Copyright The Arimo Project Authors, Apache License 2.0 (fonts.google.com/specimen/Arimo).
+Nunito Sans: Copyright The Nunito Sans Project Authors, SIL Open Font License 1.1 (fonts.google.com/specimen/Nunito+Sans).
+Files are subsets (Latin + Estonian letters) of the Google Fonts woff2 files.

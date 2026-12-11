@@ -1,0 +1,197 @@
+/* SIA BNC: papildu lapas. Palete un fonti kā bnc.lv (theme-b): 07111D, 39444D, E5E5DF, EF5438, AE2C11. */
+@font-face{font-family:"Space Grotesk";src:url(fonts/space-grotesk-lv.woff2) format("woff2");font-weight:500 700;font-display:swap}
+@font-face{font-family:"Manrope";src:url(fonts/manrope-lv.woff2) format("woff2");font-weight:400 800;font-display:swap}
+
+:root{
+  --bg:#07111d;--bg2:#0b1826;--surface:#12202f;--slate:#39444d;
+  --text:#e5e5df;--muted:#a7b0b8;--line:rgba(229,229,223,.14);
+  --acc:#ef5438;--btn:#ae2c11;--logo:#ed6a32;
+  --head:"Space Grotesk",Arial,sans-serif;--body:"Manrope",Arial,sans-serif;
+  --pad:20px;--max:1240px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.6 var(--body);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:700;margin:0;letter-spacing:-.015em}
+p{margin:0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--text);color:var(--bg);padding:10px 14px;z-index:50;border-radius:8px}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+section[id]{scroll-margin-top:80px}
+
+/* ---------- galvene (kā bnc.lv) ---------- */
+.site-header{position:absolute;inset:0 0 auto 0;z-index:20}
+.site-header::before{content:"";position:absolute;inset:0 0 -24px 0;background:linear-gradient(180deg,rgba(7,17,29,.9),rgba(7,17,29,.6) 60%,rgba(7,17,29,0));pointer-events:none}
+.bar{position:relative;display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo img{width:64px;height:auto}
+.nav{display:flex;gap:28px;align-items:center}
+.nav a{font:700 15px/1 var(--body);text-decoration:none;color:var(--text);padding:8px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-bottom-color:var(--acc)}
+.nav .nav-fault{color:var(--text)}
+.head-actions{display:none;gap:10px}
+.icon-btn{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:10px;background:rgba(57,68,77,.85);border:1px solid rgba(229,229,223,.12);color:var(--text);cursor:pointer;padding:0}
+.icon-btn svg{width:22px;height:22px}
+.burger{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.burger span{display:block;width:20px;height:2px;background:var(--text);border-radius:2px;transition:transform .2s,opacity .2s}
+.open .burger span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.open .burger span:nth-child(2){opacity:0}
+.open .burger span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- pogas ---------- */
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 24px;border-radius:12px;font:700 16px/1 var(--body);text-decoration:none;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-main{background:var(--btn);color:var(--text);box-shadow:0 16px 30px rgba(174,44,17,.3)}
+.btn-main:hover{background:var(--acc);color:var(--bg)}
+.btn-ghost{border:1px solid rgba(229,229,223,.35);color:var(--text)}
+.btn-ghost:hover{border-color:var(--text)}
+
+/* ---------- varonis ---------- */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--bg)}
+.hero-photo{position:relative;height:clamp(250px,47svh,440px);z-index:-2}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,17,29,.6) 0%,rgba(7,17,29,0) 26%,rgba(7,17,29,0) 48%,rgba(7,17,29,.88) 82%,var(--bg) 100%)}
+.hero canvas.net{position:absolute;left:0;right:0;bottom:0;height:55%;width:100%;z-index:-1;opacity:.55;pointer-events:none}
+.hero-copy{position:relative;margin-top:-76px;padding-bottom:40px;width:100%}
+.hero h1{font-size:clamp(40px,12.4vw,112px);line-height:.98;max-width:11ch}
+.hero h1 .acc{color:var(--acc)}
+.lead{margin-top:18px;font-size:17px;line-height:1.55;color:#d4d6d2;max-width:36rem}
+
+/* ---------- sekcijas ---------- */
+.sec{padding:76px 0}
+.sec-alt{background:var(--bg2)}
+.sec h2{font-size:clamp(30px,6.4vw,56px);line-height:1.05;max-width:18ch}
+.sec .intro{margin-top:20px;color:var(--muted);font-size:17px;max-width:38rem}
+.muted{color:var(--muted)}
+
+/* fāzes: shēma ar mezgliem */
+.phases{list-style:none;margin:44px 0 0;padding:0;position:relative}
+.phases::before{content:"";position:absolute;left:21px;top:10px;bottom:10px;width:2px;background:linear-gradient(180deg,var(--logo),rgba(237,106,50,.15))}
+.phases li{position:relative;padding:0 0 40px 64px}
+.phases li:last-child{padding-bottom:0}
+.phases .node{position:absolute;left:0;top:-2px;width:44px;height:44px;border-radius:50%;background:var(--bg);border:2px solid var(--logo);display:grid;place-items:center;font:700 15px/1 var(--head);color:var(--text)}
+.phases h3{font-size:26px;line-height:1.15;margin-bottom:10px}
+.phases p{color:var(--muted);max-width:36rem}
+.phases a{color:var(--text);text-decoration-color:var(--acc);text-underline-offset:3px}
+
+/* sistēmu saraksts */
+.systems{margin:40px 0 0;border-top:1px solid var(--line)}
+.systems div{padding:26px 0;border-bottom:1px solid var(--line)}
+.systems dt{font:700 24px/1.2 var(--head)}
+.systems dd{margin:8px 0 0;color:var(--muted);max-width:36rem}
+
+/* pilsēta */
+.town-cols{display:grid;gap:34px;margin-top:44px}
+.town-cols h3{font-size:22px;margin-bottom:10px;padding-top:18px;border-top:2px solid var(--logo);max-width:16rem}
+.town-cols p{color:var(--muted)}
+.fact-big{font:700 clamp(54px,14vw,120px)/.9 var(--head);color:var(--text);letter-spacing:-.03em}
+.split > .fact-big{margin-top:32px}
+.fact-big small{display:block;margin-top:12px;font:500 17px/1.4 var(--body);letter-spacing:0;color:var(--muted)}
+
+.plain{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px;color:var(--muted);max-width:34rem}
+.plain li{position:relative;padding-left:22px}
+.plain li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;background:var(--logo);border-radius:2px}
+
+/* reģistri */
+.reg{display:grid;gap:0;margin-top:34px;border-top:1px solid var(--line)}
+.reg div{padding:18px 0;border-bottom:1px solid var(--line)}
+.reg dt{font:600 13px/1.3 var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.reg dd{margin:6px 0 0;font-size:17px}
+
+/* bojājuma josla */
+.fault{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(180deg,#0d1927,#101b28)}
+.fault canvas.net{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.8;pointer-events:none}
+.fault .wrap{padding-top:72px;padding-bottom:72px}
+
+/* kontakti */
+.contact{position:relative;isolation:isolate;overflow:hidden;padding:84px 0 70px;border-top:1px solid var(--line)}
+.contact canvas.net{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.6;pointer-events:none}
+.contact h2{font-size:clamp(32px,7vw,64px);line-height:1.02}
+.phone-big{display:inline-block;margin-top:26px;font:700 clamp(32px,9vw,72px)/1 var(--head);text-decoration:none;letter-spacing:-.02em;white-space:nowrap}
+.phone-big:hover{color:var(--acc)}
+.contact-list{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:12px;font-size:17px}
+.contact-list a{text-decoration-color:rgba(229,229,223,.4);text-underline-offset:3px}
+.contact-list a:hover{color:var(--acc)}
+.contact-list span{display:block;font:600 13px/1.3 var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+
+/* kājene */
+.site-footer{border-top:1px solid var(--line);padding:34px 0 96px;color:var(--muted);font-size:15px}
+.foot{display:grid;gap:22px}
+.foot img{width:56px}
+.foot nav{display:flex;flex-wrap:wrap;gap:10px 24px}
+.foot a{color:var(--text);text-underline-offset:3px}
+.crumbs{font-size:14px}
+.crumbs a{color:var(--muted)}
+
+/* mobilā zvana josla */
+.callbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:flex;gap:10px;transform:translateY(140%);transition:transform .25s}
+.callbar.show{transform:none}
+.callbar .btn{flex:1;justify-content:center;min-height:52px;padding:0 14px}
+.callbar .btn-ghost{background:var(--bg);flex:0 0 auto}
+
+/* ---------- mobilā navigācija ---------- */
+@media (max-width:899px){
+  .nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:rgba(7,17,29,.97);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px var(--pad) 12px}
+  .nav a{padding:15px 0;border-bottom:1px solid var(--line);font-size:17px}
+  .nav a:last-child{border-bottom:0}
+  .open .nav{display:flex}
+  .head-actions{display:flex}
+}
+@media (max-width:359px){
+  .btn{padding:0 16px;font-size:15px}
+  .lead{font-size:16px}
+}
+
+/* ---------- planšete un dators ---------- */
+@media (min-width:760px){
+  :root{--pad:40px}
+  .sec{padding:112px 0}
+  .town-cols{grid-template-columns:1fr 1fr;gap:48px}
+  .foot{grid-template-columns:auto 1fr;align-items:center;gap:28px 40px}
+  .foot nav{justify-content:flex-end}
+  .crumbs{grid-column:1/-1}
+  .reg{grid-template-columns:1fr 1fr;column-gap:48px}
+  .callbar{display:none}
+  .site-footer{padding-bottom:40px}
+}
+@media (min-width:900px){
+  .bar{height:88px}
+  .logo img{width:76px}
+}
+@media (min-width:1100px){
+  .split{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start}
+  .split .sticky{position:sticky;top:40px}
+  .split > .fact-big{margin-top:0}
+  .phases{margin-top:6px}
+  .systems div{display:grid;grid-template-columns:4fr 7fr;gap:40px;align-items:baseline}
+  .systems dd{margin:0}
+  .contact-grid{display:grid;grid-template-columns:7fr 5fr;gap:72px;align-items:end}
+  .contact-list{margin-top:0}
+}
+
+/* lapa 1: pilna platuma foto */
+@media (min-width:900px){
+  .hero-full{display:flex;flex-direction:column;justify-content:center;min-height:min(100svh,920px)}
+  .hero-full .hero-photo{position:absolute;inset:0;height:100%}
+  .hero-full .hero-photo::after{display:none}
+  .hero-full .hero-photo img{object-position:70% 35%}
+  .hero-full::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,17,29,.97) 0%,rgba(7,17,29,.9) 34%,rgba(7,17,29,.35) 62%,rgba(7,17,29,.1) 100%),linear-gradient(180deg,rgba(7,17,29,.5),rgba(7,17,29,0) 25%,rgba(7,17,29,0) 75%,rgba(7,17,29,.8))}
+  .hero-full canvas.net{top:0;height:100%;width:56%;right:auto}
+  .hero-full .hero-copy{margin-top:0;padding-top:110px;padding-bottom:70px}
+  .hero-full h1{max-width:9.5ch;font-size:clamp(56px,7.4vw,112px)}
+}
+
+/* lapa 2: dalīts varonis */
+@media (min-width:900px){
+  .hero-split{min-height:min(100svh,800px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+  .hero-split .hero-photo{position:relative;height:auto;grid-column:2;grid-row:1}
+  .hero-split .hero-photo img{position:absolute;inset:0;height:100%;object-position:50% 50%}
+  .hero-split .hero-photo::after{background:linear-gradient(90deg,var(--bg) 0%,rgba(7,17,29,0) 12%),linear-gradient(180deg,rgba(7,17,29,.55),rgba(7,17,29,0) 30%)}
+  .hero-split .hero-copy{grid-column:1;grid-row:1;align-self:center;margin-top:0;padding:120px 24px 64px max(var(--pad),calc((100vw - var(--max))/2 + var(--pad)))}
+  .hero-split canvas.net{top:0;height:100%;width:50%;right:auto}
+  .hero-split h1{font-size:clamp(48px,6.2vw,100px);max-width:9ch}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.callbar{transition:none}}

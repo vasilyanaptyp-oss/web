@@ -1,0 +1,215 @@
+/* Perlux OÜ: lisalehed perlux.ee juurde. Värvid ja tekstifont nagu perlux.ee (WordPress Seedlet / Blank Canvas). */
+@font-face{font-family:"Archivo Expanded";src:url(fonts/archivo-exp-800.woff2) format("woff2");font-weight:800;font-style:normal;font-display:swap}
+:root{
+  --bg:#ededed;          /* perlux.ee taust */
+  --paper:#ffffff;
+  --ink:#2c334a;         /* logo «PER» */
+  --text:#30557a;        /* perlux.ee tekst */
+  --blue:#1e73be;        /* perlux.ee primary */
+  --blue-text:#1a5fa0;   /* sama sinine väiksele tekstile hallil taustal (kontrast 5,6) */
+  --logo:#2c76c4;        /* logo plaat */
+  --night:#0b1a3d;       /* foto tumesinine */
+  --night-2:#102552;
+  --line:#c9c9c9;
+  --muted:#5b6b80;
+  --sys:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;
+  --disp:"Archivo Expanded","Arial Black",var(--sys);
+  --wrap:1200px;
+  --pad:clamp(20px,5vw,56px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.62 var(--sys);overflow-x:hidden}
+@media (min-width:900px){body{font-size:18px}}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--blue-text)}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid #f2b541;outline-offset:2px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 14px;z-index:50;text-decoration:none}
+.skip:focus{top:10px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3{font-family:var(--disp);font-weight:800;color:var(--ink);margin:0;letter-spacing:-.012em}
+h2{font-size:clamp(25px,5.4vw,44px);line-height:1.08}
+h3{font-size:clamp(18px,2.2vw,23px);line-height:1.2}
+p{margin:0 0 1em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Linna nimi plaadil nagu «LUX» logos; lõigatud alumine parem nurk nagu logo X */
+.box{display:inline-block;background:var(--logo);color:#fff;padding:.02em .2em .08em .16em;margin-top:.1em;
+  clip-path:polygon(0 0,100% 0,100% 62%,calc(100% - .34em) 100%,0 100%)}
+@media (prefers-reduced-motion:no-preference){
+  .box{animation:wipe .7s cubic-bezier(.2,.7,.2,1) .15s both}
+  @keyframes wipe{from{clip-path:polygon(0 0,0 0,0 62%,0 100%,0 100%)}to{clip-path:polygon(0 0,100% 0,100% 62%,calc(100% - .34em) 100%,0 100%)}}
+}
+
+/* Päis: perlux.ee hall taust ja logo */
+.top{background:var(--bg);border-bottom:1px solid #dcdcdc;position:relative;z-index:5}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
+.logo{display:block;flex:none}
+.logo img{width:146px;height:auto}
+.top-links{display:flex;align-items:center;gap:22px;font-weight:600;font-size:16px}
+.top-links a{text-decoration:none;color:var(--ink);white-space:nowrap}
+.top-links .mail{display:none}
+.top-links .tel{color:#fff;background:var(--blue);padding:9px 14px;line-height:1.2}
+.top-links .tel:hover{background:var(--ink);color:#fff}
+@media (min-width:900px){
+  .top .wrap{min-height:86px}
+  .logo img{width:174px}
+  .top-links .mail{display:inline}
+  .top-links .mail:hover{text-decoration:underline}
+  .top-links .tel{padding:11px 18px}
+}
+
+/* Esimene ekraan */
+.hero{background:var(--night);color:#dfe6f0;display:grid;position:relative}
+.hero-photo{position:relative;overflow:hidden;aspect-ratio:16/10.5;max-height:46vh;min-height:200px}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:46% 42%}
+.hero-photo::after{content:"";position:absolute;inset:auto 0 0 0;height:46%;background:linear-gradient(180deg,rgba(11,26,61,0),var(--night))}
+.hero-copy{padding:6px var(--pad) 30px;position:relative;z-index:1;margin-top:-34px}
+.hero h1{color:#fff;font-size:clamp(31px,9.6vw,44px);line-height:1.02}
+.hero .lead{margin:16px 0 22px;font-size:16.5px;line-height:1.55;color:#dfe6f0;max-width:34em}
+.cta{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:10px;max-width:520px}
+.btn{display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:10px 14px;font:700 16px/1.15 var(--sys);text-decoration:none;white-space:nowrap;border:2px solid transparent;transition:background .15s,color .15s,border-color .15s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-main{background:var(--blue);color:#fff}
+.btn-main:hover{background:#fff;color:var(--ink)}
+.btn-line{border-color:rgba(223,230,240,.55);color:#fff}
+.btn-line:hover{border-color:#fff;background:rgba(255,255,255,.08);color:#fff}
+.hero .meta{margin:16px 0 0;font-size:14.5px;color:#a9bad3}
+.hero .meta a{color:#dfe6f0}
+@media (max-width:359px){.btn{font-size:15px;padding:10px 10px;gap:7px}.btn svg{width:16px;height:16px}}
+@media (min-width:900px){
+  .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:clamp(560px,calc(100vh - 86px),760px)}
+  .hero-photo{order:2;aspect-ratio:auto;max-height:none;min-height:0}
+  .hero-photo img{position:absolute;inset:0;object-position:0% 50%}
+  .hero-photo::after{inset:0 auto 0 0;width:22%;height:auto;background:linear-gradient(90deg,var(--night),rgba(11,26,61,0))}
+  .hero-copy{order:1;align-self:center;margin:0;padding:64px 40px 64px max(var(--pad),calc((100vw - var(--wrap))/2 + var(--pad)))}
+  .hero h1{font-size:clamp(44px,4.6vw,70px)}
+  .hero .lead{font-size:19px;margin:26px 0 32px}
+  .btn{min-height:58px;font-size:17px;padding:12px 22px}
+}
+
+/* Sektsioonid */
+.sec{padding:clamp(52px,8vw,104px) 0}
+.sec-white{background:var(--paper)}
+.sec-head p{max-width:36em}
+
+/* Teenused, leht 1 */
+.svc{display:grid;gap:30px}
+.svc-list{border-top:1px solid var(--line)}
+.svc-item{padding:24px 0 22px;border-bottom:1px solid var(--line)}
+.svc-item h3{margin-bottom:10px}
+.svc-item h3::before{content:"";display:inline-block;width:.5em;height:.5em;background:var(--logo);margin-right:.45em;vertical-align:.04em}
+.svc-item p{margin:0;max-width:40em}
+@media (min-width:900px){
+  .svc{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px;align-items:start}
+  .svc .sec-head{position:sticky;top:40px}
+  .svc-item{padding:30px 0 28px}
+}
+
+/* 1994: logo värvid */
+.year{background:var(--blue);color:#fff;overflow:hidden}
+.year .wrap{display:grid;gap:8px;padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(40px,6vw,72px);align-items:center}
+.year b{font:800 clamp(92px,27vw,230px)/.82 var(--disp);color:#121b33;letter-spacing:-.03em}
+.year p{font-size:clamp(18px,2.1vw,24px);line-height:1.45;margin:0;max-width:24em}
+@media (min-width:900px){.year .wrap{grid-template-columns:auto minmax(0,1fr);gap:56px}}
+
+/* Pärnu: jõe kaks kallast */
+.banks{margin:34px 0 0}
+.bank-label{font:700 13px/1 var(--sys);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.places{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+.places li{border-left:3px solid var(--line);padding:2px 0 2px 12px}
+.places strong{display:block;font:800 16px/1.25 var(--disp);color:var(--ink)}
+.places span{font-size:15px;color:var(--text)}
+.places li.home{border-left-color:var(--logo)}
+.places li.home span{color:var(--blue-text);font-weight:600}
+.river{position:relative;margin:24px calc(var(--pad) * -1);height:58px;display:flex;align-items:center;justify-content:flex-end;padding:0 var(--pad);
+  background:linear-gradient(90deg,#16406f,var(--blue) 45%,var(--logo));color:#fff;font:800 15px/1 var(--disp);letter-spacing:.02em;overflow:hidden}
+.river::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,0) 0 46px,rgba(255,255,255,.16) 46px 70px,rgba(255,255,255,0) 70px 120px);background-size:240px 100%;opacity:.55}
+.river::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;margin-top:9px;background:rgba(255,255,255,.18)}
+.river span{position:relative}
+@media (prefers-reduced-motion:no-preference){.river::before{animation:flow 9s linear infinite}@keyframes flow{from{background-position:0 0}to{background-position:-240px 0}}}
+.further{margin:26px 0 0;font-size:16px}
+.src{font-size:13.5px;color:var(--muted);margin:14px 0 0}
+.house{display:grid;gap:14px;margin-top:clamp(40px,6vw,72px);padding-top:clamp(28px,4vw,44px);border-top:1px solid var(--line)}
+.house p{margin:0;max-width:40em}
+@media (min-width:700px){.places{grid-template-columns:repeat(4,minmax(0,1fr))}.places.three{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:900px){
+  .river{margin:30px 0;font-size:17px}
+  .house{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px}
+}
+
+/* Sindi: 1833 */
+.hist{display:grid;gap:26px}
+.hist-num b{display:block;font:800 clamp(78px,22vw,150px)/.85 var(--disp);color:var(--logo);letter-spacing:-.03em}
+.hist-num span{display:block;margin-top:10px;font-weight:600;color:var(--ink)}
+.hist-text h2{margin-bottom:18px}
+.hist-text p{max-width:38em}
+@media (min-width:900px){.hist{grid-template-columns:auto minmax(0,1fr);gap:72px;align-items:start}.hist-num b{font-size:clamp(96px,10vw,150px)}}
+
+/* Sindi: kilomeetrid */
+.km{list-style:none;margin:30px 0 0;padding:0;border-top:2px solid var(--ink)}
+.km li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:4px 16px;padding:16px 0 15px;border-bottom:1px solid var(--line)}
+.km b{font:800 clamp(30px,7.4vw,56px)/1 var(--disp);color:var(--ink);letter-spacing:-.02em;grid-row:span 2}
+.km b small{font-size:.42em;letter-spacing:0;margin-left:.15em}
+.km strong{font-weight:700;color:var(--ink);text-align:right}
+.km span{text-align:right;font-size:15px}
+.km li.main b{color:var(--logo)}
+@media (min-width:900px){.km li{grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,2fr);grid-template-rows:auto}.km b{grid-row:auto}.km strong,.km span{text-align:left}.km span{text-align:right}}
+.km-intro{display:grid;gap:10px}
+@media (min-width:900px){.km-intro{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px;align-items:end}}
+
+/* Sindi: teenused 2x2 */
+.svc2{display:grid;gap:0;margin-top:30px;border-top:1px solid var(--line)}
+.svc2 div{padding:20px 0;border-bottom:1px solid var(--line)}
+.svc2 h3{font-size:18px;margin-bottom:6px}
+.svc2 p{margin:0}
+@media (min-width:760px){.svc2{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px}}
+
+/* Kontakt (tume, foto valgus) */
+.contact{background:var(--night);color:#dfe6f0;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;inset:0 0 0 auto;width:min(60%,760px);background:url(img/perlux-valgus-1200.webp) right center/cover no-repeat;opacity:.5;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 60%);mask-image:linear-gradient(90deg,transparent,#000 60%)}
+.contact .wrap{position:relative;display:grid;gap:34px}
+.contact h2{color:#fff}
+.contact p{max-width:32em}
+.contact .cta{margin-top:24px}
+.card dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 22px;font-size:16.5px}
+.card dt{color:#a9bad3}
+.card dd{margin:0;color:#fff;overflow-wrap:anywhere}
+.card dd a{color:#fff}
+.card .who{font:800 20px/1.2 var(--disp);color:#fff;margin:0 0 16px}
+@media (min-width:900px){.contact .wrap{grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:72px;align-items:center}.card{background:rgba(11,26,61,.72);padding:34px 36px;border-left:4px solid var(--logo)}}
+@media (max-width:899px){.contact::before{width:100%;opacity:.28;background-image:url(img/perlux-valgus-700.webp)}}
+
+/* Vaata ka */
+.more{display:grid;gap:0;margin-top:26px;border-top:1px solid var(--line)}
+.more a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.more strong{display:block;font:800 clamp(19px,2.6vw,26px)/1.2 var(--disp)}
+.more span{display:block;color:var(--text);font-size:15.5px;margin-top:4px}
+.more i{font-style:normal;font:800 26px/1 var(--disp);color:var(--blue);transition:transform .2s}
+.more a:hover i{transform:translateX(5px)}
+.more a:hover strong{color:var(--blue-text)}
+@media (min-width:900px){.more{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px}}
+
+/* Jalus nagu perlux.ee: hall, logo */
+.foot{border-top:1px solid #d6d6d6;padding:34px 0 40px;font-size:15px}
+.foot .wrap{display:grid;gap:18px}
+.foot img{width:150px}
+.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.crumbs li+li::before{content:"/";margin-right:6px;color:var(--muted)}
+.foot .legal{color:var(--muted);margin:0}
+@media (min-width:900px){.foot .wrap{grid-template-columns:auto 1fr auto;align-items:center;gap:40px}}
+
+/* Kleepuv riba mobiilis */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(237,237,237,.97);border-top:1px solid #d0d0d0;
+  transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
+.bar.on{transform:none;visibility:visible}
+.bar .btn{min-height:48px;font-size:15.5px}
+.bar .btn-line{border-color:var(--blue);color:var(--blue-text)}
+@media (min-width:900px){.bar{display:none}}
+
+/* Näidiste loend */
+.list-page{min-height:100vh;display:flex;flex-direction:column}
+.list-page main{flex:1}
+.list-page h1{font-size:clamp(26px,5vw,44px);line-height:1.1;margin:0 0 26px}

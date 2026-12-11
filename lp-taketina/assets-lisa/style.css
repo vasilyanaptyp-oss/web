@@ -1,0 +1,213 @@
+/* Taketina: lisalehed. Värvid, kirjad ja nooled on taketina.ee lehelt (styles.css): #162836, #233F55, #CF7650, #D5A187, #71371F, #DDE5EB, #CFDAE3, #BDCCD7; Bebas Neue + Oswald. */
+@font-face{font-family:"Bebas Neue";src:url(fonts/bebasneue-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Oswald";src:url(fonts/oswald-400.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Oswald";src:url(fonts/oswald-500.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+:root{--navy:#162836;--navy2:#233F55;--copper:#CF7650;--peach:#D5A187;--brown:#71371F;--mist:#DDE5EB;--mist2:#CFDAE3;--strip:#BDCCD7;--ink2:#3d5364;--max:1280px;--pad:20px;--bar:52px}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--mist);color:var(--navy);font:400 18px/1.55 Oswald,"Arial Narrow",Arial,sans-serif;padding-bottom:var(--bar)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Bebas Neue",Oswald,sans-serif;font-weight:400;letter-spacing:.01em;margin:0}
+p{margin:0 0 14px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-9999px;top:8px;z-index:60;background:var(--copper);color:var(--navy);padding:10px 14px;border-radius:6px;text-decoration:none}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+
+/* päis: nagu taketina.ee */
+.top{background:var(--navy);height:64px}
+.top .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:block;flex:0 1 auto;min-width:0}
+.brand img{height:34px;width:auto}
+.top-cta{flex:0 0 auto;background:var(--copper);color:var(--navy);text-decoration:none;border-radius:6px;padding:9px 14px;font:500 16px/1.1 Oswald,sans-serif;white-space:nowrap}
+.top-cta:hover{background:var(--peach)}
+
+/* esimene ekraan: foto vasakul, tumesinine paneel paremal (nagu nende avalehel) */
+.hero{background:var(--navy2);color:#fff;display:grid;grid-template-columns:minmax(0,1fr)}
+.hero-photo{aspect-ratio:16/9;overflow:hidden;background:var(--navy)}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-text{position:relative;padding:20px var(--pad) 24px}
+.hero h1{font-size:clamp(50px,15vw,64px);line-height:.92;margin:0 0 12px}
+.hero h1 span{display:block;color:var(--peach)}
+.hero .lead{font-size:17px;line-height:1.45;color:#e3eaf0;max-width:34em;margin:0 0 16px}
+.hero .note{display:none}
+.actions{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:10px 16px;border-radius:6px;background:var(--copper);color:var(--navy);text-decoration:none;font:500 17px/1.15 Oswald,sans-serif;text-align:center;border:2px solid var(--copper);white-space:nowrap}
+.btn:hover{background:var(--peach);border-color:var(--peach)}
+.btn.ghost{background:transparent;color:var(--peach);border-color:rgba(213,161,135,.6)}
+.btn.ghost:hover{background:rgba(213,161,135,.14);border-color:var(--peach)}
+.btn svg{width:18px;height:18px;flex:0 0 auto}
+
+/* lõigud */
+.sec{padding:52px 0}
+.sec.alt{background:var(--mist2)}
+.sec h2{font-size:clamp(40px,10.5vw,68px);line-height:.95;color:var(--navy);margin:0 0 16px}
+.sec h3{font-size:30px;line-height:1;color:var(--navy);margin:0 0 10px}
+.sec p{max-width:40em}
+.intro{font-size:19px;color:var(--ink2)}
+ul.tri{list-style:none;margin:0;padding:0}
+ul.tri li{position:relative;padding-left:22px;margin:5px 0;color:var(--brown);font-size:18.5px;line-height:1.4}
+ul.tri li::before{content:"";position:absolute;left:1px;top:.36em;width:13px;height:13px;background:url(arrow.svg) no-repeat center/13px 13px}
+.small{font-size:14.5px;color:var(--ink2)}
+
+/* mida ehitame */
+.svc{display:grid;gap:28px}
+.svc-photo{order:2}
+.svc-photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.svc-list > div{padding:22px 0;border-top:1px solid rgba(22,40,54,.22)}
+.svc-list > div:first-child{border-top:0;padding-top:0}
+.svc-list p{color:var(--brown);font-size:18.5px;line-height:1.45;margin:0}
+
+/* ehituse etapid: rida pilte, telefonis libistatav */
+.steps-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+.steps-nav{display:none;gap:8px}
+.steps-nav button{width:48px;height:48px;border-radius:6px;border:2px solid var(--navy);background:transparent;color:var(--navy);cursor:pointer;display:grid;place-items:center}
+.steps-nav button:hover{background:var(--navy);color:var(--mist)}
+.steps-nav button:disabled{opacity:.3;cursor:default;background:transparent;color:var(--navy)}
+.steps-nav svg{width:20px;height:20px}
+.track{list-style:none;margin:24px calc(var(--pad) * -1) 0;padding:0 var(--pad) 8px;display:grid;grid-auto-flow:column;grid-auto-columns:84%;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--pad);overscroll-behavior-x:contain;scrollbar-width:thin}
+.track li{scroll-snap-align:start;min-width:0}
+.track img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.track .num{font:400 44px/1 "Bebas Neue",sans-serif;color:var(--copper);display:block;margin:14px 0 2px}
+.track h3{font-size:28px;margin:0 0 4px}
+.track p{font-size:17px;line-height:1.45;color:var(--brown);margin:0}
+
+/* Tallinn: kaugused */
+.local{display:grid;gap:30px}
+.km-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--navy);margin:0;padding:0}
+.km-grid > div{padding:14px 0 14px;border-bottom:1px solid rgba(22,40,54,.22)}
+.km-grid > div:nth-child(odd){padding-right:12px}
+.km-grid dt{font:500 16px/1.2 Oswald,sans-serif;color:var(--brown)}
+.km-grid dd{margin:0}
+.km-grid .km{font:400 46px/1 "Bebas Neue",sans-serif;color:var(--navy);display:block;margin-top:4px}
+.km-grid .km small{font-size:.52em;margin-left:3px}
+.km-grid .min{font-size:15px;color:var(--ink2)}
+.km-cap{font:500 17px/1.2 Oswald,sans-serif;margin:0 0 10px;color:var(--navy)}
+
+/* tsitaat-riba */
+.band{background:var(--navy);color:#fff;display:grid}
+.band-photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.band-text{padding:34px var(--pad) 40px;align-self:center}
+.band blockquote{margin:0 0 14px;font:400 clamp(40px,11vw,66px)/.95 "Bebas Neue",sans-serif;color:#fff}
+.band blockquote span{color:var(--peach)}
+.band p{color:#c9d5df;font-size:17px;margin:0}
+
+/* Harku: marsruut */
+.near{display:grid;gap:30px}
+.route{list-style:none;margin:0;padding:0;position:relative}
+.route::before{content:"";position:absolute;left:7px;top:14px;bottom:14px;width:2px;background:var(--copper)}
+.route li{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:4px 14px;padding:9px 0 9px 32px;border-bottom:1px solid rgba(22,40,54,.16)}
+.route li::before{content:"";position:absolute;left:1px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:var(--mist);border:3px solid var(--copper)}
+.route li.start::before{background:var(--copper)}
+.route b{font:400 28px/1 "Bebas Neue",sans-serif;color:var(--navy);letter-spacing:.02em}
+.route span{font:400 16px/1.2 Oswald,sans-serif;color:var(--brown);text-align:right;white-space:nowrap}
+.route li.start b{color:var(--brown)}
+
+.coast{display:grid;gap:26px}
+.coast figure{margin:0}
+.coast img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* galerii + lightbox */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:22px}
+.gal button{padding:0;border:0;background:none;cursor:zoom-in;display:block;width:100%}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:opacity .2s}
+.gal button:hover img{opacity:.86}
+.gal .wide{grid-column:1/-1}
+.gal .wide img{aspect-ratio:16/9}
+.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0;overflow:hidden}
+.lb::backdrop{background:rgba(12,22,30,.92)}
+.lb[open]{display:grid;place-items:center}
+.lb img{max-width:min(92vw,1000px);max-height:78vh;width:auto;height:auto;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.lb .x,.lb .pv,.lb .nx{position:fixed;width:48px;height:48px;border-radius:6px;border:0;background:var(--copper);color:var(--navy);cursor:pointer;display:grid;place-items:center}
+.lb .x{top:14px;right:14px}
+.lb .pv{left:14px;top:50%;margin-top:-24px}
+.lb .nx{right:14px;top:50%;margin-top:-24px}
+.lb svg{width:22px;height:22px}
+.lb .cap{position:fixed;left:0;right:0;bottom:18px;text-align:center;color:#dfe7ee;font-size:15px;padding:0 70px}
+
+/* kirja nimekiri */
+.ask{background:var(--navy2);color:#fff}
+.ask h2{color:#fff}
+.ask ol{list-style:none;counter-reset:a;margin:0 0 24px;padding:0;max-width:44em}
+.ask li{counter-increment:a;position:relative;padding:12px 0 12px 46px;border-bottom:1px solid rgba(255,255,255,.16);font-size:18px;line-height:1.4;color:#e3eaf0}
+.ask li::before{content:counter(a,decimal-leading-zero);position:absolute;left:0;top:9px;font:400 30px/1 "Bebas Neue",sans-serif;color:var(--peach)}
+.ask .small{color:#b9c7d3;margin-top:12px}
+
+/* kontakt */
+.contact{display:grid;gap:26px}
+.contact .btn{margin-top:6px}
+.cdl{margin:0;border-top:2px solid var(--navy)}
+.cdl > div{display:grid;grid-template-columns:minmax(0,7.5em) minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid rgba(22,40,54,.22)}
+.cdl dt{color:var(--ink2);font-size:16px}
+.cdl dd{margin:0;font-size:18px;color:var(--navy);overflow-wrap:anywhere}
+.cdl a{color:var(--navy);text-decoration-color:var(--copper);text-underline-offset:3px}
+
+/* vaata ka */
+.more{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.more a{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid rgba(22,40,54,.22);text-decoration:none;font:400 30px/1.05 "Bebas Neue",sans-serif;color:var(--navy)}
+.more a:hover{color:var(--brown)}
+.more svg{width:22px;height:22px;flex:0 0 auto;color:var(--copper)}
+
+/* jalus: nagu taketina.ee */
+.foot{background:var(--navy);color:var(--peach);text-align:center;padding:34px 0 30px}
+.foot img{width:120px;height:120px;margin:0 auto 8px}
+.foot .year{font-family:"Times New Roman",Times,serif;font-size:16px;margin:0 0 16px}
+.crumbs{font-size:15px;color:#9fb0be}
+.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 8px}
+.crumbs li+li::before{content:"›";margin-right:8px;color:var(--copper)}
+.crumbs a{color:#c9d5df}
+
+/* alumine riba: nagu taketina.ee .contact-footer */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;height:var(--bar);background:var(--strip);color:var(--navy);display:flex;align-items:center;justify-content:center;gap:10px;padding:0 12px;border-top:1px solid #a9bccb;font-family:"Times New Roman",Times,serif;font-size:18px}
+.bar .addr{display:none}
+.bar .sep{display:none;color:var(--ink2)}
+.bar a{color:#0b3ea8}
+.bar .bbtn{display:inline-flex;align-items:center;gap:8px;font:500 16px/1 Oswald,sans-serif;color:var(--navy);background:var(--copper);text-decoration:none;border-radius:6px;padding:10px 16px}
+.bar .bbtn svg{width:18px;height:18px}
+.bar .mail{display:none}
+
+@media (min-width:600px){
+  .hero .note{display:block;font-size:15px;color:var(--peach);margin:14px 0 0;letter-spacing:.02em}
+  .actions{display:flex;flex-wrap:wrap}
+  .btn{padding:10px 22px}
+  .km-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .km-grid > div{padding-right:12px}
+  .track{grid-auto-columns:46%}
+  .bar .addr,.bar .sep,.bar .mail{display:inline}
+  .bar .bbtn{display:none}
+}
+@media (min-width:900px){
+  :root{--pad:32px}
+  .top{height:80px}
+  .brand img{height:46px}
+  .top-cta{padding:10px 18px}
+  .hero{grid-template-columns:minmax(0,52fr) minmax(0,48fr);min-height:min(600px,calc(100vh - 80px - var(--bar)))}
+  .hero-photo{aspect-ratio:auto;height:100%}
+  .hero-text{display:flex;flex-direction:column;justify-content:center;padding:48px 48px 48px 44px}
+  .hero-text::before{content:"";position:absolute;top:0;bottom:0;left:-40px;width:40px;background:linear-gradient(90deg,rgba(35,63,85,0),var(--navy2))}
+  .hero h1{font-size:clamp(76px,7.3vw,112px);margin-bottom:18px}
+  .hero .lead{font-size:19px}
+  .sec{padding:88px 0}
+  .svc{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:start}
+  .svc-photo{order:0;position:sticky;top:24px}
+  .gal{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .gal .wide{grid-column:span 2;grid-row:span 2}
+  .gal .wide img{aspect-ratio:auto;height:100%}
+  .steps-nav{display:flex}
+  .track{grid-auto-columns:calc((100% - 2 * var(--pad) - 40px) / 3.15);gap:20px}
+  .local{grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:64px;align-items:start}
+  .band{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .band-photo img{height:100%;aspect-ratio:auto;min-height:420px;max-height:560px}
+  .band-text{padding:56px 64px}
+  .near{grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:64px;align-items:start}
+  .coast{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center}
+  .contact{grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:64px;align-items:start}
+  .more{grid-template-columns:1fr 1fr;column-gap:48px}
+  .more a{font-size:36px}
+}
+@media (min-width:1280px){
+  .hero{grid-template-columns:minmax(0,800px) minmax(0,1fr)}
+}
+@media (max-width:359px){.btn{padding:10px 10px;font-size:16px;gap:6px}.hero .lead{font-size:16px}.actions{gap:8px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gal img{transition:none}}
