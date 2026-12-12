@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 104" role="img" aria-labelledby="title">
+<title>Puistevilla OÜ</title>
+<g fill="none" fill-rule="evenodd">
+  <path fill="#FFB31A" d="M8 73 49 28l41 45H75L49 45 23 73z"/>
+  <path fill="#10130F" d="M28 73h42v16H28z"/>
+  <circle cx="49" cy="21" r="9" fill="#FFB31A"/>
+  <text x="108" y="57" fill="#10130F" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="800" letter-spacing="1">PUISTEVILLA</text>
+  <text x="110" y="79" fill="#7A8177" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="4">SOOJUS, MIS JÄÄB</text>
+</g>
+</svg>

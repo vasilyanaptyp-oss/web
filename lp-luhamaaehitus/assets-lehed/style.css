@@ -1,0 +1,253 @@
+/* Luhamaa Ehitus: lisalehed. Värvid ja kiri luhamaaehitus.ee saidilt (Elementor global colors, Noto Sans). */
+@font-face{font-family:"Noto Sans";src:url(fonts/noto-sans-var.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{--ink:#171717;--ink2:#222427;--sec:#323539;--or:#E0610D;--or2:#CC5B10;--txt:#5a5a5a;--mut:#A1A1A1;--line:#E7E7E7;--light:#F6F6F6;--w:1190px;--cut:70px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:20px}
+body{margin:0;font:400 16px/1.65 "Noto Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--txt);background:#fff;overflow-wrap:break-word}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 40px,var(--w));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:8px}
+.skip:focus{left:12px;z-index:60;background:#fff;color:#000;padding:8px 14px}
+.ico{width:18px;height:18px;flex:none;fill:currentColor}
+.or{color:var(--or)}
+.nw{white-space:nowrap}
+
+/* ---------- päis ---------- */
+.top{background:var(--ink);color:#fff;position:relative;z-index:20}
+.bar{display:none}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{display:block;flex:none}
+.logo img{width:148px}
+.menu{display:none}
+.nav-m{display:flex;align-items:center;gap:6px}
+.callbtn{width:46px;height:46px;display:grid;place-items:center;background:var(--or2);color:#fff}
+.callbtn .ico{width:20px;height:20px}
+.mnav summary{list-style:none;width:46px;height:46px;display:grid;place-items:center;cursor:pointer;color:#fff}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav summary .ico{width:26px;height:26px}
+.mnav[open] summary{background:#2a2a2a}
+.mnav-panel{position:absolute;left:0;right:0;top:100%;background:var(--ink);border-top:1px solid #2e2e2e;padding:6px 20px 18px;box-shadow:0 18px 30px rgba(0,0,0,.35)}
+.mnav-panel a{display:block;padding:13px 0;border-bottom:1px solid #2a2a2a;text-transform:uppercase;font-weight:500;font-size:15px;letter-spacing:.4px;text-decoration:none}
+.mnav-panel a:last-child{border-bottom:0}
+@media (min-width:960px){
+  .bar{display:flex;align-items:center;gap:30px;height:58px;border-bottom:2px solid rgba(255,255,255,.9);font-size:14px;font-weight:500}
+  .bar a{display:inline-flex;align-items:center;gap:9px;text-decoration:none}
+  .bar a:hover{color:var(--or)}
+  .bar .ico{width:16px;height:16px;color:var(--or)}
+  .bar .hrs{margin-left:auto;color:#e9e9e9}
+  .nav{height:96px}
+  .logo img{width:186px}
+  .menu{display:flex;gap:34px}
+  .menu a{font-size:14px;font-weight:500;text-transform:uppercase;letter-spacing:.4px;text-decoration:none;padding:6px 0}
+  .menu a:hover{color:var(--or)}
+  .nav-m{display:none}
+}
+
+/* ---------- kaldnurgaga foto (nagu nende "Tehtud tööd") ---------- */
+.pic{position:relative;margin:0}
+.bevel{clip-path:polygon(0 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,var(--cut) 100%,0 calc(100% - var(--cut)));overflow:hidden;background:#2b2b2b}
+.bevel img{width:100%;height:100%;object-fit:cover}
+.pin{position:absolute;top:12px;left:12px;z-index:2;display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.95);color:var(--sec);font-size:14px;font-weight:500;line-height:1;padding:9px 14px 9px 11px}
+.pin .ico{width:15px;height:15px;color:var(--or)}
+.ln{position:absolute;top:28px;right:0;width:40%;height:2px;background:var(--or);z-index:2}
+
+/* ---------- esimene ekraan ---------- */
+.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.hero__media{margin:0;position:relative}
+.hero__media img{width:100%;height:min(60vw,430px);object-fit:cover}
+.hero__media::after{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;background:linear-gradient(to bottom,rgba(23,23,23,0),rgba(23,23,23,.94));pointer-events:none}
+.hero__media .pin{top:12px;left:12px}
+.hero__body{position:relative;padding:0 20px 36px;margin-top:-92px}
+.hero__num{display:none}
+.hero h1{margin:0;font-weight:600;text-transform:uppercase;font-size:clamp(34px,11vw,92px);line-height:1.02;letter-spacing:.5px;color:#fff}
+.lead{font-size:17px;line-height:1.6;color:#d9d9d9;max-width:34em;margin:16px 0 22px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;font-weight:700;font-size:15px;line-height:1.2;text-transform:uppercase;letter-spacing:.5px;text-decoration:none;white-space:nowrap;transition:background-color .2s,color .2s,border-color .2s}
+.btn .ico{width:18px;height:18px}
+.btn--fill{background:var(--or2);color:#fff;border:2px solid var(--or2)}
+.btn--fill:hover{background:#b24f0d;border-color:#b24f0d}
+.btn--line{border:2px solid #fff;color:#fff}
+.btn--line:hover{background:#fff;color:var(--ink)}
+.hero .cta .btn{flex:1 1 100%}
+.hero__meta{margin:16px 0 0;font-size:14px;color:#a9a9a9}
+@media (min-width:600px){
+  .hero .cta .btn{flex:0 0 auto}
+  .hero__media img{height:min(52vw,470px)}
+}
+@media (min-width:1000px){
+  .hero__num{display:block;font-weight:300;font-size:56px;line-height:1;margin:0 0 18px;letter-spacing:.5px;color:#f6f6f6}
+  .lead{font-size:18px;margin:22px 0 30px}
+  .hero__meta{margin-top:20px}
+  /* split: tekst vasakul, foto paremal (nagu nende avalehel) */
+  .hero--split .hero__in{width:min(100% - 80px,var(--w));margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);grid-template-areas:"body media";gap:56px;align-items:center;padding:56px 0 96px}
+  .hero--split .hero__media{grid-area:media}
+  .hero--split .hero__media img{height:560px}
+  .hero--split .hero__media::after{display:none}
+  .hero--split .hero__body{grid-area:body;margin:0;padding:0}
+  .hero--split h1{font-size:clamp(56px,5.6vw,84px)}
+  .hero--split .pic{--cut:110px}
+  .hero--split .pin{top:18px;left:18px}
+  /* full: foto üle kogu ekraani */
+  .hero--full .hero__in{position:relative;min-height:min(86vh,760px);display:flex;align-items:center}
+  .hero--full .hero__media{position:absolute;inset:0}
+  .hero--full .hero__media img{height:100%}
+  .hero--full .hero__media::after{top:0;height:auto;background:linear-gradient(90deg,rgba(23,23,23,.92) 0%,rgba(23,23,23,.78) 36%,rgba(23,23,23,.2) 68%,rgba(23,23,23,.05) 100%)}
+  .hero--full .hero__media .pin{top:auto;left:auto;right:40px;bottom:36px}
+  .hero--full .hero__body{width:min(100% - 80px,var(--w));margin:auto;padding:80px 0}
+  .hero--full .hero__body>*{max-width:640px}
+  .hero--full h1{font-size:clamp(60px,6.2vw,96px)}
+}
+
+/* ---------- sektsioonid ---------- */
+.sec{padding:52px 0}
+.sec--gray{background:var(--light)}
+.sec--dark{background:var(--ink2);color:#c9c9c9}
+.h2row{display:flex;align-items:baseline;gap:16px;margin:0 0 22px}
+.num{font-weight:300;font-size:30px;line-height:1;color:#8d8d8d;flex:none}
+h2{margin:0;font-weight:500;font-size:clamp(28px,4.2vw,46px);line-height:1.15;letter-spacing:.3px;color:var(--sec)}
+.sec--dark h2{color:#fff}
+.sec--dark .num{color:#7c7c7c}
+h3{margin:0 0 6px;font-weight:600;font-size:17px;line-height:1.35;text-transform:uppercase;letter-spacing:.4px;color:var(--sec)}
+.intro{font-size:18px;color:#4a4a4a;max-width:38em}
+@media (min-width:960px){
+  .sec{padding:112px 0}
+  .num{font-size:46px}
+  .h2row{gap:26px;margin-bottom:30px}
+}
+
+/* teenused */
+.svc{display:grid;gap:30px}
+.svc .pic{--cut:44px}
+.svc .pic img{height:210px}
+.svc__list{list-style:none;margin:8px 0 0;padding:0}
+.svc__list li{padding:16px 0;border-top:1px solid var(--line)}
+.svc__list li:last-child{border-bottom:1px solid var(--line)}
+.svc__list h3::before{content:"";display:inline-block;width:18px;height:2px;background:var(--or);vertical-align:middle;margin:-3px 12px 0 0}
+.svc__list p{margin:0}
+@media (min-width:960px){
+  .svc{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:72px;align-items:start}
+  .svc .pic{--cut:100px;position:sticky;top:24px}
+  .svc .pic img{height:640px}
+  .svc--rev .pic{order:2}
+}
+
+/* kohalik info */
+.local{display:grid;gap:34px}
+.local__text p{max-width:40em}
+.local .pic img{aspect-ratio:3/2}
+.cap{margin-top:16px}
+.cap .cat{display:block;color:var(--or2);font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.4px}
+.cap .ttl{display:block;color:var(--sec);font-size:22px;font-weight:500;text-transform:uppercase;line-height:1.2}
+.dist{display:flex;gap:12px;align-items:flex-start;margin:26px 0 0;padding:16px 18px;background:#fff;border-left:3px solid var(--or);color:var(--sec);font-weight:500;max-width:40em}
+.dist .ico{color:var(--or);margin-top:4px}
+.places{font-weight:500;color:var(--sec)}
+@media (min-width:960px){
+  .local{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:72px;align-items:center}
+  .local .pic{--cut:90px}
+}
+
+/* suur foto riba */
+.band{margin:0;position:relative;background:var(--ink)}
+.band img{width:100%;height:min(70vw,600px);object-fit:cover}
+.band .pin{top:auto;bottom:16px;left:16px}
+@media (min-width:960px){.band .pin{left:40px;bottom:32px}}
+
+/* tehtud tööd */
+.works-head{display:grid;gap:10px;margin-bottom:26px}
+.works-head .btn{display:none}
+.works{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;padding:0 20px 8px;margin:0 -20px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.works .col{display:contents}
+.work{flex:0 0 84%;scroll-snap-align:start;margin:0}
+.work .pic img{aspect-ratio:3/2}
+.work .pic{--cut:46px}
+.work .cap .ttl{font-size:21px}
+.swipe{font-size:13px;color:#8a8a8a;margin:14px 0 0}
+@media (min-width:600px){.work{flex-basis:62%}}
+@media (min-width:960px){
+  .works-head{grid-template-columns:minmax(0,1fr) auto;align-items:end;margin-bottom:56px}
+  .works-head .btn{display:inline-flex}
+  .works{display:grid;grid-template-columns:1fr 1fr;gap:40px;overflow:visible;margin:0;padding:0}
+  .works .col{display:flex;flex-direction:column;gap:64px}
+  .works .col--off{padding-top:150px}
+  .works .work{flex:none}
+  .work .pic{--cut:80px}
+  .work .cap .ttl{font-size:clamp(26px,2.6vw,38px)}
+  .swipe{display:none}
+}
+
+/* firmast */
+.about{display:grid;gap:30px}
+.quote{margin:0;font-size:17px;line-height:1.6;font-style:italic;color:var(--sec);border-left:3px solid var(--or);padding-left:20px;max-width:34em}
+.stats{display:flex;gap:40px;margin:26px 0 0}
+.stat b{display:block;font-weight:300;font-size:46px;line-height:1;color:var(--or2)}
+.stat span{display:block;margin-top:8px;font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.4px;color:var(--sec)}
+@media (min-width:960px){.about{grid-template-columns:1fr 1fr;gap:72px;align-items:start}.stat b{font-size:64px}.quote{font-size:19px}.svc__list li{padding:20px 0}}
+
+/* kontakt */
+.contact{display:grid;gap:30px}
+.contact p{max-width:36em}
+.bigphone{display:inline-block;font-size:clamp(28px,8vw,52px);font-weight:600;line-height:1.1;color:#fff;text-decoration:none;white-space:nowrap}
+.bigphone:hover{color:var(--or)}
+.mailto{display:inline-block;margin-top:10px;font-size:18px;color:#fff;font-weight:500}
+.mailto:hover{color:var(--or)}
+.facts{margin:18px 0 0;padding:0;list-style:none;font-size:15px;color:#b9b9b9}
+.facts li{display:flex;gap:10px;align-items:flex-start;padding:4px 0}
+.facts .ico{color:var(--or);margin-top:4px;width:16px;height:16px}
+.contact .cta{display:none}
+.bigphone{padding:6px 0}
+@media (min-width:600px){.contact .cta{display:flex}.contact .cta .btn{flex:0 0 auto}}
+@media (min-width:960px){.contact{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:start}.facts{margin:22px 0 26px}}
+
+/* vaata ka */
+.crumbs{font-size:14px;color:#8a8a8a;margin:0 0 22px}
+.crumbs a{color:var(--sec)}
+.crumbs span[aria-hidden]{margin:0 8px}
+.also{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.also a{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--sec)}
+.also a:hover .t{color:var(--or2)}
+.also .t{display:block;font-size:20px;font-weight:500;text-transform:uppercase;letter-spacing:.3px}
+.also .d{display:block;font-size:15px;color:#777}
+.also .ico{color:var(--or);width:22px;height:22px}
+.sec--also{padding:56px 0 72px}
+
+/* jalus */
+.foot{background:var(--ink);color:#bdbdbd;padding:44px 0 24px;font-size:15px}
+.foot__in{display:grid;gap:26px}
+.foot .fpages{display:none}
+.foot .ql ul{display:flex;flex-wrap:wrap;gap:4px 20px}
+.foot .logo img{width:170px}
+.foot p{max-width:26em;margin:20px 0 18px}
+.foot ul{list-style:none;margin:0;padding:0}
+.foot li{padding:4px 0}
+.foot .cl li{display:flex;gap:10px;align-items:center}
+.foot .cl .ico{color:var(--or);width:16px;height:16px}
+.foot a{text-decoration:none;color:#e8e8e8}
+.foot a:hover{color:var(--or)}
+.foot h2{font-size:18px;font-weight:500;text-transform:uppercase;color:#fff;letter-spacing:.4px;margin:0 0 12px}
+.foot .ql a{text-transform:uppercase;font-size:14px;letter-spacing:.3px}
+.foot__bot{margin-top:30px;padding-top:20px;border-top:1px solid #3a3a3a;display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between;font-size:13px;color:#9a9a9a}
+@media (min-width:960px){.foot{padding:56px 0 26px}.foot__in{grid-template-columns:1.3fr 1fr 1fr;gap:34px}.foot .fpages{display:block}.foot .ql{text-align:right}.foot .ql ul{display:block}}
+
+/* abi */
+.visually-h{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+@media (min-width:960px){
+  .svc__list--2{display:grid;grid-template-columns:1fr 1fr;column-gap:72px}
+  .svc__list--2 li:nth-last-child(2){border-bottom:1px solid var(--line)}
+  .local--txt{align-items:start}
+}
+
+/* indeks */
+.idx{min-height:100vh;background:var(--ink);color:#ddd;padding:40px 0 60px}
+.idx .logo img{width:180px}
+.idx h1{font-size:clamp(26px,4vw,40px);font-weight:500;color:#fff;margin:34px 0 26px;line-height:1.2}
+.idx__list{display:grid;gap:26px}
+.idx__list a{display:block;text-decoration:none;color:#fff}
+.idx__list .pic img{aspect-ratio:16/10}
+.idx__list .t{display:block;margin-top:14px;font-size:24px;font-weight:600;text-transform:uppercase}
+.idx__list .u{display:block;font-size:14px;color:#9a9a9a}
+@media (min-width:800px){.idx__list{grid-template-columns:1fr 1fr;gap:40px}}
+
+a:focus-visible,summary:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

@@ -1,0 +1,2 @@
+Arimo: Copyright The Arimo Project Authors, Apache License 2.0 (fonts.google.com/specimen/Arimo).
+Files are subsets (Latin + Estonian letters) of the Google Fonts woff2 files.

@@ -1,0 +1,4 @@
+Roboto Flex (Google Fonts, https://fonts.google.com/specimen/Roboto+Flex)
+Copyright 2017 The Roboto Flex Project Authors (https://github.com/googlefonts/roboto-flex)
+SIL Open Font License, Version 1.1 — https://openfontlicense.org
+Files: robotoflex-latin.woff2, robotoflex-latin-ext.woff2 (variable: opsz 8-144, wght 400-800), downloaded from fonts.gstatic.com.

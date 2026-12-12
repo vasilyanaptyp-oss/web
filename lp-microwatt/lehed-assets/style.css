@@ -1,0 +1,173 @@
+/* MicroWatt OÜ: lisalehed. Värvid ja vorm microwatt.ee järgi (#45BBC7, #FDB827, #232323, #F1F1F1). */
+@font-face{font-family:"Jost";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/jost-400.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/jost-600.woff2) format("woff2")}
+:root{--teal:#45BBC7;--sun:#FDB827;--ink:#232323;--deep:#181b1c;--paper:#F1F1F1;--muted:rgba(241,241,241,.72);--line:rgba(69,187,199,.28);--grad:linear-gradient(90deg,#45BBC7 0%,#9fc28f 55%,#FDB827 100%)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--deep);color:var(--paper);font:400 18px/1.6 "Jost",Arial,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--sun);color:var(--ink);padding:10px 16px;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+.ico{width:20px;height:20px;fill:currentColor;flex:none}
+
+/* Päis */
+.top{position:absolute;inset:0 0 auto 0;z-index:10}
+.top .wrap{display:flex;align-items:center;gap:28px;height:96px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.logo img{width:52px;height:52px;filter:drop-shadow(0 1px 6px rgba(0,0,0,.45))}
+.logo span{font-weight:600;font-size:26px;letter-spacing:.01em;filter:drop-shadow(0 1px 6px rgba(0,0,0,.55));background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav{display:flex;gap:30px}
+.nav a{font-size:17px;text-decoration:none;color:var(--paper);padding:8px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-bottom-color:var(--teal)}
+.call{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:16px;color:var(--ink);background:var(--sun);padding:11px 18px;border-radius:4px;white-space:nowrap}
+.call:hover{background:#ffc94d}
+
+/* Esimene ekraan */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--ink)}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:var(--pos,50% 50%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(24,27,28,.96) 0%,rgba(24,27,28,.62) 34%,rgba(24,27,28,.08) 62%,rgba(24,27,28,.5) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:140px;padding-bottom:64px}
+.crumbs{font-size:15px;color:var(--muted);margin:0 0 14px}
+.crumbs a{text-decoration:none;border-bottom:1px solid rgba(241,241,241,.35)}
+.crumbs a:hover{color:var(--teal);border-color:var(--teal)}
+.crumbs span{margin:0 8px}
+h1{font-weight:600;font-size:clamp(36px,12.2vw,104px);line-height:.98;letter-spacing:-.02em;margin:0 0 22px;max-width:11ch}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.04em}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.55;max-width:600px;margin:0 0 30px;color:rgba(241,241,241,.9)}
+.btns{display:flex;flex-wrap:wrap;align-items:center;gap:14px 32px}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:18px}
+.btn-a{background:var(--sun);color:var(--ink);padding:16px 26px;border-radius:4px}
+.btn-a:hover{background:#ffc94d}
+.btn-u{color:var(--sun);padding:6px 0;border-bottom:2px solid var(--sun);font-weight:400}
+.btn-u:hover{color:#ffd36b}
+.shot{position:absolute;right:28px;bottom:26px;z-index:2;margin:0;font-size:14px;color:var(--muted);max-width:330px;text-align:right}
+.hero--center::after{background:linear-gradient(0deg,rgba(24,27,28,.94) 0%,rgba(24,27,28,.5) 30%,rgba(24,27,28,.05) 56%,rgba(24,27,28,.35) 82%,rgba(24,27,28,.7) 100%)}
+.hero--center .wrap{text-align:center;display:flex;flex-direction:column;align-items:center}
+.hero--center h1{max-width:none}
+.hero--center .lead{max-width:720px}
+.hero--center .btns{justify-content:center}
+
+/* Sektsioonid */
+section{scroll-margin-top:20px}
+.sec{padding:112px 0}
+.sec--ink{background:var(--ink)}
+h2{font-weight:600;color:var(--teal);font-size:clamp(32px,4.4vw,58px);line-height:1.05;letter-spacing:-.01em;margin:0 0 26px}
+h3{font-weight:600;font-size:24px;line-height:1.25;margin:0 0 8px;color:var(--paper)}
+p{margin:0 0 18px}
+.muted{color:var(--muted)}
+.big{font-size:clamp(20px,1.9vw,24px);line-height:1.5}
+
+.intro{display:grid;grid-template-columns:5fr 6fr;gap:72px;align-items:start}
+.intro h2{margin:0}
+
+/* Teenused: nummerdatud loend nagu microwatt.ee-l */
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.svc ol{list-style:none;margin:0;padding:0;counter-reset:n}
+.svc li{display:grid;grid-template-columns:96px 1fr;gap:4px 18px;padding:26px 0;border-top:1px solid var(--line)}
+.svc li:last-child{border-bottom:1px solid var(--line)}
+.svc li::before{counter-increment:n;content:"0" counter(n);grid-row:span 2;font-weight:600;font-size:60px;line-height:.9;color:var(--teal)}
+.svc li p{margin:0;color:var(--muted);font-size:17px}
+.svc figure{margin:0;position:sticky;top:40px}
+.svc figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.cap{font-size:14px;color:var(--muted);margin-top:12px;padding-left:14px;border-left:2px solid var(--sun)}
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 64px;margin-top:20px;counter-reset:n}
+.svc-grid li:nth-last-child(2){border-bottom:1px solid var(--line)}
+.svc-grid ol{display:contents}
+
+/* Linn: linnaosad */
+.areas{margin-top:46px;border-top:1px solid var(--line)}
+.area{display:grid;grid-template-columns:4fr 7fr;gap:40px;padding:32px 0;border-bottom:1px solid var(--line)}
+.area h3{color:var(--sun);font-size:26px;margin:0}
+.area p{margin:0}
+
+/* Tööd */
+.works{display:grid;grid-template-columns:7fr 5fr;gap:28px;margin-top:40px}
+.works figure{margin:0;display:flex;flex-direction:column}
+.works img{width:100%;object-fit:cover}
+.works .w1{grid-row:1/3}
+.works .w1 img{flex:1 1 0;min-height:420px;height:0}
+.works .w2 img,.works .w3 img{aspect-ratio:3/2;height:auto}
+.more{margin-top:34px}
+.more a{color:var(--sun)}
+
+/* Esiletõstetud töö */
+.feature{display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:center}
+.feature figure{margin:0}
+
+/* Kontakt */
+.contact{background:var(--ink);padding:112px 0 0;position:relative}
+.contact::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--grad)}
+.cgrid{display:grid;grid-template-columns:6fr 5fr;gap:72px;align-items:start}
+.clinks{display:flex;flex-direction:column;gap:6px;margin:10px 0 26px}
+.clinks a{font-weight:600;font-size:clamp(26px,3vw,38px);text-decoration:none;line-height:1.25;color:var(--paper);overflow-wrap:anywhere}
+.clinks a:hover{color:var(--teal)}
+.cinfo{list-style:none;margin:0;padding:0}
+.cinfo li{padding:14px 0;border-top:1px solid var(--line);font-size:17px}
+.cinfo li:last-child{border-bottom:1px solid var(--line)}
+.cinfo b{display:block;font-weight:600;color:var(--teal);font-size:15px}
+.see{margin-top:30px;font-size:17px}
+.see a{color:var(--sun);font-weight:600;text-decoration:none;border-bottom:2px solid var(--sun)}
+.foot{margin-top:96px;padding:26px 0 30px;border-top:1px solid rgba(241,241,241,.1);font-size:14px;color:var(--muted)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:space-between}
+.foot a{text-decoration:none;border-bottom:1px solid rgba(241,241,241,.3)}
+
+/* Index */
+.idx{min-height:100vh;padding:150px 0 80px;background:var(--ink)}
+.idx h1{font-size:clamp(36px,5vw,64px);max-width:none}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
+.card{display:block;text-decoration:none;background:var(--deep);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.card span{display:block;padding:18px 22px 6px;font-weight:600;font-size:24px}
+.card small{display:block;padding:0 22px 20px;color:var(--muted);font-size:15px;overflow-wrap:anywhere}
+.card:hover{border-color:var(--teal)}
+
+@media (max-width:1000px){
+ .nav{display:none}
+ .intro,.svc,.feature,.cgrid{grid-template-columns:1fr;gap:36px}
+ .svc figure{position:static}
+ .svc-grid{grid-template-columns:1fr}
+ .svc-grid li:nth-last-child(2){border-bottom:0}
+}
+@media (max-width:700px){
+ body{font-size:17px}
+ .wrap{padding:0 20px}
+ .top .wrap{height:76px;gap:12px}
+ .logo img{width:42px;height:42px}
+ .logo span{font-size:22px}
+ .call{padding:10px 14px;font-size:15px}
+ .call .full{display:none}
+ .hero .wrap{padding-bottom:34px}
+ h1{margin-bottom:16px}
+ .lead{margin-bottom:22px;font-size:17px}
+ .btn{font-size:17px}
+ .btn-a{padding:15px 20px;width:100%;justify-content:center}
+ .shot{display:none}
+ .sec{padding:68px 0}
+ .contact{padding-top:68px}
+ .svc li{grid-template-columns:64px 1fr;gap:2px 12px;padding:20px 0}
+ .svc li::before{font-size:42px}
+ h3{font-size:21px}
+ .area{grid-template-columns:1fr;gap:6px;padding:22px 0}
+ .area h3{font-size:22px}
+ .works{grid-template-columns:1fr 1fr;gap:20px 12px}
+ .works .w1{grid-column:1/-1;grid-row:auto}
+ .works .w1 img{min-height:0;height:auto;flex:none;aspect-ratio:4/3}
+ .works .w2 img,.works .w3 img{aspect-ratio:1/1}
+ .svc figure img{aspect-ratio:4/3}
+ .hero{display:block;min-height:0;background:var(--deep)}
+ .hero picture{bottom:auto;height:440px}
+ .hero picture img{object-position:var(--posm,50% 50%)}
+ .hero::after,.hero--center::after{background:linear-gradient(180deg,rgba(24,27,28,.7) 0,rgba(24,27,28,0) 110px,rgba(24,27,28,0) 230px,rgba(24,27,28,.8) 360px,#181b1c 438px,#181b1c 100%)}
+ .crumbs{text-shadow:0 1px 6px rgba(0,0,0,.8)}
+ .hero .wrap{padding-top:288px}
+ .works .cap{font-size:13px}
+ .foot{margin-top:60px}
+ .cards{grid-template-columns:1fr}
+ .idx{padding-top:120px}
+}
+@media (min-width:701px){.call .short{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
